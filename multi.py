@@ -44,7 +44,9 @@ def build(t):
     g,r,groups={},{},{}
     C={x['gene']:x for x in registry['candidates']}
     req(len(C)==9,'candidate inventory')
-    for x in registry['studies'].values():source(x)
+    for x in registry['studies'].values():
+        source(x)
+        if 'supplement' in x:source(x['supplement'])
     for x in C.values():
         fields(x,'gene label kind signal genetics limits study next')
         req(x['study'] in registry['studies'] and x['priority'] in (1,2,3),x)
@@ -152,7 +154,7 @@ def docs(a,t):
         rows.extend(['## '+k+' · '+g['kind'],'**'+g['label']+'**',g['genetics'],g['limits'],'Shared observation or locus · '+', '.join(a['signal'][g['signal']])])
         if k in a['candidate']:
             study=a['study'][g['study']]
-            rows.extend([link(study)+' · '+study['context'],'Priority '+str(g['priority'])+' · '+g['next']])
+            rows.extend([link(study)+(' · '+link(study['supplement']) if 'supplement' in study else '')+' · '+study['context'],'Priority '+str(g['priority'])+' · '+g['next']])
         else:
             rows.append(cites(g,g['refs']))
             lines=['# '+k+' · '+g['focus'],warning,g['plain'],g['genetics'],g['limits'],rows[-1]]

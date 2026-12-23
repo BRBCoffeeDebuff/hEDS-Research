@@ -1,17 +1,129 @@
 {
- "studies":{
- "gwas":{"title":"hEDS GWAS meta-analysis, 2025 preprint · Tables 1, S11–12 and Figures 1–3","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC12458961/","context":"1,815 cases and 5,008 ancestry-matched controls after filtering. The three cohorts contribute to one analysis. Variant association, gene-based statistics and predicted expression from that analysis are dependent evidence."},
- "wes":{"title":"Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/","context":"One family with four affected members and two unaffected spouses, plus a separate series of 22 patients. Selection for heterozygous candidate changes and biological plausibility limits inference. No controlled enrichment test of each reported allele."},
- "linkage":{"title":"Chromosome 8p22–8p21.1 linkage in an extended Belgian family · 2015","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4609397/","context":"Historical EDS hypermobility type and benign joint hypermobility syndrome classifications predate the 2017 hEDS criteria."},
- "klk":{"title":"Gensemer et al. · KLK15 alters connective tissues in hypermobile Ehlers-Danlos syndrome","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC12424230/","context":"Family observations, biochemical screens and the corresponding mouse allele belong to one study family."}},
- "candidates":[
- {"gene":"ACKR3","label":"rs2708184 · chromosome 2","kind":"Regulatory locus","signal":"chr2-ackr3","study":"gwas","genetics":"A common association near ACKR3 had an odds ratio of 1.29. The effect allele frequency was 0.37 in cases. Regulatory annotation near a correlated variant suggests candidate tissues. This is a population signal, with no Mendelian segregation claim.","limits":"The target gene and direction of activity remain uncertain. The locus alone cannot establish altered chemokine clearance, nerve dysfunction or an immune phenotype. Independent confirmation of the assignment is needed.","next":"Resolve whether the regulatory region affects ACKR3 in relevant cells before tracing CXCL12 clearance and CXCR4 signaling.","priority":2},
- {"gene":"CD44","label":"c.1516+1G>A · reported splice donor","kind":"Family sequencing","signal":"korean-family","study":"wes","genetics":"All four affected relatives shared this candidate and two other changes. The splice prediction alone cannot show which transcript or protein is present. The family cannot estimate a population frequency.","limits":"No isolated effect of this allele or independent replication is demonstrated. Sharing the same family does not distinguish the three candidates.","next":"Check the affected isoform and compare hyaluronan binding with an altered hyaluronan scaffold.","priority":1},
- {"gene":"ITIH2","label":"c.783C>G · p.Cys261Trp","kind":"Family sequencing","signal":"korean-family","study":"wes","genetics":"The four affected relatives shared this missense candidate with CD44 and ADAM21 changes. A separate participant carried c.2694-1G>A. The latter finding involves a different allele.","limits":"Neither population enrichment nor a change in heavy-chain transfer to hyaluronan was established. A second allele is insufficient to replicate the family finding.","next":"Separate protein abundance, heavy-chain transfer and matrix retention as competing explanations.","priority":1},
- {"gene":"ADAM21","label":"c.397C>T · p.Arg133Ter","kind":"Family sequencing","signal":"korean-family","study":"wes","genetics":"A predicted premature stop was shared by the four affected relatives alongside CD44 and ITIH2. Its frequency in an appropriately matched comparison group remains unresolved.","limits":"Transcript fate, relevant tissue expression and native substrate are uncertain. A protease family name cannot establish tissue remodeling. No independent allele replication in this evidence set.","next":"Resolve expression, isoform and substrate evidence before proposing a remodeling pathway.","priority":3},
- {"gene":"MADD","label":"Chromosome 11 · predicted expression","kind":"Shared regulatory signal","signal":"chr11-linked","study":"gwas","genetics":"Predicted expression associations included artery, colon and blood. The reported colocalization support for higher expression and risk was strongest in blood. This is a common-variant signal in a linked interval.","limits":"Highly correlated variants prevented separation from SLC39A13 and PSMC3. Independent causality, inheritance of a specific defect and an effect on intestinal hormone secretion are unresolved.","next":"Distinguish a vesicle-transport mechanism from alternative targets using tissue-specific evidence.","priority":2},
- {"gene":"PSMC3","label":"Chromosome 11 · predicted expression","kind":"Shared regulatory signal","signal":"chr11-linked","study":"gwas","genetics":"Genetically predicted lower expression in heart and skin was associated with higher hEDS risk. Expression estimates and gene-based statistics share a common-variant region with two other candidates.","limits":"The analysis cannot separate the genes at this locus. Neither an inherited proteasome defect nor specific impaired protein turnover has been shown in hEDS.","next":"Look for independent regulation and affected substrates in relevant tissue before projecting proteasome effects.","priority":2},
- {"gene":"SEC23A","label":"Participant 18 · candidate in the exome series","kind":"Individual sequencing observation","signal":"wes-case18","study":"wes","genetics":"One of the 22 participants had a selected SEC23A variant among several findings. This count comes from a screened series. The precise transcript-level designation and matched background frequency require verification before extending it.","limits":"There is no established segregation or enrichment here. Known defects in other disorders cannot identify a collagen export deficit in this participant.","next":"Verify the allele and distinguish impaired COPII export from TANGO1-dependent cargo selection.","priority":1},
- {"gene":"LZTS1","label":"p.His211Gln · chromosome 8p22–8p21.1","kind":"Historical family linkage","signal":"belgian-8p","study":"linkage","genetics":"A missense change segregated in a linked Belgian family. The interval reached a maximum LOD score of 4.73. Three other rare variants were reported among 230 additional individuals under older classifications.","limits":"Linkage implicates a region. Mixed computational predictions and other variants do not prove this allele is causal. Current hEDS classification, penetrance and mechanism remain uncertain.","next":"Reconcile the older phenotype definition with present cohorts and examine independent functional evidence.","priority":3},
- {"gene":"KCNV1","label":"rs16880769 · chromosome 8","kind":"Proximity to a locus","signal":"chr8-common","study":"gwas","genetics":"The chromosome 8 lead signal had an odds ratio of 1.66 and a reported effect allele frequency of 0.94. KCNV1 lies roughly 540 kb from the marker and was suggested partly because of its neural expression.","limits":"No definitive target was identified by regulatory annotation. A common marker cannot establish a channel defect. This signal is separate from the historical LZTS1 linkage.","next":"Resolve the target gene before modeling a change in neuronal excitability.","priority":3}]
+  "studies": {
+    "gwas": {
+      "title": "hEDS GWAS meta-analysis, 2025 preprint · Tables 1, S11–12 and Figures 1–3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12458961/",
+      "context": "1,815 cases and 5,008 ancestry-matched controls after filtering. The three cohorts contribute to one analysis. Variant association, gene-based statistics and predicted expression from that analysis are dependent evidence."
+    },
+    "wes": {
+      "title": "Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/",
+      "context": "The 2026 study reports a family and a separate series of 22 patients. Its population database annotations are allele frequencies, not case-control estimates or estimates of disease risk.",
+      "supplement": {
+        "title": "Publisher supplement (ZIP) · File S3, Tables S2 and S4",
+        "url": "https://www.mdpi.com/article/10.3390/jcm15103881/s1"
+      }
+    },
+    "linkage": {
+      "title": "Chromosome 8p22–8p21.1 linkage in an extended Belgian family · 2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4609397/",
+      "context": "Historical EDS hypermobility type and benign joint hypermobility syndrome classifications predate the 2017 hEDS criteria."
+    },
+    "klk": {
+      "title": "Gensemer et al. · KLK15 alters connective tissues in hypermobile Ehlers-Danlos syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12424230/",
+      "context": "Family observations, biochemical screens and the corresponding mouse allele belong to one study family."
+    }
+  },
+  "candidates": [
+    {
+      "gene": "ACKR3",
+      "label": "rs2708184 · chromosome 2",
+      "kind": "Regulatory locus",
+      "signal": "chr2-ackr3",
+      "study": "gwas",
+      "genetics": "A common association near ACKR3 had an odds ratio of 1.29. The effect allele frequency was 0.37 in cases. Regulatory annotation near a correlated variant suggests candidate tissues. This is a population signal, with no Mendelian segregation claim.",
+      "limits": "The target gene and direction of activity remain uncertain. The locus alone cannot establish altered chemokine clearance, nerve dysfunction or an immune phenotype. Independent confirmation of the assignment is needed.",
+      "next": "Resolve whether the regulatory region affects ACKR3 in relevant cells before tracing CXCL12 clearance and CXCR4 signaling.",
+      "priority": 2
+    },
+    {
+      "gene": "CD44",
+      "label": "NM_000610.4 · c.1516+1G>A · rs141953333",
+      "kind": "Family study · conflicting genotypes",
+      "signal": "korean-family",
+      "study": "wes",
+      "genetics": "The authors report a splice donor change alongside ITIH2 and ADAM21. Table S2 lists gnomAD genome allele frequencies of 0.0197% overall and 0.2119% in East Asians. A splice prediction cannot show which transcript or protein is present.",
+      "limits": "The article reports all four affected relatives shared the three candidates. Table 4 and the text conflict with the labeled genotype columns in Supplementary Table S2, rows 3–5. Column AB shows an unaffected relative as 0/1 and AR shows an affected relative as 0/0 for each change. A column or sample labeling error is possible. Segregation remains unresolved pending clarification. No isolated effect of this allele or independent replication is demonstrated. Sharing the same family does not distinguish the three candidates.",
+      "next": "Check the affected isoform and compare hyaluronan binding with an altered hyaluronan scaffold.",
+      "priority": 1
+    },
+    {
+      "gene": "ITIH2",
+      "label": "NM_002216.3 · c.783C>G · p.Cys261Trp · rs1437968341",
+      "kind": "Family study · conflicting genotypes",
+      "signal": "korean-family",
+      "study": "wes",
+      "genetics": "The family report describes this missense candidate alongside CD44 and ADAM21. Table S2 gives no numerical population frequency. Separately, Table S4 row 10 reports a different allele, c.2694-1G>A (rs202208125).",
+      "limits": "The article reports all four affected relatives shared the three candidates. Table 4 and the text conflict with the labeled genotype columns in Supplementary Table S2, rows 3–5. Column AB shows an unaffected relative as 0/1 and AR shows an affected relative as 0/0 for each change. A column or sample labeling error is possible. Segregation remains unresolved pending clarification. Neither population enrichment nor a change in heavy-chain transfer to hyaluronan was established. A second allele is insufficient to replicate the family finding.",
+      "next": "Separate protein abundance, heavy-chain transfer and matrix retention as competing explanations.",
+      "priority": 1
+    },
+    {
+      "gene": "ADAM21",
+      "label": "NM_003813.4 · c.397C>T · p.Arg133Ter · rs138262361",
+      "kind": "Family study · conflicting genotypes",
+      "signal": "korean-family",
+      "study": "wes",
+      "genetics": "The authors report a predicted premature stop alongside CD44 and ITIH2. Table S2 lists gnomAD genome allele frequencies of 0.003953% overall and 0.03882% in East Asians.",
+      "limits": "The article reports all four affected relatives shared the three candidates. Table 4 and the text conflict with the labeled genotype columns in Supplementary Table S2, rows 3–5. Column AB shows an unaffected relative as 0/1 and AR shows an affected relative as 0/0 for each change. A column or sample labeling error is possible. Segregation remains unresolved pending clarification. Transcript fate, relevant tissue expression and native substrate are uncertain. A protease family name cannot establish tissue remodeling. No independent allele replication in this evidence set.",
+      "next": "Resolve expression, isoform and substrate evidence before proposing a remodeling pathway.",
+      "priority": 3
+    },
+    {
+      "gene": "MADD",
+      "label": "Chromosome 11 · predicted expression",
+      "kind": "Shared regulatory signal",
+      "signal": "chr11-linked",
+      "study": "gwas",
+      "genetics": "Predicted expression associations included artery, colon and blood. The reported colocalization support for higher expression and risk was strongest in blood. This is a common-variant signal in a linked interval.",
+      "limits": "Highly correlated variants prevented separation from SLC39A13 and PSMC3. Independent causality, inheritance of a specific defect and an effect on intestinal hormone secretion are unresolved.",
+      "next": "Distinguish a vesicle-transport mechanism from alternative targets using tissue-specific evidence.",
+      "priority": 2
+    },
+    {
+      "gene": "PSMC3",
+      "label": "Chromosome 11 · predicted expression",
+      "kind": "Shared regulatory signal",
+      "signal": "chr11-linked",
+      "study": "gwas",
+      "genetics": "Genetically predicted lower expression in heart and skin was associated with higher hEDS risk. Expression estimates and gene-based statistics share a common-variant region with two other candidates.",
+      "limits": "The analysis cannot separate the genes at this locus. Neither an inherited proteasome defect nor specific impaired protein turnover has been shown in hEDS.",
+      "next": "Look for independent regulation and affected substrates in relevant tissue before projecting proteasome effects.",
+      "priority": 2
+    },
+    {
+      "gene": "SEC23A",
+      "label": "NM_006364.4 · c.235C>T · p.Arg79Ter · rs942298286",
+      "kind": "Individual sequencing observation",
+      "signal": "wes-case18",
+      "study": "wes",
+      "genetics": "One of 22 participants had a heterozygous predicted stop among several findings. Supplementary Table S4, row 99, lists gnomAD v4.1 allele frequencies of about 0.000372% overall and 0.00223% in East Asians. The small selected series cannot estimate the effect of this allele.",
+      "limits": "There is no established segregation or enrichment here. Known defects in other disorders cannot identify a collagen export deficit in this participant.",
+      "next": "Establish whether the predicted stop affects protein amount or collagen export, and distinguish a COPII transport problem from TANGO1-dependent cargo selection.",
+      "priority": 1
+    },
+    {
+      "gene": "LZTS1",
+      "label": "p.His211Gln · chromosome 8p22–8p21.1",
+      "kind": "Historical family linkage",
+      "signal": "belgian-8p",
+      "study": "linkage",
+      "genetics": "A missense change segregated in a linked Belgian family. The interval reached a maximum LOD score of 4.73. Three other rare variants were reported among 230 additional individuals under older classifications.",
+      "limits": "Linkage implicates a region. Mixed computational predictions and other variants do not prove this allele is causal. Current hEDS classification, penetrance and mechanism remain uncertain.",
+      "next": "Reconcile the older phenotype definition with present cohorts and examine independent functional evidence.",
+      "priority": 3
+    },
+    {
+      "gene": "KCNV1",
+      "label": "rs16880769 · chromosome 8",
+      "kind": "Proximity to a locus",
+      "signal": "chr8-common",
+      "study": "gwas",
+      "genetics": "The chromosome 8 lead signal had an odds ratio of 1.66 and a reported effect allele frequency of 0.94. KCNV1 lies roughly 540 kb from the marker and was suggested partly because of its neural expression.",
+      "limits": "No definitive target was identified by regulatory annotation. A common marker cannot establish a channel defect. This signal is separate from the historical LZTS1 linkage.",
+      "next": "Resolve the target gene before modeling a change in neuronal excitability.",
+      "priority": 3
+    }
+  ]
 }

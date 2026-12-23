@@ -66,15 +66,15 @@ Shared observation or locus · CFDP1
 
 ## KCP · Early stop variant in an exploratory hEDS exome study
 
-**c.169C>T · p.Arg57Ter**
+**NM_001366122.1 · c.169C>T · p.Arg57Ter · rs559013736**
 
-KCP encodes a secreted protein that changes how cells receive BMP, TGF-β and activin signals. A 2026 journal study reported the same early stop variant in two unrelated participants among 22 people with hEDS, patients 4 and 11 in Table 5 and the discussion. The authors selected heterozygous variants under a dominant model. Their population frequency ceiling for stop variants was 1%. This is a filtering rule. The two observations do not estimate population frequency.
+KCP encodes a secreted protein that changes how cells receive BMP, TGF-β and activin signals. A 2026 journal study reported the same early stop variant in two unrelated participants among 22 people with hEDS, patients 4 and 11 in Table 5 and the discussion. Supplementary Table S4, rows 21 and 62, records both as heterozygotes. The table lists gnomAD v4.1 allele frequencies of approximately 0.00219% overall and 0.00245% in East Asians. The authors selected candidates under a dominant model. Population database frequencies cannot substitute for matched study controls.
 
 The study identified 114 candidate variants across 103 genes. The stop could reduce the amount of functional KCP, but production, secretion and activity were not measured in carriers. One intact copy could suffice. The report does not establish familial transmission, enrichment over controls, independent replication or a link between this variant and any specific symptom.
 
 Shared observation or locus · KCP
 
-[Journal of Clinical Medicine · 2026 exome study, methods, Table 5 and discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · [KCP binding to BMP7 and injury susceptibility in mice](https://pubmed.ncbi.nlm.nih.gov/15793581/) · [KCP suppression of TGF-β and activin signaling in renal epithelia](https://pubmed.ncbi.nlm.nih.gov/16738323/)
+[Journal of Clinical Medicine · 2026 exome study, methods, Table 5 and discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · [Publisher supplement (ZIP) · File S3, Tables S2 and S4](https://www.mdpi.com/article/10.3390/jcm15103881/s1) · [KCP binding to BMP7 and injury susceptibility in mice](https://pubmed.ncbi.nlm.nih.gov/15793581/) · [KCP suppression of TGF-β and activin signaling in renal epithelia](https://pubmed.ncbi.nlm.nih.gov/16738323/)
 
 ## ACKR3 · Regulatory locus
 
@@ -90,45 +90,45 @@ Shared observation or locus · ACKR3
 
 Priority 2 · Resolve whether the regulatory region affects ACKR3 in relevant cells before tracing CXCL12 clearance and CXCR4 signaling.
 
-## CD44 · Family sequencing
+## CD44 · Family study · conflicting genotypes
 
-**c.1516+1G>A · reported splice donor**
+**NM_000610.4 · c.1516+1G>A · rs141953333**
 
-All four affected relatives shared this candidate and two other changes. The splice prediction alone cannot show which transcript or protein is present. The family cannot estimate a population frequency.
+The authors report a splice donor change alongside ITIH2 and ADAM21. Table S2 lists gnomAD genome allele frequencies of 0.0197% overall and 0.2119% in East Asians. A splice prediction cannot show which transcript or protein is present.
 
-No isolated effect of this allele or independent replication is demonstrated. Sharing the same family does not distinguish the three candidates.
+The article reports all four affected relatives shared the three candidates. Table 4 and the text conflict with the labeled genotype columns in Supplementary Table S2, rows 3–5. Column AB shows an unaffected relative as 0/1 and AR shows an affected relative as 0/0 for each change. A column or sample labeling error is possible. Segregation remains unresolved pending clarification. No isolated effect of this allele or independent replication is demonstrated. Sharing the same family does not distinguish the three candidates.
 
 Shared observation or locus · CD44, ITIH2, ADAM21
 
-[Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · One family with four affected members and two unaffected spouses, plus a separate series of 22 patients. Selection for heterozygous candidate changes and biological plausibility limits inference. No controlled enrichment test of each reported allele.
+[Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · [Publisher supplement (ZIP) · File S3, Tables S2 and S4](https://www.mdpi.com/article/10.3390/jcm15103881/s1) · The 2026 study reports a family and a separate series of 22 patients. Its population database annotations are allele frequencies, not case-control estimates or estimates of disease risk.
 
 Priority 1 · Check the affected isoform and compare hyaluronan binding with an altered hyaluronan scaffold.
 
-## ITIH2 · Family sequencing
+## ITIH2 · Family study · conflicting genotypes
 
-**c.783C>G · p.Cys261Trp**
+**NM_002216.3 · c.783C>G · p.Cys261Trp · rs1437968341**
 
-The four affected relatives shared this missense candidate with CD44 and ADAM21 changes. A separate participant carried c.2694-1G>A. The latter finding involves a different allele.
+The family report describes this missense candidate alongside CD44 and ADAM21. Table S2 gives no numerical population frequency. Separately, Table S4 row 10 reports a different allele, c.2694-1G>A (rs202208125).
 
-Neither population enrichment nor a change in heavy-chain transfer to hyaluronan was established. A second allele is insufficient to replicate the family finding.
+The article reports all four affected relatives shared the three candidates. Table 4 and the text conflict with the labeled genotype columns in Supplementary Table S2, rows 3–5. Column AB shows an unaffected relative as 0/1 and AR shows an affected relative as 0/0 for each change. A column or sample labeling error is possible. Segregation remains unresolved pending clarification. Neither population enrichment nor a change in heavy-chain transfer to hyaluronan was established. A second allele is insufficient to replicate the family finding.
 
 Shared observation or locus · CD44, ITIH2, ADAM21
 
-[Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · One family with four affected members and two unaffected spouses, plus a separate series of 22 patients. Selection for heterozygous candidate changes and biological plausibility limits inference. No controlled enrichment test of each reported allele.
+[Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · [Publisher supplement (ZIP) · File S3, Tables S2 and S4](https://www.mdpi.com/article/10.3390/jcm15103881/s1) · The 2026 study reports a family and a separate series of 22 patients. Its population database annotations are allele frequencies, not case-control estimates or estimates of disease risk.
 
 Priority 1 · Separate protein abundance, heavy-chain transfer and matrix retention as competing explanations.
 
-## ADAM21 · Family sequencing
+## ADAM21 · Family study · conflicting genotypes
 
-**c.397C>T · p.Arg133Ter**
+**NM_003813.4 · c.397C>T · p.Arg133Ter · rs138262361**
 
-A predicted premature stop was shared by the four affected relatives alongside CD44 and ITIH2. Its frequency in an appropriately matched comparison group remains unresolved.
+The authors report a predicted premature stop alongside CD44 and ITIH2. Table S2 lists gnomAD genome allele frequencies of 0.003953% overall and 0.03882% in East Asians.
 
-Transcript fate, relevant tissue expression and native substrate are uncertain. A protease family name cannot establish tissue remodeling. No independent allele replication in this evidence set.
+The article reports all four affected relatives shared the three candidates. Table 4 and the text conflict with the labeled genotype columns in Supplementary Table S2, rows 3–5. Column AB shows an unaffected relative as 0/1 and AR shows an affected relative as 0/0 for each change. A column or sample labeling error is possible. Segregation remains unresolved pending clarification. Transcript fate, relevant tissue expression and native substrate are uncertain. A protease family name cannot establish tissue remodeling. No independent allele replication in this evidence set.
 
 Shared observation or locus · CD44, ITIH2, ADAM21
 
-[Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · One family with four affected members and two unaffected spouses, plus a separate series of 22 patients. Selection for heterozygous candidate changes and biological plausibility limits inference. No controlled enrichment test of each reported allele.
+[Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · [Publisher supplement (ZIP) · File S3, Tables S2 and S4](https://www.mdpi.com/article/10.3390/jcm15103881/s1) · The 2026 study reports a family and a separate series of 22 patients. Its population database annotations are allele frequencies, not case-control estimates or estimates of disease risk.
 
 Priority 3 · Resolve expression, isoform and substrate evidence before proposing a remodeling pathway.
 
@@ -162,17 +162,17 @@ Priority 2 · Look for independent regulation and affected substrates in relevan
 
 ## SEC23A · Individual sequencing observation
 
-**Participant 18 · candidate in the exome series**
+**NM_006364.4 · c.235C>T · p.Arg79Ter · rs942298286**
 
-One of the 22 participants had a selected SEC23A variant among several findings. This count comes from a screened series. The precise transcript-level designation and matched background frequency require verification before extending it.
+One of 22 participants had a heterozygous predicted stop among several findings. Supplementary Table S4, row 99, lists gnomAD v4.1 allele frequencies of about 0.000372% overall and 0.00223% in East Asians. The small selected series cannot estimate the effect of this allele.
 
 There is no established segregation or enrichment here. Known defects in other disorders cannot identify a collagen export deficit in this participant.
 
 Shared observation or locus · SEC23A
 
-[Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · One family with four affected members and two unaffected spouses, plus a separate series of 22 patients. Selection for heterozygous candidate changes and biological plausibility limits inference. No controlled enrichment test of each reported allele.
+[Genetic causes and ankle instability in hEDS · 2026 · Tables 3–5 and supplementary files](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · [Publisher supplement (ZIP) · File S3, Tables S2 and S4](https://www.mdpi.com/article/10.3390/jcm15103881/s1) · The 2026 study reports a family and a separate series of 22 patients. Its population database annotations are allele frequencies, not case-control estimates or estimates of disease risk.
 
-Priority 1 · Verify the allele and distinguish impaired COPII export from TANGO1-dependent cargo selection.
+Priority 1 · Establish whether the predicted stop affects protein amount or collagen export, and distinguish a COPII transport problem from TANGO1-dependent cargo selection.
 
 ## LZTS1 · Historical family linkage
 

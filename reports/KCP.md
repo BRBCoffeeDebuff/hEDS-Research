@@ -4,11 +4,11 @@ Each complete causal explanation remains hypothetical. A local result in a diffe
 
 Two people in a small study shared a change that might shorten this protein. Its effect on repair in people remains unknown.
 
-KCP encodes a secreted protein that changes how cells receive BMP, TGF-β and activin signals. A 2026 journal study reported the same early stop variant in two unrelated participants among 22 people with hEDS, patients 4 and 11 in Table 5 and the discussion. The authors selected heterozygous variants under a dominant model. Their population frequency ceiling for stop variants was 1%. This is a filtering rule. The two observations do not estimate population frequency.
+KCP encodes a secreted protein that changes how cells receive BMP, TGF-β and activin signals. A 2026 journal study reported the same early stop variant in two unrelated participants among 22 people with hEDS, patients 4 and 11 in Table 5 and the discussion. Supplementary Table S4, rows 21 and 62, records both as heterozygotes. The table lists gnomAD v4.1 allele frequencies of approximately 0.00219% overall and 0.00245% in East Asians. The authors selected candidates under a dominant model. Population database frequencies cannot substitute for matched study controls.
 
 The study identified 114 candidate variants across 103 genes. The stop could reduce the amount of functional KCP, but production, secretion and activity were not measured in carriers. One intact copy could suffice. The report does not establish familial transmission, enrichment over controls, independent replication or a link between this variant and any specific symptom.
 
-[Journal of Clinical Medicine · 2026 exome study, methods, Table 5 and discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · [KCP binding to BMP7 and injury susceptibility in mice](https://pubmed.ncbi.nlm.nih.gov/15793581/) · [KCP suppression of TGF-β and activin signaling in renal epithelia](https://pubmed.ncbi.nlm.nih.gov/16738323/)
+[Journal of Clinical Medicine · 2026 exome study, methods, Table 5 and discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/) · [Publisher supplement (ZIP) · File S3, Tables S2 and S4](https://www.mdpi.com/article/10.3390/jcm15103881/s1) · [KCP binding to BMP7 and injury susceptibility in mice](https://pubmed.ncbi.nlm.nih.gov/15793581/) · [KCP suppression of TGF-β and activin signaling in renal epithelia](https://pubmed.ncbi.nlm.nih.gov/16738323/)
 
 <a id="kcp-kctubular"></a>
 

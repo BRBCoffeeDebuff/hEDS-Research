@@ -14,7 +14,7 @@ const menu={gene:'Investigations',sym:'Symptoms',group:'Convergence',review:'Can
 let view='gene',gene='TNXB',sym='Joint giving way',current=''
 function geneHeader(g){
  const other=a.signal[g.signal].filter(v=>v!==g.gene)
- return '<h2>'+esc(g.gene)+' · '+esc(g.label)+'</h2><div class="over">'+esc(g.kind)+'</div><p>'+esc(g.genetics)+'</p><section class="warn">'+esc(g.limits)+(other.length?'<p>Shared evidence with '+esc(other.join(', '))+'</p>':'')+'</section>'+(g.refs?refset(g,g.refs):ref(a.study[g.study]))
+ return '<h2>'+esc(g.gene)+' · '+esc(g.label)+'</h2><div class="over">'+esc(g.kind)+'</div><p>'+esc(g.genetics)+'</p><section class="warn">'+esc(g.limits)+(other.length?'<p>Shared evidence with '+esc(other.join(', '))+'</p>':'')+'</section>'+(g.refs?refset(g,g.refs):ref(a.study[g.study])+(a.study[g.study].supplement?ref(a.study[g.study].supplement):''))
 }
 function draw(){
  document.getElementById('shell').hidden=true;document.querySelector('header').hidden=true;root.hidden=false

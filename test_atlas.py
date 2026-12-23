@@ -36,6 +36,12 @@ class Atlas(unittest.TestCase):
                 projections.append((e['symptom'],k))
         self.assertEqual(len(projections),96)
         self.assertCountEqual(projections,[(s,k) for s,x in atlas['experience'].items() for k in x['paths']])
+    def test_supplement(self):
+        for gene in ('ITIH2','ADAM21','CD44'):
+            self.assertIn('Segregation remains unresolved',atlas['candidate'][gene]['limits'])
+        self.assertIn('rs942298286',atlas['candidate']['SEC23A']['label'])
+        self.assertIn('rs559013736',atlas['gene']['KCP']['label'])
+        self.assertIn('kcsupp',atlas['gene']['KCP']['refs'])
     def test_klk(self):
         original=graph['tables']
         self.assertEqual(len(original['path']),120)
