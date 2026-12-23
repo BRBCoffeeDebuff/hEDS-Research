@@ -1,0 +1,502 @@
+{
+  "gene": "CFDP1",
+  "label": "Higher genetically predicted CFDP1 expression",
+  "kind": "Common-variant association with predicted gene expression",
+  "signal": "cfdp1expression",
+  "genetics": "The 2025 hEDS GWAS preprint reports 1,815 cases and 5,008 ancestry-matched controls across three cohorts, predominantly of European ancestry. Gene-based analysis prioritized CFDP1. Integrating GTEx expression data linked higher predicted expression with hEDS susceptibility across tissues including skin, nerve and heart. Figure 1C and Supplementary Table 12 report over 88% posterior support for a shared expression and disease signal.",
+  "limits": "This is a population association. There is no single diagnostic variant or inheritance pattern here. The abstract and Figure 1A caption give different totals, with the latter listing 1,700 cases and 5,000 controls. Colocalization cannot establish causality, individual protein levels or which genes change. The human symptom pathways lack independent validation. Reducing a protein experimentally cannot predict what a modest increase would do.",
+  "refs": [
+    "cfgwas"
+  ],
+  "sources": {
+    "cfgwas": {
+      "title": "Petrucci-Nelson et al. · hEDS GWAS preprint, abstract, Figure 1 and Supplementary Table 12",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12458961/"
+    },
+    "cfexchange": {
+      "title": "Human SRCAP and CFDP1 in H2A.Z exchange · structural study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42536744/"
+    },
+    "cfdepo": {
+      "title": "CFDP1 and H2A.Z deposition · reconstitution and human stem cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42979753/"
+    },
+    "cfmit": {
+      "title": "CFDP1, pericentric chromatin and spindle formation · mammalian models",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11023358/"
+    },
+    "cfskin": {
+      "title": "Epithelialization in wound healing · cell migration and proliferation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4086220/"
+    },
+    "cfwound": {
+      "title": "Nursing Skills · Wound care",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593201/"
+    },
+    "cfheart": {
+      "title": "Giardoglou et al. · Cardiac development and function in zebrafish",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10417793/"
+    },
+    "cfecg": {
+      "title": "ISHNE and HRS · Ambulatory ECG consensus, palpitations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6931745/"
+    },
+    "cfecho": {
+      "title": "American Family Physician · Chronic dyspnea evaluation",
+      "url": "https://www.aafp.org/afp/2020/0501/p542"
+    },
+    "cfmemory": {
+      "title": "H2A.Z exchange and memory consolidation in mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25219850/"
+    },
+    "cftask": {
+      "title": "H2A.Z and task-dependent memory in mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32868857/"
+    },
+    "cftest": {
+      "title": "American Family Physician · Neuropsychological evaluations in adults",
+      "url": "https://www.aafp.org/afp/2019/0115/p101"
+    },
+    "cfmyo": {
+      "title": "H2A.Z modification and myoblast differentiation in culture",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25839232/"
+    },
+    "cfrgn": {
+      "title": "Inflammation balance in muscle damage and repair · satellite cell differentiation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9909416/"
+    },
+    "cfmature": {
+      "title": "H2A.Z in mature mouse muscle fibers · counterevidence",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7229818/"
+    },
+    "cfexam": {
+      "title": "American Family Physician · Muscle weakness in adults",
+      "url": "https://www.aafp.org/afp/2020/0115/p95"
+    },
+    "cfjaw": {
+      "title": "Cfdp1 and mineralization in zebrafish craniofacial development",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29107067/"
+    },
+    "cftooth": {
+      "title": "CP27 during tooth formation · organ culture",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11992732/"
+    },
+    "cforal": {
+      "title": "CP27 distribution during tooth formation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11897812/"
+    }
+  },
+  "routes": [
+    {
+      "id": "cfmemorytrace",
+      "title": "How newly learned information might be retained",
+      "system": "Neurologic",
+      "tissue": "Hippocampus and cerebral cortex",
+      "assumption": "A predicted expression increase would need to affect CFDP1 protein in memory circuits and change H2A.Z exchange during learning. A nerve signal cannot establish a brain effect.",
+      "alternative": "The system could already have enough CFDP1. Learning also depends on attention, and an attention lapse can look like a storage problem.",
+      "stages": [
+        {
+          "title": "Changing how DNA is packaged",
+          "plain": "CFDP1 helps a group of proteins swap one of the spools around which DNA winds. The replacement, H2A.Z, can change how readily a cell uses nearby instructions.",
+          "detail": "Reconstituted human SRCAP requires transient CFDP1 engagement for H2A–H2B eviction and H2A.Z–H2B insertion. The effect of higher CFDP1 on local occupancy is unknown.",
+          "grade": "D",
+          "refs": [
+            "cfexchange",
+            "cfdepo"
+          ]
+        },
+        {
+          "title": "Responding to learning",
+          "plain": "In mice, learning changes where H2A.Z sits in brain cells. Changing its availability also changed how well the mice remembered particular tasks.",
+          "detail": "Mouse conditioning studies found activity-linked hippocampal and cortical H2A.Z exchange. Conditional depletion improved object-in-place memory. Other effects varied with sex and task.",
+          "grade": "D",
+          "refs": [
+            "cfmemory",
+            "cftask"
+          ]
+        },
+        {
+          "title": "Stabilizing a new memory",
+          "plain": "If the timing of that swap disrupted the brief changes normally needed to store an experience, information that seemed clear at first might be harder to recall later.",
+          "detail": "Disrupted timing of activity-dependent transcription could alter consolidation. Neither the direction of exchange nor a target locus in human hEDS neurons has been demonstrated.",
+          "grade": "E",
+          "refs": [
+            "cfmemory",
+            "cftask"
+          ]
+        }
+      ],
+      "time": [
+        "The genetic signal alone says nothing about baseline recall.",
+        "Learning something new engages memory circuits.",
+        "Repeated disruption of storage could affect more than one task.",
+        "The interval affected in people is unknown.",
+        "No recovery pattern has been established.",
+        "Difficulty might repeat with new learning if the same process were affected.",
+        "Mouse outcomes vary by task and sex. The expression study did not measure brain-cell exchange."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Memory difficulty",
+          "plain": "A person might follow a conversation but have trouble remembering its details later.",
+          "detail": "Reduced delayed retention despite adequate initial learning would fit a consolidation difficulty. The finding is nonspecific.",
+          "check": {
+            "test": "Learning and delayed recall assessment",
+            "when": "Persistent memory difficulty affects daily tasks and the pattern remains unclear after an initial evaluation.",
+            "measures": "A neuropsychologist can compare attention, initial learning and recall after a delay. This can help distinguish poor initial learning from difficulty retaining material.",
+            "limits": "Typical scores weigh against a consistent deficit on the tested tasks. They can miss fluctuations and cannot measure H2A.Z exchange.",
+            "source": "American Family Physician · Neuropsychological evaluations in adults",
+            "url": "https://www.aafp.org/afp/2019/0115/p101"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cfspindle",
+      "title": "Cell supply at a healing skin edge",
+      "system": "Skin",
+      "tissue": "Dividing cells near an injured epidermis",
+      "assumption": "This would require higher predicted expression to disrupt orderly division in wound-edge cells. The sign and size of that effect are unknown.",
+      "alternative": "Cell migration can limit closure even when division is normal. Additional CFDP1 could be harmless or have a different effect.",
+      "stages": [
+        {
+          "title": "Keeping chromosomes organized",
+          "plain": "Before a cell divides, proteins pack DNA near the places where the two copies will separate. In laboratory cells, reducing CFDP1 disturbed this organization.",
+          "detail": "CFDP1 depletion altered pericentric H2A.Z and HP1α organization and reduced binding of the chromosome-associated factor RCC1 in mammalian models.",
+          "grade": "D",
+          "refs": [
+            "cfmit"
+          ]
+        },
+        {
+          "title": "Dividing into two cells",
+          "plain": "A dividing cell needs fibers that pull the copied chromosomes apart. In the experiments, disturbing the packed DNA also affected the signals that organize these fibers.",
+          "detail": "Reduced chromatin-bound RCC1 altered Ran-GTP availability and spindle assembly in depletion experiments. No spindle defect has been established in the hEDS expression setting.",
+          "grade": "D",
+          "refs": [
+            "cfmit"
+          ]
+        },
+        {
+          "title": "Restoring a skin surface",
+          "plain": "Skin cells crawl over a wound while neighboring cells divide to replenish them. If division became a bottleneck, the advancing sheet might take longer to cover the gap.",
+          "detail": "This projection requires impaired keratinocyte expansion during re-epithelialization. Cell migration and the wound bed can independently determine closure.",
+          "grade": "E",
+          "refs": [
+            "cfskin",
+            "cfmit"
+          ]
+        }
+      ],
+      "time": [
+        "Intact skin may look ordinary.",
+        "An injury creates a demand for replacement cells.",
+        "A larger gap could increase the demand for cell division.",
+        "The time to coverage under this hypothesis is unknown.",
+        "Migration and replacement from nearby skin could compensate.",
+        "A repeat delay would require a similar limitation at another injury.",
+        "The cell experiments reduced CFDP1. They cannot predict a defect from higher predicted expression."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Slow wound closure",
+          "plain": "The visible gap might persist while tissue underneath starts to fill in.",
+          "detail": "The proposed endpoint is delayed epithelial coverage. It does not establish weak mature scar tissue.",
+          "check": {
+            "test": "Serial wound measurements",
+            "when": "A wound is closing more slowly than expected.",
+            "measures": "A clinician records size, depth, wound edges and new tissue across dressing changes. A gap that stops shrinking can document delayed closure.",
+            "limits": "Progressive narrowing argues against persistent delay. Inspection cannot distinguish impaired cell division from slower migration or measure CFDP1 function.",
+            "source": "Nursing Skills · Wound care",
+            "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593201/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cfbeat",
+      "title": "The timing of heartbeats",
+      "system": "Cardiac",
+      "tissue": "Developing heart and adult cardiac rhythm",
+      "assumption": "The regulatory association would have to change cardiac CFDP1 activity in a way that affects beat timing and persists into adult life.",
+      "alternative": "The animal findings may reflect severe developmental illness. A regular heartbeat can also feel forceful.",
+      "stages": [
+        {
+          "title": "Preparing heart cells for development",
+          "plain": "CFDP1 helps change the proteins around which DNA is wound. In laboratory stem cells, reducing CFDP1 changed how some developmental instructions were used.",
+          "detail": "CFDP1 deficiency in human pluripotent stem cells reduced H2A.Z deposition and changed developmental gene expression. Cardiac targets of higher predicted expression remain unknown.",
+          "grade": "D",
+          "refs": [
+            "cfdepo"
+          ]
+        },
+        {
+          "title": "Coordinating the heartbeat",
+          "plain": "Some developing fish with a damaged copy of this gene had slow or uneven heartbeats. The work did not identify which part of the timing system changed.",
+          "detail": "Zebrafish cfdp1 disruption produced bradycardia and rhythm irregularity, including in some heterozygotes. Primary electrical changes cannot be separated from altered development or pumping.",
+          "grade": "D",
+          "refs": [
+            "cfheart"
+          ]
+        },
+        {
+          "title": "Feeling an uneven beat",
+          "plain": "If an uneven rhythm occurred in a person, a pause or a shift in the force of the next beat could make the heartbeat unusually noticeable.",
+          "detail": "A change in cycle length could alter filling and beat perception. Only a recording during a typical event could link a symptom to a rhythm change.",
+          "grade": "E",
+          "refs": [
+            "cfheart",
+            "cfecg"
+          ]
+        }
+      ],
+      "time": [
+        "Resting rhythm could be regular.",
+        "The trigger for any rhythm change is unknown.",
+        "Variable intervals might make some beats stand out.",
+        "Episode length and onset are unknown.",
+        "Perception might settle when the rhythm stabilizes.",
+        "Recurrence would depend on the rhythm pattern.",
+        "A typical episode recorded in normal rhythm weakens this route. Fish with reduced function are a different genetic setting."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Palpitations",
+          "plain": "A flutter, pause or uneven thump might be noticeable in the chest.",
+          "detail": "An intermittent rhythm disturbance is one possible correlate of palpitations. No specific arrhythmia follows from the expression signal.",
+          "check": {
+            "test": "Ambulatory ECG with a symptom record",
+            "when": "Recurrent unexplained palpitations suggest an intermittent rhythm change after initial evaluation.",
+            "measures": "A monitor chosen for the frequency of episodes can match the rhythm to reported symptoms. A consistent match supports a rhythm contribution.",
+            "limits": "A normal rhythm during typical episodes weighs against that explanation. A recording without symptoms may miss a change. An ECG cannot identify a CFDP1 effect.",
+            "source": "ISHNE and HRS · Ambulatory ECG consensus, palpitations",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6931745/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cfoutput",
+      "title": "Blood pumped during activity",
+      "system": "Cardiac",
+      "tissue": "Ventricular muscle and systemic circulation",
+      "assumption": "A developmental expression change would have to alter ventricular performance in people, with an effect large enough to reduce output during exertion.",
+      "alternative": "Other factors can limit exercise. A normal adult heart could compensate for minor structural variation.",
+      "stages": [
+        {
+          "title": "Coordinating development",
+          "plain": "CFDP1 helps cells replace a protein in the packaging around DNA. This can affect how developing cells use instructions as they specialize.",
+          "detail": "The SRCAP–CFDP1 complex exchanges histone dimers. Deficiency affects H2A.Z and developmental transcription in human stem cells. A link to specific ventricular genes is unresolved.",
+          "grade": "D",
+          "refs": [
+            "cfexchange",
+            "cfdepo"
+          ]
+        },
+        {
+          "title": "Filling and squeezing",
+          "plain": "In fish embryos with disrupted cfdp1, the pumping chamber had fewer internal muscle ridges and moved less blood per beat. The experiments cannot say which change came first.",
+          "detail": "Embryonic zebrafish mutants showed reduced ventricular trabeculation, end-diastolic volume, stroke volume and ejection fraction. These are co-occurring findings under loss of function.",
+          "grade": "D",
+          "refs": [
+            "cfheart"
+          ]
+        },
+        {
+          "title": "Meeting demand during exercise",
+          "plain": "Working muscles need more oxygen. If each beat moved too little blood and the heart could not compensate, delivery could fall behind demand.",
+          "detail": "Limited augmentation of cardiac output could constrain oxygen delivery during exertion. Adult reserve has not been assessed in relation to the CFDP1 signal.",
+          "grade": "E",
+          "refs": [
+            "cfheart",
+            "cfecho"
+          ]
+        }
+      ],
+      "time": [
+        "Circulation could meet resting needs.",
+        "Exertion raises oxygen demand.",
+        "A small increase in flow might be insufficient as effort rises.",
+        "No threshold or duration has been measured for this signal.",
+        "Lower demand at rest might relieve the limitation.",
+        "Similar exertion might reproduce it if reserve remains limited.",
+        "Severe fish developmental defects cannot predict adult pump function with higher expression."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Exercise intolerance",
+          "plain": "A familiar walk or climb might require earlier rest.",
+          "detail": "A reproducible exertional limit could fit inadequate forward flow, but symptoms alone cannot identify cardiac dysfunction.",
+          "check": {
+            "test": "Echocardiography when cardiac dysfunction is suspected",
+            "when": "An exertional limit with breathlessness or examination findings raises concern about heart function.",
+            "measures": "Ultrasound assesses chamber size and pumping. Reduced ventricular function could support a cardiac contribution and guide the next evaluation.",
+            "limits": "Normal resting function makes marked resting impairment less likely but cannot determine all exercise responses or their genetic origin.",
+            "source": "American Family Physician · Chronic dyspnea evaluation",
+            "url": "https://www.aafp.org/afp/2020/0501/p542"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cfmusclerepair",
+      "title": "Replacing muscle fibers after damage",
+      "system": "Muscle",
+      "tissue": "Skeletal muscle progenitor cells",
+      "assumption": "CFDP1 availability would have to alter H2A.Z handling specifically in muscle repair cells and interfere with their maturation.",
+      "alternative": "Mature fibers and dividing precursors use different programs. A change in H2A.Z modification is distinct from increased CFDP1 expression.",
+      "stages": [
+        {
+          "title": "Exchanging DNA packaging",
+          "plain": "CFDP1 helps a protein complex insert H2A.Z into the material around DNA. Its placement and the chemical marks on it can matter separately.",
+          "detail": "Human CFDP1 activates SRCAP-mediated histone exchange. More predicted CFDP1 transcript does not specify H2A.Z abundance, location or acetylation.",
+          "grade": "D",
+          "refs": [
+            "cfexchange",
+            "cfmyo"
+          ]
+        },
+        {
+          "title": "Becoming a muscle cell",
+          "plain": "Mouse cells carrying an altered form of H2A.Z had trouble becoming muscle fibers. A signal normally needed for this change fell in that experiment.",
+          "detail": "A non-acetylatable H2A.Z construct blocked differentiation in cultured mouse myoblasts and reduced MyoD expression. This perturbation does not identify a CFDP1 target in hEDS.",
+          "grade": "D",
+          "refs": [
+            "cfmyo",
+            "cfmature"
+          ]
+        },
+        {
+          "title": "Rebuilding after a muscle injury",
+          "plain": "After injury, replacement cells mature and fuse to patch damaged fibers. If fewer completed that process, strength might take longer to return.",
+          "detail": "Ineffective differentiation or fusion of satellite-cell descendants could reduce functional fiber restoration. This transfer to human injury is untested.",
+          "grade": "E",
+          "refs": [
+            "cfrgn",
+            "cfmyo"
+          ]
+        }
+      ],
+      "time": [
+        "Established muscle fibers could function normally.",
+        "A muscle injury recruits repair cells.",
+        "Additional damage during repair could raise replacement needs.",
+        "Time to recovery in this setting is unknown.",
+        "Successful maturation of other cells might restore force.",
+        "A similar problem could recur only if repair were limited again.",
+        "Mature mouse muscle retained transcription after H2A.Z deletion. The cell study manipulated H2A.Z chemistry directly."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Muscle weakness",
+          "plain": "A previously injured muscle might still feel weak when lifting or climbing.",
+          "detail": "This route concerns loss of force after muscle damage. It cannot explain generalized weakness without an additional mechanism.",
+          "check": {
+            "test": "Graded strength examination",
+            "when": "Force seems slow to return after a muscle injury.",
+            "measures": "A clinician compares force against resistance and tracks recovery while accounting for pain. Repeatedly low force supports measurable weakness.",
+            "limits": "Normal force argues against a sustained deficit on those tasks. The examination cannot determine how precursor cells matured.",
+            "source": "American Family Physician · Muscle weakness in adults",
+            "url": "https://www.aafp.org/afp/2020/0115/p95"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cfjawshape",
+      "title": "Mineral deposition in the developing face",
+      "system": "Craniofacial",
+      "tissue": "Craniofacial skeletal precursors",
+      "assumption": "A higher predicted RNA level would have to alter CFDP1 protein during facial development and change bone formation.",
+      "alternative": "Stop at skeletal development. The evidence supplies no direction for human jaw dimensions or a specific symptom.",
+      "stages": [
+        {
+          "title": "Packaging developmental instructions",
+          "plain": "As cells specialize, the proteins surrounding DNA help determine which instructions are available. CFDP1 assists one of these exchanges.",
+          "detail": "Human CFDP1 supports SRCAP-dependent H2A.Z deposition. CFDP1 deficiency altered developmental transcription in cultured stem cells.",
+          "grade": "D",
+          "refs": [
+            "cfdepo"
+          ]
+        },
+        {
+          "title": "Shaping facial structures",
+          "plain": "In developing zebrafish, the protein is abundant in the head. Lowering it affected the shape of developing facial structures.",
+          "detail": "Morpholino depletion disrupted craniofacial morphogenesis. The study cannot identify the effect of an expression increase or resolve the relevant human cell type.",
+          "grade": "D",
+          "refs": [
+            "cfjaw"
+          ]
+        },
+        {
+          "title": "Hardening developing bone",
+          "plain": "The fish also had changes in how minerals were laid down. Whether the same process changes in people remains open.",
+          "detail": "Craniofacial changes and mineralization defects co-occurred in zebrafish. Direction, order and persistence in human skeletal development remain unresolved.",
+          "grade": "U",
+          "refs": [
+            "cfjaw"
+          ]
+        }
+      ],
+      "time": [
+        "The relevant setting would be skeletal development.",
+        "Growth creates a need for new mineralized tissue.",
+        "A changing growth pattern could alter local mechanics, but that step is untested.",
+        "The sensitive period in people is unknown.",
+        "Later remodeling could alter an early difference.",
+        "A repeated symptom cycle cannot be inferred.",
+        "Depletion in fish gives no prediction for higher human expression."
+      ],
+      "endpoints": []
+    },
+    {
+      "id": "cftoothbud",
+      "title": "Coordination inside a developing tooth",
+      "system": "Oral",
+      "tissue": "Developing tooth epithelium and mesenchyme",
+      "assumption": "The association would have to change the timing or distribution of CFDP1 during tooth formation.",
+      "alternative": "Stop at tooth development. An embryonic culture cannot explain tooth mobility, crowding or adult gum disease.",
+      "stages": [
+        {
+          "title": "Local availability of CFDP1",
+          "plain": "Researchers found the protein, also called CP27, at different locations as teeth developed in mice. Its location may matter as much as the overall amount.",
+          "detail": "Mouse immunolocalization identified CP27 at the early epithelial–mesenchymal interface and later within the stellate reticulum and surrounding tissues. Localization alone cannot assign a function.",
+          "grade": "D",
+          "refs": [
+            "cforal"
+          ]
+        },
+        {
+          "title": "Keeping forming cells alive",
+          "plain": "Laboratory work on developing teeth linked CP27 function to survival and specialization of cells needed for the tooth to form.",
+          "detail": "An organ culture perturbation implicated CP27 in dental cell survival and differentiation. Whether nuclear histone exchange mediates this observation remains unresolved.",
+          "grade": "D",
+          "refs": [
+            "cftooth",
+            "cfdepo"
+          ]
+        },
+        {
+          "title": "Coordinating tissue shape",
+          "plain": "Neighboring cell groups must develop together for a tooth to take shape. A different balance could matter, but the human association gives no prediction for the result.",
+          "detail": "Transfer from organ culture to the morphology of a human tooth under higher predicted CFDP1 expression lacks dose and developmental-stage evidence.",
+          "grade": "U",
+          "refs": [
+            "cftooth",
+            "cforal"
+          ]
+        }
+      ],
+      "time": [
+        "The proposed context is a developing tooth.",
+        "Different cell populations begin to specialize.",
+        "An imbalance could affect adjacent tissues, with no confirmed direction.",
+        "The relevant exposure window is unknown.",
+        "Later compensation has not been established.",
+        "An adult recurrence pattern cannot be inferred.",
+        "A requirement for protein in culture does not establish a consequence of higher predicted expression."
+      ],
+      "endpoints": []
+    }
+  ]
+}

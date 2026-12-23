@@ -1,0 +1,64 @@
+<style>
+[hidden]{display:none!important}#atlas{margin:auto;width:min(1190px,94%);padding:34px 0 60px}#atlas p{margin:10px 0;max-width:77ch}#atlas h2{margin:28px 0 12px}#atlas h3{margin:14px 0 8px}#atlas .r{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:18px 0}#atlas button{text-align:left;line-height:1.5}#atlas button[aria-pressed=true],#atlas button:hover{color:white;background:#116662}#atlas section{padding:15px 20px;background:#f1f6f5;border-radius:14px;margin:12px 0}#atlas summary{font-weight:bold;cursor:pointer;padding:10px 0}#atlas details{border-bottom:1px solid #c7dbd8}#atlas a{overflow-wrap:anywhere}#atlas select{max-width:100%}#atlas .rowlinks{display:flex;gap:7px;flex-wrap:wrap}#atlas h1{max-width:27ch}#atlas .source{font-size:14px;display:block;margin:6px 0}#atlas .over{font-size:14px;font-weight:bold;color:#0f6761}#atlas .lead{color:#4a625d;font-size:17px}#atlas .warn{border-left:4px solid #b27a47;background:#fff6ea}
+</style>
+<section id="atlas"></section>
+<script>
+(()=>{
+const data=JSON.parse(document.getElementById('raw').textContent),a=data.atlas,t=data.tables,root=document.getElementById('atlas')
+const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const button=(act,k,s,active=false)=>'<button data-atlas="'+act+'" data-code="'+esc(k)+'" aria-pressed="'+active+'">'+esc(s)+'</button>'
+const ref=x=>'<a class="source" rel="noreferrer" target="_blank" href="'+esc(x.url)+'">'+esc(x.title||x.source)+'</a>'
+const refset=(g,ids)=>ids.map(k=>ref(g.sources[k]||t.source.find(x=>x.id===k))).join('')
+const path=id=>button('path',id,a.route[id].gene+' · '+a.route[id].title)
+const menu={gene:'Investigations',sym:'Symptoms',group:'Convergence',review:'Candidate review'}
+let view='gene',gene='TNXB',sym='Joint giving way',current=''
+function geneHeader(g){
+ const other=a.signal[g.signal].filter(v=>v!==g.gene)
+ return '<h2>'+esc(g.gene)+' · '+esc(g.label)+'</h2><div class="over">'+esc(g.kind)+'</div><p>'+esc(g.genetics)+'</p><section class="warn">'+esc(g.limits)+(other.length?'<p>Shared evidence with '+esc(other.join(', '))+'</p>':'')+'</section>'+(g.refs?refset(g,g.refs):ref(a.study[g.study]))
+}
+function draw(){
+ document.getElementById('shell').hidden=true;document.querySelector('header').hidden=true;root.hidden=false
+ let h='<div class="over">hEDS RESEARCH ATLAS</div><h1>From genetic evidence to possible symptoms</h1><p class="lead">All complete pathways are hypotheses. No symptom identifies a genetic change.</p><div class="r">'+Object.entries(menu).map(([k,v])=>button('view',k,v,view===k)).join('')+button('old','','Original KLK15 explorer')+'</div>'
+ if(view==='gene'){
+ const g=a.gene[gene]
+ h+='<div class="r">'+Object.keys(a.gene).map(k=>button('gene',k,k,gene===k)).join('')+'</div>'+geneHeader(g)+'<h2>Investigated pathways</h2><div class="rowlinks">'+Object.values(a.route).filter(p=>p.gene===gene).map(p=>button('path',p.id,p.title+(p.endpoints.length?'':' · No symptom'),current===p.id)).join('')+'</div>'
+ }else if(view==='sym'){
+ const x=a.experience[sym]
+ h+='<label>Experience <select id="experience">'+Object.keys(a.experience).sort().map(k=>'<option '+(sym===k?'selected':'')+'>'+esc(k)+'</option>').join('')+'</select></label><p>Comparison to the selected hEDS clinical reference · '+esc(x.degree)+'</p>'
+ for(const [id,d] of x.overlay){const c=t.clinical.find(c=>c.id===id);h+='<p>'+esc(d+' · '+c.label+' · '+c.note)+'</p>'}
+ h+='<div class="rowlinks">'+x.paths.map(path).join('')+'</div>'
+ }else if(view==='group'){
+ h+='<p>These comparisons do not create new causal links. Two routes may share a symptom alone.</p>'
+ for(const g of Object.values(a.group))h+='<section><div class="over">'+esc(g.kind)+'</div><h3>'+esc(g.title)+'</h3><p>'+esc(g.why)+'</p><p>'+esc(g.check)+'</p><div class="rowlinks">'+g.members.map(path).join('')+'</div></section>'
+ for(const v of Object.values(a.signal).filter(v=>v.length>1))h+='<p>Count as one genetic observation · '+esc(v.join(' / '))+'</p>'
+ }else{
+ for(const g of Object.values(a.candidate))h+='<details><summary>'+esc(g.gene+' · '+g.kind)+'</summary>'+geneHeader(g)+'<p>'+esc(g.next)+'</p></details>'
+ }
+ if(current){
+ const p=a.route[current],g=a.gene[p.gene]
+ h+='<article id="chosen"><h2>'+esc(g.gene+' · '+p.title)+'</h2><p>'+esc(p.tissue)+' · '+p.status+'</p><section class="warn"><b>Assumption</b><p>'+esc(p.assumption)+'</p></section>'
+ if(g.gene==='KLK15'){const rec=t.path.find(x=>x.id===p.id),o=t.anchor.find(x=>x.id===rec.anchor);h+='<p>'+esc(o.observation+' '+o.limits)+'</p>'+refset(g,o.refs)}
+ p.stages.forEach((st,i)=>{
+ const legacy=typeof st==='string',s=legacy?t.topic.find(x=>x.id===st):st
+ h+='<section><div class="over">Layer '+(i+1)+'</div><h3>'+esc(s.title||s.label)+'</h3>'+(legacy?t.event.filter(x=>x.topic===st).map(x=>'<p>'+esc(x.grade+' · '+x.claim)+'</p>').join(''):'<p>'+esc(s.plain)+'</p><p>'+esc(s.grade+' · '+s.detail)+'</p>')+refset(g,s.refs)+'</section>'
+ })
+ h+='<p>'+esc(p.alternative)+'</p><h3>How it might change over time</h3><p>E means hypothetical. U means unresolved. The references describe the background physiology.</p>'+p.time.map((v,i)=>'<p><b>'+['Baseline','Trigger','Amplification','Duration','Recovery','Recurrence','Counterevidence'][i]+'</b> · '+p.timeStatus[i]+' · '+esc(v)+'</p>').join('')
+ for(const e of p.endpoints)h+='<section>'+button('sym',e.symptom,e.symptom)+'<p>'+esc(e.detail)+'</p>'+(e.check?'<b>'+esc(e.check.test)+'</b><p>'+esc(e.check.when+' '+e.check.measures+' '+e.check.limits)+'</p>'+ref(e.check):'')+'</section>'
+ h+='</article>'
+ }
+ root.innerHTML=h
+}
+root.addEventListener('click',e=>{
+ const b=e.target.closest('[data-atlas]');if(!b)return
+ const {atlas,code}=b.dataset;current=''
+ if(atlas==='old'){root.hidden=true;document.getElementById('shell').hidden=false;document.querySelector('header').hidden=false;window.scrollTo(0,0);return}
+ if(atlas==='view')view=code
+ if(atlas==='gene')gene=code
+ if(atlas==='sym'){sym=code;view='sym'}
+ if(atlas==='path'){current=code;view='gene';gene=a.route[code].gene}
+ draw();if(current)document.getElementById('chosen').scrollIntoView();else scrollTo(0,0)
+})
+root.addEventListener('change',e=>{if(e.target.id==='experience'){sym=e.target.value;current='';draw()}})
+const home=document.createElement('button');home.textContent='All investigations';home.onclick=draw;document.querySelector('header').prepend(home);draw()
+})()
+</script>

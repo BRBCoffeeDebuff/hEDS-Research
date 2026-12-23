@@ -1,0 +1,509 @@
+{
+  "gene": "KCP",
+  "label": "c.169C>T · p.Arg57Ter",
+  "kind": "Early stop variant in an exploratory hEDS exome study",
+  "signal": "kcpr57ter",
+  "genetics": "KCP encodes a secreted protein that changes how cells receive BMP, TGF-β and activin signals. A 2026 journal study reported the same early stop variant in two unrelated participants among 22 people with hEDS, patients 4 and 11 in Table 5 and the discussion. The authors selected heterozygous variants under a dominant model. Their population frequency ceiling for stop variants was 1%. This is a filtering rule. The two observations do not estimate population frequency.",
+  "limits": "The study identified 114 candidate variants across 103 genes. The stop could reduce the amount of functional KCP, but production, secretion and activity were not measured in carriers. One intact copy could suffice. The report does not establish familial transmission, enrichment over controls, independent replication or a link between this variant and any specific symptom.",
+  "refs": [
+    "kcstudy",
+    "kcbmp",
+    "kcdual"
+  ],
+  "sources": {
+    "kcstudy": {
+      "title": "Journal of Clinical Medicine · 2026 exome study, methods, Table 5 and discussion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13207121/"
+    },
+    "kcbmp": {
+      "title": "KCP binding to BMP7 and injury susceptibility in mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15793581/"
+    },
+    "kcdual": {
+      "title": "KCP suppression of TGF-β and activin signaling in renal epithelia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16738323/"
+    },
+    "kcrenal": {
+      "title": "KCP expression and recovery after acute and chronic kidney injury in mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23539757/"
+    },
+    "kcaki": {
+      "title": "Merck Manual · Acute kidney injury",
+      "url": "https://www.merckmanuals.com/en-ca/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki"
+    },
+    "kcvolume": {
+      "title": "Merck Manual · Volume overload",
+      "url": "https://www.merckmanuals.com/en-ca/professional/nephrology/fluid-metabolism/volume-overload"
+    },
+    "kcpepo": {
+      "title": "Interstitial TGF-β signaling and erythropoietin in experimental kidney fibrosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33705825/"
+    },
+    "kcanemia": {
+      "title": "NIDDK · Anemia in chronic kidney disease",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/anemia"
+    },
+    "kcfoll": {
+      "title": "Activin and follistatin during renal recovery in rats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11461941/"
+    },
+    "kctubule": {
+      "title": "Role of activin and follistatin in tubular regeneration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11451589/"
+    },
+    "kcskin": {
+      "title": "Activin and wound fibroblasts in mouse scar formation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7248062/"
+    },
+    "kcscar": {
+      "title": "BMJ · Skin scarring and functional assessment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1125033/"
+    },
+    "kcbone": {
+      "title": "KCP and BMP2-induced osteoblast differentiation in mouse cells",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10315795/"
+    },
+    "kcfeedback": {
+      "title": "BMP2 stimulates Kcp expression in osteoblasts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39139593/"
+    },
+    "kcbreak": {
+      "title": "Fracture healing physiology and delayed union",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6120140/"
+    },
+    "kcxray": {
+      "title": "American Academy of Orthopaedic Surgeons · Nonunions",
+      "url": "https://www.orthoinfo.org/en/diseases--conditions/nonunions/"
+    },
+    "kcmet": {
+      "title": "KCP in adipose tissue and energy use in mice · Figures 1 and 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5454091/"
+    },
+    "kccold": {
+      "title": "MedlinePlus · Cold intolerance",
+      "url": "https://medlineplus.gov/ency/article/003095.htm"
+    },
+    "kcliver": {
+      "title": "KCP and liver steatosis in mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27514479/"
+    },
+    "kcsilent": {
+      "title": "NIDDK · Symptoms of metabolic fatty liver disease",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/symptoms-causes"
+    }
+  },
+  "routes": [
+    {
+      "id": "kctubular",
+      "title": "Fluid retention after a kidney injury",
+      "system": "Renal",
+      "tissue": "Kidney tubules and the surrounding tissue",
+      "assumption": "An independent kidney injury, less functional KCP in the affected tissue and sufficient loss of kidney function to impair fluid balance would all be required.",
+      "alternative": "The unaffected kidney or remaining filtration capacity could compensate. Local swelling alone is weak evidence of a kidney problem.",
+      "stages": [
+        {
+          "title": "Helping cells receive a repair signal",
+          "plain": "KCP helps a signal called BMP7 reach its receptor on a kidney cell. If too little working KCP were available, an injured cell might receive less of this signal.",
+          "detail": "KCP binds BMP7 and enhances ligand access to type I BMP receptors, increasing SMAD1 phosphorylation in experimental systems. Effects of p.Arg57Ter on extracellular KCP are unmeasured.",
+          "grade": "D",
+          "refs": [
+            "kcbmp",
+            "kcstudy"
+          ]
+        },
+        {
+          "title": "Repairing damaged tubules",
+          "plain": "Kidney tubules help regulate salt and water. Mice lacking KCP had more damage after kidney injury. In separate experiments, mice making extra KCP recovered better.",
+          "detail": "Kcp-null mice had lower phospho-SMAD1 and greater post-injury tubular pathology. Transgenic expression attenuated experimental renal injury. These models also change TGF-β responses.",
+          "grade": "D",
+          "refs": [
+            "kcbmp",
+            "kcrenal"
+          ]
+        },
+        {
+          "title": "Retaining salt and water",
+          "plain": "If kidney recovery were poor enough to limit salt and water removal, extra fluid could build up in the circulation and move into surrounding tissues.",
+          "detail": "Substantial residual dysfunction could promote sodium retention and extracellular volume expansion. This requires impaired whole-kidney function beyond local repair changes.",
+          "grade": "E",
+          "refs": [
+            "kcaki",
+            "kcvolume"
+          ]
+        }
+      ],
+      "time": [
+        "No loss of kidney function follows from the variant alone.",
+        "A separate kidney injury would have to occur.",
+        "Continued retention could increase fluid accumulation.",
+        "No recovery interval is known for human carriers.",
+        "Restored salt and water removal could reduce swelling.",
+        "A new injury or persistent dysfunction could lead to renewed retention.",
+        "The mouse studies used complete loss or added expression. Neither reproduces the heterozygous finding."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Swelling",
+          "plain": "Following kidney injury, retained fluid could show up as swollen legs or puffiness elsewhere.",
+          "detail": "Volume overload after inadequate renal recovery is a conditional explanation for edema. It is distinct from urinary protein loss.",
+          "check": {
+            "test": "Kidney function and fluid balance assessment",
+            "when": "New swelling or falling urine output after possible kidney injury calls for prompt clinical assessment.",
+            "measures": "A clinician can compare serum creatinine with prior values, review urine output and check for excess fluid. Worsening function alongside fluid accumulation supports a renal contribution.",
+            "limits": "Stable function and no signs of excess fluid weaken this pathway. A single early result can miss change. These measures cannot determine BMP7 signaling.",
+            "source": "Merck Manual · Acute kidney injury",
+            "url": "https://www.merckmanuals.com/en-ca/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kcpepodrive",
+      "title": "Oxygen delivery when kidney disease affects blood production",
+      "system": "Renal",
+      "tissue": "Kidney interstitial cells, marrow and circulating red cells",
+      "assumption": "This requires established kidney disease in which reduced KCP alters TGF-β activity near cells that make erythropoietin. No carrier data demonstrate this.",
+      "alternative": "Many factors influence red cell production. Kidney disease may exist without anemia, and anemia can occur without kidney disease.",
+      "stages": [
+        {
+          "title": "Limiting a tissue repair signal",
+          "plain": "KCP can keep a repair signal called TGF-β from reaching some receptors. Less working KCP could let the signal act more strongly after kidney damage.",
+          "detail": "KCP suppresses TGF-β1-dependent SMAD2/3 signaling in renal epithelial models. Transfer to neighboring erythropoietin-producing interstitial cells is untested.",
+          "grade": "D",
+          "refs": [
+            "kcdual",
+            "kcrenal"
+          ]
+        },
+        {
+          "title": "Sending a message to bone marrow",
+          "plain": "Kidney cells normally release a hormone called erythropoietin that tells bone marrow to make red blood cells. In injured mouse kidneys, blocking part of the TGF-β response preserved production of this hormone.",
+          "detail": "Removing TGF-β receptor 2 in mouse interstitial cells preserved erythropoietin after ureteral obstruction without eliminating collagen deposits. This experiment did not manipulate KCP.",
+          "grade": "D",
+          "refs": [
+            "kcpepo"
+          ]
+        },
+        {
+          "title": "Carrying oxygen during exertion",
+          "plain": "With persistently low hormone output, the marrow might make fewer red cells. If anemia followed, each volume of blood would carry less oxygen during activity.",
+          "detail": "An inadequate erythropoietin response in chronic kidney disease can contribute to anemia and reduced oxygen carriage. The upstream KCP link remains a projection.",
+          "grade": "E",
+          "refs": [
+            "kcanemia",
+            "kcpepo"
+          ]
+        }
+      ],
+      "time": [
+        "Ordinary kidney function generally supports red cell production.",
+        "Sustained kidney disease would need to interfere with that support.",
+        "A fall in hemoglobin could make physical effort more demanding.",
+        "There is no variant-specific timeline for anemia.",
+        "Improved oxygen carriage could reduce a related activity limit.",
+        "Recurrence would require anemia to return or persist.",
+        "The receptor study protected hormone output despite persistent collagen deposits. Scarring alone cannot establish this mechanism."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Exertional breathlessness",
+          "plain": "If anemia developed, walking uphill might leave someone more short of breath than usual.",
+          "detail": "Low hemoglobin can reduce oxygen delivery during exercise. The symptom itself cannot establish anemia or its origin.",
+          "check": {
+            "test": "Complete blood count and iron assessment",
+            "when": "Breathlessness or reduced stamina occurs in someone with known chronic kidney disease.",
+            "measures": "Hemoglobin measures whether anemia is present. Iron studies and kidney history help a clinician judge contributors and whether treatment is likely to help.",
+            "limits": "Normal hemoglobin during symptoms weighs against this anemia pathway. Low hemoglobin cannot identify a KCP effect or prove that erythropoietin is the cause.",
+            "source": "NIDDK · Anemia in chronic kidney disease",
+            "url": "https://www.niddk.nih.gov/health-information/kidney-disease/anemia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kcactivin",
+      "title": "Regrowth of kidney tubules after reduced blood flow",
+      "system": "Renal",
+      "tissue": "Injured renal tubular epithelium",
+      "assumption": "KCP would have to be present and limiting in an injured tubule where activin A controls regrowth.",
+      "alternative": "Stop at tubular regeneration. The evidence does not establish enough loss of filtration to predict an experience, and other activin-binding proteins could dominate.",
+      "stages": [
+        {
+          "title": "Holding back activin",
+          "plain": "KCP can reduce the signal that a protein called activin A sends to kidney cells. Activin and BMP7 can respond in opposite ways to the same amount of KCP.",
+          "detail": "In renal epithelial experiments KCP inhibited activin A signaling through SMAD2/3 while enhancing BMP signaling. This separates two ligand-specific effects.",
+          "grade": "D",
+          "refs": [
+            "kcdual",
+            "kcbmp"
+          ]
+        },
+        {
+          "title": "Balancing a local signal after injury",
+          "plain": "After researchers temporarily interrupted kidney blood flow in rats, injured tubules showed more of an activin component and less of its inhibitor, follistatin.",
+          "detail": "Renal ischemia induced tubular activin βA expression and lowered local follistatin. Experiments implicate activin restraint in epithelial regeneration. They do not isolate KCP.",
+          "grade": "D",
+          "refs": [
+            "kcfoll",
+            "kctubule"
+          ]
+        },
+        {
+          "title": "Replacing injured lining cells",
+          "plain": "If activin remained unusually active, damaged tubules might replace cells more slowly. There is no measurement of this balance in people with this variant.",
+          "detail": "A KCP-dependent delay in tubular regeneration remains unresolved. Whole-organ reserve could preserve function despite a local change.",
+          "grade": "U",
+          "refs": [
+            "kcfoll",
+            "kctubule",
+            "kcdual"
+          ]
+        }
+      ],
+      "time": [
+        "Tubules maintain their lining without a known carrier-specific deficit.",
+        "A temporary loss of kidney blood flow is the model trigger.",
+        "Reduced local restraint might prolong activin signaling.",
+        "Persistence in human tissue is unknown.",
+        "Follistatin or other local responses could restore balance.",
+        "Repeat injury would be a new event. No recurring syndrome is established.",
+        "Evidence for regeneration concerns a different activin inhibitor and cannot establish KCP dependence."
+      ],
+      "endpoints": []
+    },
+    {
+      "id": "kcscarflex",
+      "title": "How a scar might become less flexible",
+      "system": "Skin",
+      "tissue": "Dermal wound fibroblasts and a remodeling scar",
+      "assumption": "Skin near a healing wound would have to contain enough active KCP to influence local activin A. This tissue transfer is untested.",
+      "alternative": "Tension across the wound and its depth influence stiffness. Other binding proteins may govern activin exposure in skin.",
+      "stages": [
+        {
+          "title": "Controlling a signal outside cells",
+          "plain": "In experiments with kidney cells, KCP limited how strongly cells responded to activin A. It is unknown whether KCP plays the same part near a skin wound.",
+          "detail": "KCP inhibited activin A-mediated SMAD2/3 responses in renal epithelial systems. Dermal availability and sensitivity to reduced KCP remain unresolved.",
+          "grade": "D",
+          "refs": [
+            "kcdual"
+          ]
+        },
+        {
+          "title": "Building the scar",
+          "plain": "Cells called fibroblasts make the framework of a scar. In mice with excess activin at wounds, these cells changed the way they made and joined collagen fibers.",
+          "detail": "Experimental activin overexpression altered fibroblast matrix programs, collagen telopeptide hydroxylation and cross-linking. The intervention increased activin directly.",
+          "grade": "D",
+          "refs": [
+            "kcskin"
+          ]
+        },
+        {
+          "title": "Moving the repaired skin",
+          "plain": "The mouse scars were stiffer. If a human scar became less able to stretch over a moving joint, it could tug when the joint bends.",
+          "detail": "Reduced scar deformability could limit local excursion or concentrate tension during motion. Stiffness alone does not establish a fixed contracture.",
+          "grade": "E",
+          "refs": [
+            "kcskin",
+            "kcscar"
+          ]
+        }
+      ],
+      "time": [
+        "A healed surface can still have changing tissue underneath.",
+        "An injury activates wound fibroblasts.",
+        "Further collagen maturation could make a stiff region more apparent.",
+        "The human time course under this hypothesis is unknown.",
+        "Later remodeling might improve flexibility.",
+        "Pulling could recur with movement across the same scar.",
+        "The skin experiment increased activin. It did not establish that reduced KCP raises activin in skin."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Scar tightness",
+          "plain": "A healed area might feel as if it is pulling when a nearby joint moves.",
+          "detail": "Reduced scar excursion coinciding with movement could explain localized tightness.",
+          "check": {
+            "test": "Scar mobility and range of motion examination",
+            "when": "A scar feels tight or appears to limit movement.",
+            "measures": "A clinician can watch the scar during movement and compare joint range over time. A tethered area that limits motion supports a local mechanical contribution.",
+            "limits": "Full motion makes a fixed contracture less likely but can coexist with discomfort. The exam cannot determine how collagen was cross-linked or which signal affected it.",
+            "source": "BMJ · Skin scarring and functional assessment",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1125033/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kcbonebridge",
+      "title": "Building new bone across a healing fracture",
+      "system": "Skeletal",
+      "tissue": "Osteoblasts and mineralizing fracture repair tissue",
+      "assumption": "A fracture must already exist. Local KCP would have to be reduced enough to limit new bone formation despite other repair signals.",
+      "alternative": "Mechanical stability and blood supply matter independently. Cell culture cannot establish risk of a fracture or failed union in carriers.",
+      "stages": [
+        {
+          "title": "Strengthening a bone-building signal",
+          "plain": "In mouse cells, KCP helps a signal called BMP2 guide immature cells toward becoming bone-forming cells.",
+          "detail": "KCP enhanced BMP2-induced SMAD signaling and osteoblast differentiation in mouse cell models. Translation to heterozygous human KCP dosage is unknown.",
+          "grade": "D",
+          "refs": [
+            "kcbone"
+          ]
+        },
+        {
+          "title": "Adding mineral to the repair",
+          "plain": "BMP2 also prompted bone-forming cells to make more KCP. When researchers reduced KCP, these cells still added minerals, but less effectively.",
+          "detail": "BMP2 induced Kcp expression through a SMAD-sensitive process. Kcp suppression partly reduced differentiation and mineralization, consistent with positive feedback in culture.",
+          "grade": "D",
+          "refs": [
+            "kcfeedback"
+          ]
+        },
+        {
+          "title": "Joining the broken ends",
+          "plain": "A healing fracture needs new tissue to harden and carry force. If bone formation lagged, the gap might stay sensitive when the limb takes weight.",
+          "detail": "In a fracture healing through callus formation, delayed mineralized bridging could prolong local mechanical strain. Human fracture healing with this variant has not been studied.",
+          "grade": "E",
+          "refs": [
+            "kcbreak",
+            "kcxray"
+          ]
+        }
+      ],
+      "time": [
+        "This mechanism requires an existing bone injury.",
+        "A fracture recruits cells that form new bone.",
+        "Ongoing strain at an incompletely bridged gap could sustain pain.",
+        "Healing time varies by fracture. No extra delay has been measured for this variant.",
+        "New bridging bone could provide stability as healing progresses.",
+        "Pain might recur with loading while healing remains incomplete.",
+        "Kcp suppression only partially reduced mineralization in cells. Failure of human fracture union cannot be inferred."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Persistent pain at a healing fracture",
+          "plain": "Pain might continue at the original break, especially when the limb is used.",
+          "detail": "Focal load-related pain after a fracture could accompany delayed union. Pain alone is insufficient to diagnose it.",
+          "check": {
+            "test": "Orthopedic examination and comparison of fracture X-rays",
+            "when": "Pain persists at a known fracture and healing appears slower than expected for that injury.",
+            "measures": "An orthopedist can compare tenderness, stability and new bone on serial images. Little progress toward bridging the break supports further evaluation of healing.",
+            "limits": "Progressive bridging makes a persistent gap less likely. X-rays cannot attribute a delay to BMP2 signaling or KCP.",
+            "source": "American Academy of Orthopaedic Surgeons · Nonunions",
+            "url": "https://www.orthoinfo.org/en/diseases--conditions/nonunions/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kcheatbalance",
+      "title": "Energy use and sensitivity to cold",
+      "system": "Metabolic",
+      "tissue": "Heat-producing fat and whole-body thermal balance",
+      "assumption": "A change in energy use would have to reduce heat available under ordinary conditions despite normal compensatory responses. Cold intolerance has not been demonstrated in carriers.",
+      "alternative": "Insulation, circulation and perception all affect warmth. Mouse results during actual cold exposure argue against a simple failure to generate heat.",
+      "stages": [
+        {
+          "title": "Balancing signals in fat cells",
+          "plain": "KCP can increase how strongly cells respond to some BMP signals while limiting responses to TGF-β. These signals help shape how fat cells use energy.",
+          "detail": "KCP overexpression shifted adipose signaling toward phospho-SMAD1 and away from phospho-SMAD3. Cultured adipocytes responded differently to BMP7 and TGF-β1.",
+          "grade": "D",
+          "refs": [
+            "kcmet"
+          ]
+        },
+        {
+          "title": "Using energy at rest",
+          "plain": "On a high-fat diet, mice without KCP used less energy than comparison mice. Under other conditions the difference was less clear.",
+          "detail": "Energy expenditure was lower in Kcp-null mice on a high-fat diet. Energy expenditure under ordinary chow and responses to a cold challenge did not show the same separation.",
+          "grade": "D",
+          "refs": [
+            "kcmet"
+          ]
+        },
+        {
+          "title": "Matching heat supply to heat loss",
+          "plain": "If less heat were available in a cool room and the body could not compensate, a person might feel colder. The animal findings leave this step particularly uncertain.",
+          "detail": "Transfer from whole-body energy expenditure to perceived cold requires inadequate thermal compensation. Figure 2E showed preserved increases in energy expenditure during cold exposure across genotypes.",
+          "grade": "E",
+          "refs": [
+            "kcmet",
+            "kccold"
+          ]
+        }
+      ],
+      "time": [
+        "Thermal comfort depends on both heat production and heat loss.",
+        "A cool environment increases the need to conserve or generate heat.",
+        "Sustained heat loss could expose a limited reserve if one existed.",
+        "There is no known human onset or duration.",
+        "Warming could ease discomfort regardless of mechanism.",
+        "Symptoms might recur in similar surroundings for many reasons.",
+        "Cold-exposed mice increased energy expenditure across genotypes. The study supplies no clear deficit in cold defense."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Cold intolerance",
+          "plain": "A person might feel unusually cold in a room others find comfortable. This is a particularly uncertain prediction.",
+          "detail": "Subjective generalized cold sensitivity is distinct from measured hypothermia and localized cold digits.",
+          "check": {
+            "test": "Cold sensitivity history and physical examination",
+            "when": "An unusual sensitivity to everyday temperatures persists or worsens.",
+            "measures": "The clinician reviews when it happens, how others experience the same conditions and whether the whole body or only an extremity is involved. This can clarify the pattern.",
+            "limits": "A normal visit can miss situational discomfort. The history cannot identify heat production by fat cells or distinguish KCP effects from other causes.",
+            "source": "MedlinePlus · Cold intolerance",
+            "url": "https://medlineplus.gov/ency/article/003095.htm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kcliverchange",
+      "title": "Liver fat storage under metabolic stress",
+      "system": "Hepatic",
+      "tissue": "Hepatocytes and liver connective tissue",
+      "assumption": "An independent metabolic challenge would have to interact with reduced KCP activity in the liver. The association study did not measure this.",
+      "alternative": "Stop at a liver tissue change. Even established liver fat accumulation is frequently silent, so the mouse data cannot predict a specific symptom.",
+      "stages": [
+        {
+          "title": "Adjusting signals in liver tissue",
+          "plain": "KCP can limit a signal called TGF-β. In mice producing extra KCP in the liver, one sign of that signal reaching the cell interior fell.",
+          "detail": "Hepatic transgenic KCP expression reduced phospho-SMAD3. Other signaling effects, including BMP modulation, could also contribute.",
+          "grade": "D",
+          "refs": [
+            "kcliver"
+          ]
+        },
+        {
+          "title": "Changing how cells handle fat",
+          "plain": "As mice without KCP aged or ate a high-fat diet, their livers were more prone to accumulating fat. The pattern of active genes in the tissue changed as well.",
+          "detail": "Kcp-null mice showed altered liver transcript profiles and susceptibility to steatosis under age or dietary challenge. Extra KCP reduced pathology in a different experimental group.",
+          "grade": "D",
+          "refs": [
+            "kcliver"
+          ]
+        },
+        {
+          "title": "Possible scarring over time",
+          "plain": "Some mice also developed more liver scarring. The evidence does not tell us whether a person with one changed gene copy would develop any of these changes.",
+          "detail": "Steatosis and fibrosis in null animals do not establish the sequence of events, penetrance or symptoms in heterozygous people. Human metabolic liver disease can be asymptomatic.",
+          "grade": "U",
+          "refs": [
+            "kcliver",
+            "kcsilent"
+          ]
+        }
+      ],
+      "time": [
+        "No baseline liver abnormality is established in carriers.",
+        "Age or a dietary challenge affected the mouse models.",
+        "Continued metabolic injury could add to scarring in susceptible tissue.",
+        "No carrier-specific latency is known.",
+        "Reversibility cannot be inferred from transgenic protection.",
+        "No recurrence pattern has been shown.",
+        "The animal models changed whole-gene dosage. Human liver changes can be silent even when substantial."
+      ],
+      "endpoints": []
+    }
+  ]
+}

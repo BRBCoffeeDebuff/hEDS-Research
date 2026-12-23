@@ -1,8 +1,38 @@
 # Evidence, boundaries and data model
 
-## Single research question
+## Independent investigations
 
-For **NM_017509.3(KLK15):c.677G>A, p.Gly226Asp, rs113529853**, which direct observations and molecular functions could propagate through three layers of physiological activity, and how do the resulting candidate experiences compare with clinical descriptions of hEDS? G226D is the only seed. Other genes appear only as downstream context, partners, regulators or comparisons.
+Each review starts with what a human study actually measured. Variant segregation, a small case series, a preliminary deletion association, regional association and genetically predicted expression answer different questions. Check the [genetic register](reports/candidates.md) for the study, identifier, assignment limits, population and competing explanations. Read article and preprint versions of one study as one source of evidence. The SLC39A13, MADD and PSMC3 leads share a linked signal. A record under review cannot supply an endpoint.
+
+The five additional [investigations](data/investigations) begin with an explicit assumption between the genetic observation and a biological change. Layer 1 describes a local molecular function. Layer 2 describes how a dependent activity might change. Layer 3 describes the physiological consequence in a tissue or system. Each layer contains a plain-language account, technical claim, evidence code and local source keys. Transfers across variants, genotypes, species, tissues or diseases need their own qualification. A confirmed local process never upgrades the complete route. Routes can end with a contradiction or an unresolved transfer. A potential experience is a separate E projection after layer 3.
+
+C means general physiology, D means evidence from another setting, E means a hypothesis, and U marks an unresolved step. The original KLK15 A and B study labels are explained below. In the guide, G identifies the genetic starting observation, including a predicted expression signal. No code implies a probability. Citations on hypotheses support the underlying observations. They do not prove the proposed transfer.
+
+### Convergence and symptoms
+
+[Comparison groups](data/groups.psv) list a stable ID, relationship, title, member routes, rationale and clinical distinction. Mechanism denotes a shared activity. Physiology indicates a common process that could be reached in different ways. Counterpoint records a divergent direction or competing observation. These comparisons cannot be walked as causal edges. Symptom-only pairs are computed separately when no shared process has been assigned. New experience names and clinical comparisons live in [experiences.json](data/experiences.json). The builder collects all endpoints before joining the hEDS reference set. A missing match is limited to the sources reviewed. The original clinical report covers the KLK15 subset. Use [all symptoms](reports/all-symptoms.md) for the combined comparison.
+
+The route-specific timing questions are baseline, trigger, amplification, duration, recovery, recurrence and counterevidence, in that order. The original [KLK15 timing file](data/klk-time.psv) holds the route ID and six questions. The builder adds a conservative duration statement by process. New routes include all seven. The builder marks explicit uncertainty phrases U and treats the other timing proposals as E. These labels are descriptive. A genetic observation alone cannot account for transitions into or out of an episode. Background studies provide context for each route. The series contains no patient timelines.
+
+### Reuse and validation
+
+`graph.json` schema 2 stores the original KLK15 tables and statistics alongside `atlas` and `atlasStats`. The contents of `atlas.json` equal the atlas field. KLK15 stage IDs resolve against the original topic and event tables. Other routes carry their own stage objects and use gene-local citations. For changes, edit source files, rebuild, run the regression tests, inspect rejected transfers and verify each study and clinical assessment before release. Structural tests cannot validate a clinical hypothesis. [atlas.sql](atlas.sql) supplies the additional PostgreSQL views in the fresh rebuild.
+
+```sql
+SELECT * FROM heds_graph.atlas_errors;
+SELECT gene, path, layer, title, events FROM heds_graph.investigation_step
+WHERE path='tnxb-tnxmeal' ORDER BY layer;
+SELECT * FROM heds_graph.time_course WHERE path='tnxb-tnxmeal';
+SELECT gene,path,projection FROM heds_graph.investigation_symptom
+WHERE symptom='Joint giving way' ORDER BY gene;
+SELECT * FROM heds_graph.process_member WHERE process='restraint';
+```
+
+The rest of this document describes the preserved KLK15 subgraph. Its original counts and rules apply within that investigation.
+
+## Original KLK15 research question
+
+For **NM_017509.3(KLK15):c.677G>A, p.Gly226Asp, rs113529853**, which direct observations and molecular functions could propagate through three layers of physiological activity, and how do the resulting candidate experiences compare with clinical descriptions of hEDS? G226D is the only seed in the original KLK15 tables. Other genes appear only as downstream context, partners, regulators or comparisons.
 
 ### Study extraction
 

@@ -13,3 +13,7 @@ SELECT count(*) FILTER (WHERE matches>0) equivalent,count(*) FILTER (WHERE match
 SELECT kind, count(*) FROM anchor GROUP BY kind ORDER BY kind;
 SELECT category, count(*) FROM clinical GROUP BY category ORDER BY category;
 SELECT count(*) AS retired_schemas FROM pg_namespace WHERE nspname IN ('kg','v1','physiology');
+SELECT * FROM heds_graph.atlas_errors;
+SELECT gene,count(*) AS routes,count(*) FILTER(WHERE status='No symptom assigned') AS stops FROM heds_graph.investigation_path GROUP BY gene;
+SELECT count(*) AS projections,count(DISTINCT symptom) AS symptoms FROM heds_graph.investigation_symptom;
+SELECT signal,array_agg(gene ORDER BY gene) AS competing_genes FROM heds_graph.investigation GROUP BY signal HAVING count(*)>1;

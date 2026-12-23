@@ -1,0 +1,522 @@
+{
+  "gene": "SLC39A13",
+  "label": "rs61897432 · p.Thr20Ala and linked variants",
+  "kind": "Gene-based association in an hEDS GWAS preprint",
+  "signal": "chr11-linked",
+  "genetics": "SLC39A13 encodes ZIP13, a protein involved in moving metals within cells. A 2025 preprint combined three studies of 1,815 hEDS cases and 5,008 controls. SLC39A13 passed the gene-based threshold at P = 1.8 × 10⁻⁶. The common missense variant rs61897432 had estimated minor allele frequencies of 15% in cases and 13% in controls. Its individual P = 4.8 × 10⁻⁶ did not reach genome-wide significance. The authors predicted p.Thr20Ala to be benign.",
+  "limits": "Highly correlated chromosome 11 variants implicate SLC39A13, MADD and PSMC3 in the same interval (r² > 0.90 in a European reference population). These are competing explanations for one signal. Independent confirmation of a causal SLC39A13 allele or a change in ZIP13 activity is lacking here. Rare damaging variants in both copies cause a separate condition called spondylodysplastic EDS. Its findings and complete gene deletion in animals cannot be assigned to this common variant.",
+  "refs": [
+    "zassoc",
+    "zrare",
+    "ziron",
+    "zzinc"
+  ],
+  "sources": {
+    "zassoc": {
+      "title": "hEDS GWAS meta-analysis · 2025 preprint, Figure 3 and Supplementary Tables 11–12",
+      "url": "https://www.medrxiv.org/content/10.1101/2025.09.19.25336146v1.full"
+    },
+    "zrare": {
+      "title": "Recessive SLC39A13 disorder · Joint findings and collagen analysis, Table 5",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2427271/"
+    },
+    "ziron": {
+      "title": "Mammalian ZIP13 and iron distribution · Figures 2–5 and Supplementary Figure 4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11685566/"
+    },
+    "zzinc": {
+      "title": "ZIP13 metal distribution · Competing models of zinc handling",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797780/"
+    },
+    "zproc": {
+      "title": "Type I collagen biosynthesis · Hydroxylation and helix stability",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9496548/"
+    },
+    "zsignal": {
+      "title": "ZIP13 in connective tissue · Tooth, skin and SMAD findings, Figures 2, 3 and 7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2575416/"
+    },
+    "zderm": {
+      "title": "Dermal collagen and dermatan sulfate in Zip13-deficient mice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4667654/"
+    },
+    "zsuture": {
+      "title": "Collagen in wound healing · Remodeling and tensile strength",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8151502/"
+    },
+    "zscar": {
+      "title": "BMJ · Stretched skin scars",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1125033/"
+    },
+    "zcap": {
+      "title": "Small vessel support and bruising in collagen disorders",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15566352/"
+    },
+    "zcornea": {
+      "title": "Corneal collagen, shape and transparency",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5425665/"
+    },
+    "zeyes": {
+      "title": "Recessive SLC39A13 variants · Eye findings and comparison with earlier cases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7231014/"
+    },
+    "zscope": {
+      "title": "Mayo Clinic · Corneal imaging and refraction",
+      "url": "https://www.mayoclinic.org/diseases-conditions/keratoconus/diagnosis-treatment/drc-20351357"
+    },
+    "zmouth": {
+      "title": "Functional loading of the tooth socket and periodontal ligament in pigs",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2725193/"
+    },
+    "zfat": {
+      "title": "ZIP13, C/EBP-β and beige fat development in mice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5576661/"
+    },
+    "zmit": {
+      "title": "Mitochondrial iron–sulfur centers and electron transport",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8383321/"
+    },
+    "zmet": {
+      "title": "Iron deficiency and preserved muscle oxidative phosphorylation in humans",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770476/"
+    },
+    "zjoint": {
+      "title": "GeneReviews · Joint instability and functional assessment in hEDS",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1279/"
+    }
+  },
+  "routes": [
+    {
+      "id": "thumb",
+      "title": "How a thumb joint resists sideways pressure",
+      "system": "Joints",
+      "tissue": "Thumb ligaments and capsule",
+      "assumption": "This linked region would have to reduce ZIP13 activity in ligament cells enough to alter collagen maturation. No such effect is established.",
+      "alternative": "Thumb instability was observed in a rare recessive disorder. The common variant is predicted benign, and other genes could explain the association.",
+      "stages": [
+        {
+          "title": "Moving iron within a cell",
+          "plain": "Some cells need ZIP13 to deliver iron to the compartments where collagen is prepared. A cell can have enough iron overall while one compartment has too little.",
+          "detail": "Deleting Zip13 in mouse fibroblasts reduced iron in the endoplasmic reticulum and Golgi and reduced proline hydroxylation in type I collagen. This evidence concerns compartmental iron, distinct from earlier zinc distribution hypotheses.",
+          "grade": "D",
+          "refs": [
+            "ziron",
+            "zzinc"
+          ]
+        },
+        {
+          "title": "Preparing collagen for tension",
+          "plain": "Iron-dependent enzymes change parts of collagen so its three strands stay wound together. Other changes help neighboring molecules form strong links.",
+          "detail": "Prolyl hydroxylation stabilizes the triple helix. Lysyl hydroxylation influences cross-link chemistry. Both modifications were reduced in collagen from people with biallelic SLC39A13 disease, with no corresponding evidence for rs61897432.",
+          "grade": "D",
+          "refs": [
+            "zproc",
+            "zrare"
+          ]
+        },
+        {
+          "title": "Steadying a small joint",
+          "plain": "If the fibers around a thumb joint became less able to resist pulling, the joint could move sideways during a pinch.",
+          "detail": "A clinically meaningful change in ligament restraint might increase translation under load. Recessive SLC39A13 case reports describe small-joint laxity and thumb instability but do not identify a mechanical threshold.",
+          "grade": "E",
+          "refs": [
+            "zrare",
+            "zjoint"
+          ]
+        }
+      ],
+      "time": [
+        "A relaxed thumb could remain well aligned.",
+        "Pinching or twisting could apply a sideways force.",
+        "A small shift could strain the surrounding joint capsule.",
+        "Episode duration is unknown.",
+        "Releasing the grip could reduce the load.",
+        "The same grip might reproduce the slip.",
+        "The common variant has no demonstrated effect on iron delivery or thumb stability."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Joint giving way",
+          "plain": "A thumb could feel as if it slips or gives way while holding something.",
+          "detail": "A feeling of giving way can occur without a complete dislocation. This pathway predicts load-dependent instability.",
+          "check": {
+            "test": "Thumb stability examination",
+            "when": "When a thumb slips under load, particularly after an injury that raises concern for ligament damage.",
+            "measures": "A clinician can compare how firmly each thumb joint resists sideways movement. Excess motion may support reduced ligament restraint.",
+            "limits": "Symmetric movement can miss bilateral laxity or instability during a task. This exam cannot measure collagen processing.",
+            "source": "MSD Manual Professional · Thumb collateral ligament examination",
+            "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ulnar-collateral-ligament-sprains"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dermis",
+      "title": "How small vessels share strain with skin",
+      "system": "Skin",
+      "tissue": "Dermal fibroblasts and surrounding matrix",
+      "assumption": "A genetic effect on skin cells would have to disrupt their response to growth signals. This has not been shown for the linked hEDS variants.",
+      "alternative": "The zinc models disagree on the location and direction of zinc changes. The observed mouse signaling defect cannot identify a metal imbalance in a person.",
+      "stages": [
+        {
+          "title": "Relaying instructions to the nucleus",
+          "plain": "Skin cells respond to a growth signal by sending messenger proteins to the nucleus. In cells from mice missing ZIP13, these messengers received the signal but reached the nucleus less effectively.",
+          "detail": "After TGF-β stimulation, Zip13-null fibroblasts showed preserved SMAD2 phosphorylation with impaired nuclear localization. Early work implicated zinc distribution. This does not resolve the relative contributions of zinc and iron.",
+          "grade": "D",
+          "refs": [
+            "zsignal",
+            "zzinc",
+            "ziron"
+          ]
+        },
+        {
+          "title": "Making the supporting mesh",
+          "plain": "When these instructions change, cells can make a different mix of fibers and water-binding molecules. Mouse skin contained less collagen and was weaker under tension.",
+          "detail": "Zip13-deficient mice had fewer and thinner dermal fibrils and lower skin tensile strength. A separate study reported reduced collagen and a lower dermatan sulfate fraction. Causal order between these changes remains unresolved.",
+          "grade": "D",
+          "refs": [
+            "zsignal",
+            "zderm"
+          ]
+        },
+        {
+          "title": "Absorbing a small impact",
+          "plain": "If the mesh supporting tiny blood vessels were weaker, more of a bump might stretch a vessel wall and allow blood to leak out.",
+          "detail": "Loss of perivascular restraint could increase capillary strain under minor trauma. This extrapolates from tissue fragility in collagen disorders without direct vessel measurements in the hEDS cohort.",
+          "grade": "E",
+          "refs": [
+            "zcap",
+            "zsignal",
+            "zassoc"
+          ]
+        }
+      ],
+      "time": [
+        "Skin may show no marks between bumps.",
+        "A minor impact could deform a small vessel.",
+        "Less support could increase local strain and bleeding.",
+        "Duration of bruising in carriers is unknown.",
+        "The vessel may seal and the tissue clear leaked blood.",
+        "Repeat impacts could leave new marks.",
+        "Mouse skin strength is not a measurement of human capillary fragility."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Easy bruising",
+          "plain": "A small knock could leave a visible patch of blood under the skin.",
+          "detail": "A bruise would be compatible with local bleeding but cannot identify reduced vascular support.",
+          "check": {
+            "test": "Bleeding history and skin examination",
+            "when": "Bruises repeatedly appear after very little impact.",
+            "measures": "Their size, location, photographs and relation to minor knocks can document a pattern of bleeding into the skin. Bleeding elsewhere matters too.",
+            "limits": "Clear skin at a visit can miss earlier bruising. This assessment cannot measure the strength of fibers supporting small blood vessels.",
+            "source": "American Family Physician · Bleeding and bruising",
+            "url": "https://www.aafp.org/afp/2024/1100/bleeding-bruising-evaluation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "How a scar gains strength after closure",
+      "system": "Skin",
+      "tissue": "Fibroblasts in remodeling skin",
+      "assumption": "Any effect of the linked region would have to impair the supply of mature collagen during repair.",
+      "alternative": "A scar can widen simply from tension at a moving site. No variant-specific wound healing data were reported in this GWAS.",
+      "stages": [
+        {
+          "title": "Finishing new collagen",
+          "plain": "During repair, skin cells need to prepare large amounts of collagen. Experiments in cells missing ZIP13 found that some chemical changes needed to stabilize new collagen happened less often.",
+          "detail": "In Zip13-null mouse fibroblasts, reduced local iron availability impaired type I collagen prolyl hydroxylation. An effect in wound fibroblasts carrying common hEDS-associated variants is unknown.",
+          "grade": "D",
+          "refs": [
+            "ziron",
+            "zproc"
+          ]
+        },
+        {
+          "title": "Reinforcing a closed cut",
+          "plain": "A cut can look closed while the tissue underneath is still gaining strength. New collagen replaces the first repair fibers and gradually aligns with the forces on the scar.",
+          "detail": "During scar remodeling, early type III collagen gives way to more type I collagen. Fibril organization, matrix turnover and cross-linking contribute to tensile strength.",
+          "grade": "C",
+          "refs": [
+            "zsuture"
+          ]
+        },
+        {
+          "title": "Resisting repeated stretch",
+          "plain": "If new fibers supplied too little strength, ordinary pulling across a closed scar could slowly spread its edges apart.",
+          "detail": "A mismatch between tensile demand and matrix maturation could allow progressive stretching of a healed incision. Neither a wide scar nor altered scar contour establishes this molecular mechanism.",
+          "grade": "E",
+          "refs": [
+            "zsuture",
+            "zscar"
+          ]
+        }
+      ],
+      "time": [
+        "The skin may first close along a narrow line.",
+        "Movement could pull across the healing area.",
+        "Repeated tension might exceed the scar’s growing strength.",
+        "The timing of any variant effect is unknown.",
+        "Width may stabilize as the scar matures.",
+        "A future wound would present a separate period of repair.",
+        "Local wound tension can explain widening without a ZIP13 change."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Wide scars",
+          "plain": "A thin line could gradually become a broader scar after the cut heals.",
+          "detail": "Spreading of a closed scar is distinct from delayed surface closure, wound reopening or atrophic scarring.",
+          "check": {
+            "test": "Scar measurements over time",
+            "when": "A closed cut or surgical incision gradually widens.",
+            "measures": "Comparing width, contour and photographs over time can document a scar spreading after closure. A sunken scar can be recorded separately.",
+            "limits": "Stable width makes ongoing separation less likely. Appearance cannot establish weak collagen cross-links or predict scar strength.",
+            "source": "BMJ · Skin scarring",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1125033/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "root",
+      "title": "How a tooth stays anchored while chewing",
+      "system": "Oral",
+      "tissue": "Root dentin, periodontal ligament and tooth socket",
+      "assumption": "A developmental effect on ZIP13 would have to change the tooth root or socket enough to reduce restraint.",
+      "alternative": "Mouse root abnormalities alone cannot establish loose adult teeth. Gum disease or injury could change support independently.",
+      "stages": [
+        {
+          "title": "Responding to growth signals",
+          "plain": "Cells that form bone respond to chemical signals by sending messengers into the nucleus. In mice missing ZIP13, some messages reached the nucleus less effectively.",
+          "detail": "BMP4-stimulated knockout osteoblasts showed impaired SMAD1/5/8 nuclear localization despite preserved phosphorylation. Extrapolation from osteoblast signaling to root development requires additional evidence.",
+          "grade": "D",
+          "refs": [
+            "zsignal",
+            "zzinc"
+          ]
+        },
+        {
+          "title": "Building a root and socket",
+          "plain": "In these mice, the hard material around tooth roots was reduced, and the jaw had less bone around the teeth. A tooth crown could look relatively unchanged.",
+          "detail": "Mouse molars showed reduced root dentin formation and reduced alveolar bone volume with comparatively preserved crowns. This is a developmental observation in knockout animals.",
+          "grade": "D",
+          "refs": [
+            "zsignal"
+          ]
+        },
+        {
+          "title": "Spreading chewing force",
+          "plain": "Tiny ligament fibers normally spread chewing force from the tooth root into its socket. If there were less support around the root, the same bite might move the tooth farther.",
+          "detail": "Periodontal load transfer depends on the attachment area, fiber orientation and supporting bone. Greater displacement is a prediction, not a measured outcome in the hEDS association study.",
+          "grade": "E",
+          "refs": [
+            "zmouth",
+            "zsignal",
+            "zassoc"
+          ]
+        }
+      ],
+      "time": [
+        "A tooth might look normal without pressure.",
+        "Biting could reveal extra movement.",
+        "Continued loading could make the movement easier to notice.",
+        "The duration of any mobility is unknown.",
+        "Releasing the bite reduces force but may leave the support unchanged.",
+        "Similar chewing pressure could reproduce motion.",
+        "A healthy socket or adequate attachment could preserve stability."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Tooth mobility",
+          "plain": "A tooth might feel loose when biting down.",
+          "detail": "Greater tooth mobility can reflect reduced periodontal support. An examination cannot establish whether any reduction began during development.",
+          "check": {
+            "test": "Tooth mobility and periodontal examination",
+            "when": "A tooth feels loose during chewing.",
+            "measures": "A dentist can check movement, measure gum pockets and use dental X-rays if needed. Excess movement supports reduced restraint. Bone loss or deep pockets suggest another source of lost support.",
+            "limits": "Normal mobility weakens substantial loss of support. The exam cannot attribute root or socket changes to ZIP13.",
+            "source": "MSD Manual · Periodontitis",
+            "url": "https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders/periodontitis"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cornea",
+      "title": "How the front of the eye keeps a smooth curve",
+      "system": "Vision",
+      "tissue": "Corneal stromal collagen and optical surface",
+      "assumption": "A change in collagen processing would have to alter corneal shape enough to affect focusing. No effect of the common variant on eye tissue has been demonstrated.",
+      "alternative": "A small case series described keratoconus in the separate recessive disorder. It provides no estimate of eye risk for hEDS or for rs61897432.",
+      "stages": [
+        {
+          "title": "Preparing structural fibers",
+          "plain": "Collagen needs chemical changes that help its strands stay together. Researchers found fewer of these changes in samples from people with a rare disorder affecting both copies of SLC39A13.",
+          "detail": "Proline and lysine underhydroxylation in recessive SLC39A13 disease affects collagen stability and cross-link precursors. Measurements in skin and cultured cells cannot be assumed to represent corneal tissue.",
+          "grade": "D",
+          "refs": [
+            "zrare",
+            "zproc"
+          ]
+        },
+        {
+          "title": "Maintaining the eye’s curve",
+          "plain": "Thin layers of collagen run in different directions across the clear front of the eye. Their orderly arrangement helps keep it clear and evenly curved.",
+          "detail": "Stromal lamellae with organized collagen fibrils contribute to corneal biomechanics and transparency. Mechanical curvature and optical scattering are distinct properties.",
+          "grade": "C",
+          "refs": [
+            "zcornea"
+          ]
+        },
+        {
+          "title": "Focusing light",
+          "plain": "If part of the cornea yielded more than the rest, its surface could curve unevenly. Light entering at different points would then focus in different places.",
+          "detail": "Regional deformation could produce irregular astigmatism. Keratoconus has been observed in recessive SLC39A13 disease, but no corresponding structural finding was established in the hEDS GWAS.",
+          "grade": "E",
+          "refs": [
+            "zeyes",
+            "zscope",
+            "zassoc"
+          ]
+        }
+      ],
+      "time": [
+        "Small changes may leave focusing intact.",
+        "An uneven curve could become apparent during detailed visual tasks.",
+        "Greater irregularity could distort more incoming light.",
+        "No progression rate is known for this common variant.",
+        "Optical correction may improve focus without changing tissue structure.",
+        "Persistent uneven curvature could cause continued blur.",
+        "Regular corneal shape would weaken this route."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Blurred vision",
+          "plain": "Edges and letters could look fuzzy even when the eye is otherwise comfortable.",
+          "detail": "A refractive change or distorted corneal map would support an optical contribution. This does not predict keratoconus in a carrier.",
+          "check": {
+            "test": "Refraction and corneal topography",
+            "when": "Blur persists despite glasses or the eye examination suggests an irregular curve at the front of the eye.",
+            "measures": "Refraction checks how well lenses sharpen vision. A map showing uneven steepening of the cornea could explain why light fails to focus evenly.",
+            "limits": "A regular corneal map makes significant shape distortion less likely. It cannot measure collagen hydroxylation or implicate ZIP13.",
+            "source": "Mayo Clinic · Keratoconus diagnosis and treatment",
+            "url": "https://www.mayoclinic.org/diseases-conditions/keratoconus/diagnosis-treatment/drc-20351357"
+          }
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Iron availability inside working muscle",
+      "system": "Muscle",
+      "tissue": "Skeletal muscle mitochondria",
+      "assumption": "The association would have to affect iron inside muscle mitochondria enough to limit energy production. Each of these transfers is untested.",
+      "alternative": "Human participants with systemic iron deficiency retained muscle oxidative phosphorylation in one study. Blood iron and iron available inside a cell compartment can differ.",
+      "stages": [
+        {
+          "title": "Distributing iron inside a cell",
+          "plain": "Iron is shared among many small structures inside cells. In one model, cells missing ZIP13 had less available iron in their energy-producing structures even when more was available elsewhere.",
+          "detail": "Zip13 deletion reduced the labile mitochondrial iron pool in experimental cells despite higher cytosolic availability. This finding does not establish direct mitochondrial transport or a deficit in human skeletal muscle.",
+          "grade": "D",
+          "refs": [
+            "ziron"
+          ]
+        },
+        {
+          "title": "Using iron to make energy",
+          "plain": "Muscle cells use specialized proteins containing iron to pass electrons along a chain. That process helps make ATP, the energy source for repeated contractions.",
+          "detail": "Iron–sulfur clusters in respiratory complexes I, II and III participate in electron transfer that supports oxidative phosphorylation. A smaller labile iron pool need not impair assembled complexes.",
+          "grade": "C",
+          "refs": [
+            "zmit",
+            "zmet"
+          ]
+        },
+        {
+          "title": "Keeping up with activity",
+          "plain": "Only if energy supply could no longer keep pace with use would the same muscle task become harder to sustain. People can maintain this energy supply even with low blood iron.",
+          "detail": "The proposed bottleneck is impaired ATP resynthesis during repeated contraction. A human iron-deficiency study found preserved skeletal muscle oxidative phosphorylation. The clinical transfer remains remote.",
+          "grade": "E",
+          "refs": [
+            "zmet",
+            "ziron"
+          ]
+        }
+      ],
+      "time": [
+        "Low demand might be met without difficulty.",
+        "Sustained walking could raise energy needs.",
+        "Continued contraction could expose a gap between demand and supply.",
+        "Time to fatigue and its duration are unknown.",
+        "Reducing effort might allow energy demand to fall.",
+        "Another sustained task might reproduce fatigue.",
+        "Preserved muscle energy production in human iron deficiency argues against assuming this step."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Muscle fatigue",
+          "plain": "A muscle might tire sooner during sustained activity, even when it feels strong at first.",
+          "detail": "An exertional limit would be nonspecific. Neither blood iron measurements nor a functional test can establish altered intracellular iron distribution.",
+          "check": {
+            "test": "Supervised six-minute walk with leg fatigue rating",
+            "when": "When walking is limited by leg fatigue and the clinician considers a functional assessment safe and useful.",
+            "measures": "Distance, rests and separate ratings of breathlessness and leg fatigue can show what limits a walk.",
+            "limits": "A comfortable walk may miss symptoms on longer tasks. It cannot measure mitochondrial iron or confirm an energy defect.",
+            "source": "Objective methods for preoperative assessment of functional capacity · Six-minute walk test",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9463693/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "beige",
+      "title": "Heat production in specialized fat cells",
+      "system": "Metabolic",
+      "tissue": "Adipocyte precursors and beige adipose tissue",
+      "assumption": "The linked region would need to change ZIP13 activity in fat cells. Its direction and effect in humans remain unknown.",
+      "alternative": "Stop before assigning a symptom. The mouse findings point to increased energy expenditure after loss of ZIP13. They do not establish cold intolerance, heat intolerance or weight change in carriers.",
+      "stages": [
+        {
+          "title": "Controlling a cell’s developmental signals",
+          "plain": "In mice, ZIP13 helps control how long a protein involved in choosing a fat cell’s role remains available. Cells missing ZIP13 accumulated more of it.",
+          "detail": "In mouse models, ZIP13-dependent regulation of C/EBP-β degradation influenced precursor differentiation. These experiments concern adipocyte zinc signaling rather than collagen hydroxylation.",
+          "grade": "D",
+          "refs": [
+            "zfat"
+          ]
+        },
+        {
+          "title": "Building more heat-producing cells",
+          "plain": "This protein works with a partner to favor beige fat cells. Those cells can use fuel to produce heat.",
+          "detail": "C/EBP-β cooperates with PRDM16 to promote thermogenic differentiation. Zip13-deficient mice developed more beige adipocytes and had higher energy expenditure.",
+          "grade": "D",
+          "refs": [
+            "zfat"
+          ]
+        },
+        {
+          "title": "Separating heat production from how warm someone feels",
+          "plain": "How much heat a body produces is only one part of temperature comfort. Heat loss and other forms of temperature control also matter.",
+          "detail": "Mouse thermogenic capacity does not establish human thermal perception. Neither a tissue-specific effect of the common variant nor a symptom direction is known.",
+          "grade": "U",
+          "refs": [
+            "zfat",
+            "zassoc"
+          ]
+        }
+      ],
+      "time": [
+        "Baseline heat production in carriers is unknown.",
+        "A change in heat demand could recruit thermogenic cells.",
+        "A larger pool might increase heat production in mice.",
+        "No human time course has been established.",
+        "How other temperature controls would compensate is unknown.",
+        "No recurring symptom pattern can be inferred.",
+        "Increased energy use in mice does not demonstrate a temperature complaint."
+      ],
+      "endpoints": []
+    }
+  ]
+}

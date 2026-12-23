@@ -1,0 +1,822 @@
+{
+  "gene": "TNXB",
+  "label": "TNXA-derived 120 bp deletion marker in TNXB (NM_001365276.2 c.11441_11530+30del)",
+  "kind": "Preliminary case–control association from a conference poster",
+  "signal": "tnxb120",
+  "genetics": "TNXB encodes tenascin-X, a protein in connective tissues and near certain nerves. The nearby pseudogene TNXA normally carries a 120-base deletion. HEDGE used copy number and short-read sequence counts to infer a TNXA-like segment on one TNXB copy. The 2025 ASHG abstract reported the marker in 6 of 971 hEDS participants (0.62%) and 6 of 4,752 matched All of Us controls (0.13%). The reported odds ratio was 5.0 (95% CI 1.34–18.8, p = 0.008). In separate families, 9 of 20 relatives with one affected copy had generalized hypermobility by older definitions. Their mean serum tenascin-X was 56% of reference. Neither measurement establishes the effect of this marker in HEDGE.",
+  "limits": "Only 12 inferred carriers drove the association. The conference abstract is preliminary. A 2026 review found inconsistent features among people with one altered copy. No independent replication of the exact HEDGE signal was identified here. Sequence similarity and copy-number variation complicate assignment. The marker alone does not map a CAH-X rearrangement involving CYP21A2 or confirm low protein in any organ. Pathogenic variants in both TNXB copies cause a distinct recessive classical-like EDS. Findings from complete deficiency and knockout mice require a major extrapolation to hEDS. These data cannot predict symptoms, establish dominant inheritance or diagnose hEDS.",
+  "refs": [
+    "th",
+    "thres",
+    "trev",
+    "tgr",
+    "tcarrier",
+    "tch"
+  ],
+  "sources": {
+    "th": {
+      "title": "HEDGE · ASHG 2025 poster 7063T, methods and marker definition",
+      "url": "https://www.ashg.org/wp-content/uploads/2025/10/ASHG-2025-Annual-Meeting-Abstracts.pdf#page=2676"
+    },
+    "thres": {
+      "title": "HEDGE · ASHG 2025 poster 7063T, results from the same abstract",
+      "url": "https://www.ashg.org/wp-content/uploads/2025/10/ASHG-2025-Annual-Meeting-Abstracts.pdf#page=2677"
+    },
+    "trev": {
+      "title": "TNXB-related Ehlers-Danlos syndrome · Systematic scoping review, section 5",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.c.70040"
+    },
+    "tgr": {
+      "title": "GeneReviews · TNXB-related classical-like Ehlers-Danlos syndrome",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK584019/"
+    },
+    "tcarrier": {
+      "title": "Zweers et al. · TNXB haploinsufficiency in relatives, Table 1 and Figure 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1180584/"
+    },
+    "tch": {
+      "title": "Screening for CYP21A1P and TNXA/TNXB chimeras in congenital adrenal hyperplasia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6734858/"
+    },
+    "tcah": {
+      "title": "Merke et al. · Tenascin-X haploinsufficiency in congenital adrenal hyperplasia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23284009/"
+    },
+    "tgas": {
+      "title": "Aktar et al. · Tenascin-X in gastric function, Figures 1–3 and discussion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6418764/"
+    },
+    "tsat": {
+      "title": "The physiological control of eating · Distension and meal size",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8759974/"
+    },
+    "tcg": {
+      "title": "Aktar et al. · Tenascin-X in peripheral sensory and motor neurons, Figures 1–7",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6117562/"
+    },
+    "tdump": {
+      "title": "International consensus on dumping syndrome · Statements 9–12, postsurgical context",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351708/"
+    },
+    "tmot": {
+      "title": "Antroduodenal motility in a mixed HSD and hEDS referral cohort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11754926/"
+    },
+    "tgast": {
+      "title": "ACG · Clinical guideline on gastroparesis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9373497/"
+    },
+    "tags": {
+      "title": "AGA · Gastrointestinal manifestations in hEDS and HSD, advice 10–11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40387691/"
+    },
+    "tbsg": {
+      "title": "British Society of Gastroenterology · Management of functional dyspepsia",
+      "url": "https://gut.bmj.com/content/early/2022/07/07/gutjnl-2022-327737"
+    },
+    "tscan": {
+      "title": "ANMS and Society of Nuclear Medicine · Consensus recommendations for gastric emptying scintigraphy",
+      "url": "https://tech.snmjournals.org/content/jnmt/36/1/44.full.pdf"
+    },
+    "ttrans": {
+      "title": "American Gastroenterological Association · Colonic transit testing",
+      "url": "https://patient.gastro.org/colonic-transit-testing/"
+    },
+    "tbowel": {
+      "title": "NICE · Assessment of bowel symptoms in adults with suspected IBS",
+      "url": "https://www.nice.org.uk/guidance/cg61/chapter/Recommendations"
+    },
+    "trect": {
+      "title": "American Society of Colon and Rectal Surgeons · Rectal prolapse",
+      "url": "https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Rectal-Prolapse--1-.aspx"
+    },
+    "tbind": {
+      "title": "Human tenascin-X domain interactions with dermal matrix proteins",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17033827/"
+    },
+    "tfib": {
+      "title": "Dermal elastic fiber morphology in tenascin-X deficiency",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15102077/"
+    },
+    "tdep": {
+      "title": "Collagen deposition in tenascin-X deficient mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11925569/"
+    },
+    "tjoint": {
+      "title": "Management of shoulder instability in hypermobility-type Ehlers-Danlos syndrome",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426500/"
+    },
+    "tmus": {
+      "title": "Force transmission in tenascin-X deficient mouse muscle",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20576846/"
+    },
+    "tquant": {
+      "title": "Quantitative muscle function in two tenascin-X deficient patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17588758/"
+    },
+    "tmrc": {
+      "title": "American Family Physician · Evaluation of muscle weakness in adults",
+      "url": "https://www.aafp.org/afp/2020/0115/p95"
+    },
+    "tns": {
+      "title": "Voermans et al. · Neuromuscular involvement in several EDS types",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19557868/"
+    },
+    "tall": {
+      "title": "Mechanical allodynia in mice with tenascin-X deficiency, Figures 1–4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7162960/"
+    },
+    "tam": {
+      "title": "Hypersensitivity of myelinated A fibers in tenascin-X deficient mice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10613304/"
+    },
+    "tbrush": {
+      "title": "Clinical assessment of pain · Testing for touch-evoked pain",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7736598/"
+    },
+    "tsens": {
+      "title": "American Family Physician · Evaluation of peripheral neuropathy",
+      "url": "https://www.aafp.org/afp/2020/1215/p732"
+    }
+  },
+  "routes": [
+    {
+      "id": "tnxmeal",
+      "title": "Why a small meal might feel filling",
+      "system": "Gastric sensation",
+      "tissue": "Stomach wall, vagal sensory endings and brainstem",
+      "assumption": "The inferred one-copy change would need to reduce tenascin-X enough to alter the response of gastric nerve endings to ordinary filling.",
+      "alternative": "Filling, accommodation and the rate food leaves the stomach can vary independently. A stomach that relaxes less during a meal can also feel full early.",
+      "stages": [
+        {
+          "title": "Where the stomach senses stretch",
+          "plain": "A meal expands the stomach. Tenascin-X sits at some nerve endings that sense tension in its wall. A marked loss there could change the message the nerves send.",
+          "detail": "Human and mouse gastric tissue showed TNX immunoreactivity at calretinin-positive structures consistent with vagal afferent terminals. Localization does not quantify loss in heterozygous HEDGE participants.",
+          "grade": "D",
+          "refs": [
+            "tgas"
+          ]
+        },
+        {
+          "title": "A louder signal at the same stretch",
+          "plain": "In mice missing the protein, the stomach nerves fired more often when the stomach expanded. The stomach wall itself could still stretch about as easily.",
+          "detail": "In recordings from 12 knockout and 12 control mice, basal and distension-evoked vagal firing increased with TNX loss. Gastric compliance and excitability of isolated nodose cell bodies did not show parallel changes. This favors altered peripheral mechanosensitivity.",
+          "grade": "D",
+          "refs": [
+            "tgas"
+          ]
+        },
+        {
+          "title": "How the brain might read a meal",
+          "plain": "The brain combines stretch signals with other information about a meal. A stronger stretch message might make an ordinary portion feel too large before the person has finished eating.",
+          "detail": "Greater vagal input to the nucleus of the solitary tract could augment perceived fullness. Human distension experiments show that perceived fullness and the amount eaten can diverge. The TNX-deficiency study compared symptom scores in 11 people with 2,162 reference controls, without directly measuring satiation thresholds in HEDGE carriers.",
+          "grade": "E",
+          "refs": [
+            "tgas",
+            "tsat"
+          ]
+        }
+      ],
+      "time": [
+        "Between meals there may be little stretch to detect.",
+        "A meal starts expanding the stomach.",
+        "Greater nerve firing could intensify the sense of fullness as the meal continues.",
+        "The duration of fullness in marker carriers is unknown.",
+        "Fullness could ease as the stomach relaxes or empties.",
+        "The pattern might return with filling at another meal.",
+        "In humans, increased fullness from stretch alone has not consistently reduced meal size."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Early satiation",
+          "plain": "A few bites might feel like enough even when the person was hungry at the start.",
+          "detail": "Reproducible inability to finish an ordinary meal would fit an early satiation phenotype. A neural explanation remains speculative.",
+          "check": {
+            "test": "Meal history and nutritional assessment",
+            "when": "Feeling full early repeatedly limits food intake.",
+            "measures": "A clinician reviews how much of a meal can be finished, when fullness begins, weight changes and warning signs such as trouble swallowing or bleeding. This distinguishes early meal stopping from discomfort after a full meal.",
+            "limits": "Stable weight makes major nutritional impact less evident. It does not exclude early satiation. The history cannot measure vagal firing or determine emptying speed.",
+            "source": "British Society of Gastroenterology · Management of functional dyspepsia",
+            "url": "https://gut.bmj.com/content/early/2022/07/07/gutjnl-2022-327737"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxfast",
+      "title": "When food may leave the stomach faster",
+      "system": "Gastric motility",
+      "tissue": "Vagal reflex, stomach outlet and small intestine",
+      "assumption": "A partial change in protein would need to increase the stomach’s pumping response as in mice, with enough food passing the outlet to affect the intestine.",
+      "alternative": "Stomach relaxation, the outlet and intestinal feedback can slow delivery. Similar symptoms can occur when emptying is normal or delayed.",
+      "stages": [
+        {
+          "title": "Where the stomach senses stretch",
+          "plain": "A meal expands the stomach. Tenascin-X sits at some nerve endings that sense tension in its wall. A marked loss there could change the message the nerves send.",
+          "detail": "Human and mouse gastric tissue showed TNX immunoreactivity at calretinin-positive structures consistent with vagal afferent terminals. Localization does not quantify loss in heterozygous HEDGE participants.",
+          "grade": "D",
+          "refs": [
+            "tgas"
+          ]
+        },
+        {
+          "title": "A reflex may increase pumping",
+          "plain": "Signals travel up the vagus nerve to the brainstem. A return signal can make the lower stomach squeeze food toward the outlet. Mice missing tenascin-X moved a solid meal out faster.",
+          "detail": "Proximal distension can recruit a vagovagal reflex that augments the antral pump. A carbon-13 octanoate breath test showed faster solid emptying in TNX knockout mice. Sensory firing and emptying were separate observations. Their causal coupling was proposed.",
+          "grade": "D",
+          "refs": [
+            "tgas"
+          ]
+        },
+        {
+          "title": "A concentrated load reaches the bowel",
+          "plain": "If concentrated food reaches the small intestine quickly, it can draw in water. The resulting stretch could make contractions feel crampy.",
+          "detail": "Rapid delivery of hyperosmolar chyme may shift fluid into the intestinal lumen, expanding the duodenum or jejunum. Evidence for this step comes largely from patients after gastric surgery. Transfer to people with intact anatomy and the TNXB marker is unverified. The AGA highlights consideration of gastric motor testing for persistent upper digestive symptoms with coexisting postural orthostatic tachycardia syndrome (POTS) after structural evaluation.",
+          "grade": "E",
+          "refs": [
+            "tdump",
+            "tscan",
+            "tags"
+          ]
+        }
+      ],
+      "time": [
+        "Before eating there is no incoming meal to deliver.",
+        "Food stretches the upper stomach and starts the pumping reflex.",
+        "A concentrated meal arriving rapidly could cause a larger shift of water into the bowel.",
+        "The timing of any cramps in marker carriers is unknown.",
+        "Dispersal and absorption of the meal might reduce the stretch.",
+        "Meal size and composition could change whether the pattern returns.",
+        "The mouse study found acceleration. In a mixed hEDS and HSD referral study delayed emptying rates were similar to symptomatic comparison patients. Neither study establishes the direction in these carriers."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Abdominal cramping",
+          "plain": "Cramping could start after food moves into the small intestine.",
+          "detail": "A postprandial pattern is compatible with rapid delivery but cannot diagnose dumping syndrome or determine the direction of gastric emptying.",
+          "check": {
+            "test": "Standardized solid-meal gastric emptying scan",
+            "when": "Persistent meal-related symptoms raise a clinical question about emptying speed after a structural problem has been considered, particularly with coexisting POTS.",
+            "measures": "A specialist can compare early and late stomach retention with reference values. Low early retention supports rapid emptying. Excess retention at four hours supports delay, which points away from this branch.",
+            "limits": "Normal results weaken a sustained rate abnormality under these test conditions. The scan cannot assess vagal sensitivity, confirm dumping syndrome or link the finding to TNXB.",
+            "source": "ANMS and Society of Nuclear Medicine · Consensus recommendations for gastric emptying scintigraphy",
+            "url": "https://tech.snmjournals.org/content/jnmt/36/1/44.full.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxdelay",
+      "title": "Does this signal explain delayed emptying?",
+      "system": "Gastric motility",
+      "tissue": "Stomach muscle and outlet",
+      "assumption": "A separate change would have to reduce propulsion or increase resistance at the outlet enough to reverse the direction seen in mice.",
+      "alternative": "Stop here. The available signal does not support a TNXB-specific delay. Clinical evidence of delayed emptying would need its own explanation.",
+      "stages": [
+        {
+          "title": "Where the stomach senses stretch",
+          "plain": "A meal expands the stomach. Tenascin-X sits at some nerve endings that sense tension in its wall. A marked loss there could change the message the nerves send.",
+          "detail": "Human and mouse gastric tissue showed TNX immunoreactivity at calretinin-positive structures consistent with vagal afferent terminals. Localization does not quantify loss in heterozygous HEDGE participants.",
+          "grade": "D",
+          "refs": [
+            "tgas"
+          ]
+        },
+        {
+          "title": "What slowing would require",
+          "plain": "Food can remain in the stomach longer if the lower stomach pumps weakly or the outlet offers too much resistance. Neither change follows from feeling full early.",
+          "detail": "Antral hypomotility or impaired pyloric opening could limit solid transit. Clinical gastroparesis requires compatible symptoms, objective delay and exclusion of mechanical obstruction. This physiology is background only.",
+          "grade": "C",
+          "refs": [
+            "tgast",
+            "tscan"
+          ]
+        },
+        {
+          "title": "The missing link to this marker",
+          "plain": "The animal study found faster emptying. A separate study of people referred with digestive problems found no excess of delayed emptying in the combined hypermobility group. Neither finding predicts an individual result.",
+          "detail": "The referral study compared 50 people with HSD or hEDS and 189 other symptomatic patients. Rates of delayed emptying were similar. The cohort was not selected by TNXB genotype. There is no supported reversal from enhanced afferent firing to delayed transit in this model.",
+          "grade": "U",
+          "refs": [
+            "tgas",
+            "tmot"
+          ]
+        }
+      ],
+      "time": [
+        "Baseline emptying speed in HEDGE carriers is unknown.",
+        "A meal brings differences in stomach emptying into view.",
+        "No progressive slowing has been tied to the marker.",
+        "There is no established duration of a delay attributable to this signal.",
+        "A recovery pattern cannot be inferred.",
+        "Repeated fullness alone does not establish recurrent delay.",
+        "The knockout mice emptied a solid meal faster. This branch ends before assigning a symptom."
+      ],
+      "endpoints": []
+    },
+    {
+      "id": "tnxcolon",
+      "title": "When the lower colon pushes less firmly",
+      "system": "Intestinal",
+      "tissue": "Distal colon and local motor nerves",
+      "assumption": "Less tenascin-X in the nerves controlling the colon would have to weaken contractions enough to affect stool movement in people with the marker.",
+      "alternative": "Trouble relaxing the pelvic floor can make bowel movements difficult even when stool moves through the colon at a normal rate.",
+      "stages": [
+        {
+          "title": "Signals from nerves in the bowel wall",
+          "plain": "The bowel has its own network of nerves. Tenascin-X appears in some of the cells that help signal when the bowel muscles should squeeze.",
+          "detail": "Human and mouse enteric plexuses expressed TNX in subsets of neurons. The authors proposed a role in excitatory cholinergic motor output. The molecular link between TNX and transmitter release remains unresolved.",
+          "grade": "D",
+          "refs": [
+            "tcg"
+          ]
+        },
+        {
+          "title": "Muscles receive a weaker push",
+          "plain": "In mice without tenascin-X, the lower colon produced fewer and weaker pressure waves. The waves that coordinated activity along the bowel still travelled in their usual direction.",
+          "detail": "In isolated colon from 11 knockout and 11 control mice, spontaneous pressure-wave frequency and amplitude fell particularly distally. Migrating motor complex direction, frequency and propagation velocity were preserved. A local motor deficit is more plausible than a total failure of coordination.",
+          "grade": "D",
+          "refs": [
+            "tcg"
+          ]
+        },
+        {
+          "title": "Stool could move through less often",
+          "plain": "A weaker squeeze near the end of the colon could leave more work for the next contraction. The mice passed fewer pellets. People with severe tenascin-X deficiency also reported constipation.",
+          "detail": "Daily pellet count declined in knockout mice while pellet weight did not significantly change. Constipation scores rose in 11 TNX-deficient people relative to 2,162 reference controls. Neither finding demonstrates slow colonic transit in HEDGE carriers.",
+          "grade": "E",
+          "refs": [
+            "tcg",
+            "tags"
+          ]
+        }
+      ],
+      "time": [
+        "Usual bowel frequency may vary from person to person.",
+        "Stool reaches the lower colon and a contraction is needed to move it along.",
+        "Repeated weak contractions might leave more material behind.",
+        "The interval between movements for carriers is unknown.",
+        "A more effective contraction could allow stool to pass.",
+        "The pattern could repeat as the lower colon fills again.",
+        "The same human group also reported diarrhea. No single bowel pattern can be inferred from TNX loss."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Constipation",
+          "plain": "Stools may come less often, or a bowel movement may feel difficult to complete.",
+          "detail": "Slow transit is one possible contributor. With incomplete evacuation, the AGA also advises considering an assessment for a defecatory disorder.",
+          "check": {
+            "test": "Colonic transit study with markers",
+            "when": "Constipation persists despite usual care and a clinician still suspects slow transit after considering an evacuation disorder.",
+            "measures": "A series of markers shows how far material travels through the large bowel. Excess retention at the scheduled image can document delayed transit.",
+            "limits": "Normal passage argues against sustained slow transit during the study. Marker retention alone does not identify weak nerve signaling and can also reflect difficulty emptying the rectum.",
+            "source": "American Gastroenterological Association · Colonic transit testing",
+            "url": "https://patient.gastro.org/colonic-transit-testing/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxcramp",
+      "title": "Why bowel filling might hurt",
+      "system": "Intestinal",
+      "tissue": "Colonic lining and sensory nerves to the spinal cord",
+      "assumption": "The marker would have to affect sensory endings in the human colon as severely as loss of both gene copies affected the mouse colon.",
+      "alternative": "A painful contraction and heightened sensing of normal stretch can feel alike. Bowel pain is not specific to extra nerve endings.",
+      "stages": [
+        {
+          "title": "Nerve endings in the bowel lining",
+          "plain": "Some nerve fibers carry warning messages from the colon. Mice without tenascin-X had more endings carrying a pain-related signal near the lining.",
+          "detail": "TNX knockout mice had approximately threefold more CGRP-positive mucosal nerve endings. The myenteric plexus did not show the same change. This supports a local difference in innervation but does not establish what controlled nerve growth.",
+          "grade": "D",
+          "refs": [
+            "tcg"
+          ]
+        },
+        {
+          "title": "Stronger messages during stretch",
+          "plain": "The same amount of pressure produced more nerve activity. The bowel wall could stretch as readily as before, so stiffness alone did not explain this response.",
+          "detail": "Baseline splanchnic afferent discharge and responses to phasic colorectal distension were increased in knockout preparations without a detected change in compliance. Sprouting and excitability were correlated observations.",
+          "grade": "D",
+          "refs": [
+            "tcg"
+          ]
+        },
+        {
+          "title": "Ordinary bowel activity might feel painful",
+          "plain": "A stronger sensory message during filling might be experienced as pain. This could happen even when stool moves at a usual pace.",
+          "detail": "Amplified afferent traffic could increase visceral pain perception. Higher abdominal pain scores in the 11-person TNX-deficient cohort do not establish the source, timing or character of the pain.",
+          "grade": "E",
+          "refs": [
+            "tcg"
+          ]
+        }
+      ],
+      "time": [
+        "The bowel may be comfortable when little gas or stool is present.",
+        "Gas or stool expands part of the colon.",
+        "Sensitive endings might send more impulses as the wall stretches.",
+        "No carrier-specific duration of pain is known.",
+        "A decrease in local stretch could ease the sensation.",
+        "Pain could return with later episodes of bowel filling.",
+        "Higher nerve firing in mice does not prove pain during bowel filling in people."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Abdominal cramping",
+          "plain": "An ordinary stretch of the bowel might feel like a painful squeeze, sometimes around a bowel movement.",
+          "detail": "Cramping is a projection from distension-sensitive afferent activity. The human questionnaire recorded broader abdominal pain.",
+          "check": {
+            "test": "Bowel symptom history and abdominal examination",
+            "when": "Recurrent cramps coincide with bloating or changes in bowel habits.",
+            "measures": "The clinician checks for warning signs and compares the pain with stool consistency, frequency and relief after a bowel movement. A recurring relationship supports a bowel-associated pattern.",
+            "limits": "An inconsistent relationship makes this pattern less clear. A normal exam between episodes cannot assess sensory nerve sensitivity or exclude intermittent pain.",
+            "source": "NICE · Assessment of bowel symptoms in adults with suspected IBS",
+            "url": "https://www.nice.org.uk/guidance/cg61/chapter/Recommendations"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxrect",
+      "title": "How tissue might protrude during a bowel movement",
+      "system": "Pelvic",
+      "tissue": "Rectal wall and pelvic supports",
+      "assumption": "The marker would need to weaken the tissues supporting the rectum, with sufficient downward force to allow displacement.",
+      "alternative": "An internal fold can remain inside. Hemorrhoids can also protrude. Complete TNX deficiency and the one-copy HEDGE marker are different settings.",
+      "stages": [
+        {
+          "title": "How support fibers connect",
+          "plain": "Tenascin-X can bind to collagen and a building block of elastic fibers. These proteins help tissue resist pulling and return toward its usual shape.",
+          "detail": "Human TNX domains FNIII29 and FbgX interact with dermal fibrillar collagens and tropoelastin in vitro. This establishes potential binding partners but gives no measure of rectal attachment strength.",
+          "grade": "D",
+          "refs": [
+            "tbind"
+          ]
+        },
+        {
+          "title": "Supporting tissue under pressure",
+          "plain": "If the tissues that keep the rectum in place stretch too far, pressure during a bowel movement might let part of its wall slide downward.",
+          "detail": "A less resistant pelvic support matrix could permit rectal descent under load. Rectal intussusception was seen in a minority of TNX knockout mice. The tissue defect causing the fold was not resolved.",
+          "grade": "E",
+          "refs": [
+            "tcg",
+            "trect"
+          ]
+        },
+        {
+          "title": "An internal fold or an external bulge",
+          "plain": "An internal fold may stay hidden. If the wall slides far enough, some tissue could become visible at the anus.",
+          "detail": "External rectal prolapse was reported by 3 of 11 TNX-deficient respondents. External prolapse in humans and internal intussusception in mice were different endpoints. No progression between them was demonstrated.",
+          "grade": "E",
+          "refs": [
+            "tcg",
+            "trect"
+          ]
+        }
+      ],
+      "time": [
+        "The tissue may sit in its usual position at rest.",
+        "Downward pressure increases during a bowel movement.",
+        "Continued pressure could allow more tissue to move.",
+        "The duration of an episode cannot be predicted from TNXB.",
+        "Tissue may move back as pressure falls, although persistent protrusion can occur.",
+        "A bulge could reappear during later bowel movements.",
+        "The small human study relied on reports and most participants did not report external prolapse."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Tissue protruding from the anus",
+          "plain": "A bulge may be seen or felt at the anus during or after a bowel movement.",
+          "detail": "An outward bulge requires examination to distinguish full-thickness prolapse from displaced mucosa or hemorrhoidal tissue.",
+          "check": {
+            "test": "Colorectal examination",
+            "when": "Tissue repeatedly protrudes during bowel movements.",
+            "measures": "Inspection and an anorectal exam can identify which tissue is protruding. A clinician may need to observe the change during a bowel movement to identify rectal prolapse.",
+            "limits": "A normal resting exam makes a persistent prolapse less likely but can miss intermittent descent. The examination cannot identify a tenascin-X defect.",
+            "source": "American Society of Colon and Rectal Surgeons · Rectal prolapse",
+            "url": "https://fascrs.org/Web/Web/Patients/Diseases-and-Conditions/A-Z/Rectal-Prolapse--1-.aspx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxlax",
+      "title": "When a joint slips under load",
+      "system": "Joints",
+      "tissue": "Shoulder joint capsule, ligaments and stabilizing muscles",
+      "assumption": "The inferred one-copy change would need to reduce matrix support in a particular joint enough to matter during motion.",
+      "alternative": "A mobile joint may remain stable when surrounding muscles keep the bones aligned. Symptoms can also reflect a previous injury.",
+      "stages": [
+        {
+          "title": "How connective tissue holds together",
+          "plain": "Tenascin-X binds to collagen and to a building block of elastic fibers. These contacts may help arrange the mesh that spreads a pull across tissue.",
+          "detail": "Human TNX FNIII29 and FbgX domains bind dermal fibrillar collagens and tropoelastin. FNIII29 accelerated collagen fibril assembly in vitro. Partial TNX loss in a particular tissue cannot be inferred from the marker.",
+          "grade": "D",
+          "refs": [
+            "tbind"
+          ]
+        },
+        {
+          "title": "When passive support yields",
+          "plain": "If the sleeve of tissue around the shoulder stretches farther under load, the ball of the joint could move farther before that sleeve tightens.",
+          "detail": "Loss of collagen deposition in TNX-null mouse skin suggests one potential route to reduced tissue resistance. Extrapolation to a human shoulder capsule is unverified. The glenohumeral capsule normally restrains translation at the limits of motion.",
+          "grade": "E",
+          "refs": [
+            "tdep",
+            "tjoint"
+          ]
+        },
+        {
+          "title": "Muscles may have to catch the joint",
+          "plain": "The shoulder muscles help keep the ball centered. If the joint shifts faster than those muscles can respond, it might briefly slip out of position.",
+          "detail": "Excess humeral head translation can exceed dynamic stabilization. Nine of 20 relatives in an older TNXB family study had generalized hypermobility and some reported dislocations. Increased dislocations in a separate CAH-X cohort do not isolate the HEDGE marker.",
+          "grade": "E",
+          "refs": [
+            "tcarrier",
+            "tcah",
+            "tjoint"
+          ]
+        }
+      ],
+      "time": [
+        "A supported shoulder may feel stable at rest.",
+        "Reaching or lifting changes the force across the joint.",
+        "Extra movement can increase the demand on stabilizing muscles.",
+        "The frequency and duration of slipping in marker carriers are unknown.",
+        "A feeling of instability may settle when the load is removed.",
+        "Similar movements could bring the sensation back.",
+        "More than half of the 20 relatives in the historical study lacked generalized hypermobility by the definitions used."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Joint giving way",
+          "plain": "A shoulder may feel as if it slides or briefly loses support when reaching.",
+          "detail": "Symptomatic instability is distinct from a large painless range of motion. A sensation of slipping alone does not document a dislocation.",
+          "check": {
+            "test": "Shoulder stability and movement examination",
+            "when": "The shoulder slips, gives way or feels unsafe during ordinary movements.",
+            "measures": "A clinician observes shoulder blade movement and checks how the joint translates. Excess movement associated with the familiar sense of slipping supports symptomatic instability.",
+            "limits": "Stable movement during examination weakens persistent instability but cannot exclude occasional slipping. These findings cannot determine TNXB status.",
+            "source": "Management of shoulder instability in hypermobility-type Ehlers-Danlos syndrome",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426500/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxskin",
+      "title": "Why skin might stretch farther",
+      "system": "Skin",
+      "tissue": "Dermal collagen and elastic fibers",
+      "assumption": "Enough tenascin-X would have to be lost in skin to reproduce a change mainly observed in complete deficiency.",
+      "alternative": "The original 20 relatives with partial deficiency lacked this feature, so marked stretch warrants consideration of other connective tissue conditions.",
+      "stages": [
+        {
+          "title": "How connective tissue holds together",
+          "plain": "Tenascin-X binds to collagen and to a building block of elastic fibers. These contacts may help arrange the mesh that spreads a pull across tissue.",
+          "detail": "Human TNX FNIII29 and FbgX domains bind dermal fibrillar collagens and tropoelastin. FNIII29 accelerated collagen fibril assembly in vitro. Partial TNX loss in a particular tissue cannot be inferred from the marker.",
+          "grade": "D",
+          "refs": [
+            "tbind"
+          ]
+        },
+        {
+          "title": "Fewer fibers may share a pull",
+          "plain": "In mice lacking tenascin-X, skin cells made collagen but put less of it into the mesh around them. In people with complete deficiency, the skin had less collagen and irregular elastic fibers.",
+          "detail": "Knockout mouse fibroblasts synthesized type I collagen but deposited less into the cell-associated matrix. Human TNX-deficient dermis had reduced collagen density and fragmented or poorly formed elastic fibers despite preserved collagen fibril morphology.",
+          "grade": "D",
+          "refs": [
+            "tdep",
+            "tfib"
+          ]
+        },
+        {
+          "title": "Skin may offer less resistance",
+          "plain": "With fewer fibers sharing the force, the same pull could move the skin farther. The distance skin stretches and the speed at which it springs back are different properties.",
+          "detail": "Tensile testing showed greater deformability in knockout mouse skin. Cutaneous hyperextensibility occurs in recessive TNXB-related classical-like EDS. Transfer to the HEDGE marker is weak given negative findings in heterozygous relatives.",
+          "grade": "E",
+          "refs": [
+            "tdep",
+            "tgr",
+            "tcarrier"
+          ]
+        }
+      ],
+      "time": [
+        "Unloaded skin could look ordinary.",
+        "A gentle pull places tension across the dermis.",
+        "Less resistance could let the skin extend farther as tension rises.",
+        "A longer-term course for marker carriers is unknown.",
+        "How quickly the skin returns after release was not established by stretch distance.",
+        "Increased stretch could be reproducible at the same examination site.",
+        "Skin hyperextensibility was absent in the historical family group with one affected copy."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Stretchy skin",
+          "plain": "Skin may pull away from the underlying tissue farther than expected.",
+          "detail": "Localized extensibility is a physical sign. It cannot establish a specific EDS subtype or a change in elastic recoil.",
+          "check": {
+            "test": "Standardized skin extensibility examination",
+            "when": "A clinician is evaluating unusually stretchy skin in a connective tissue assessment.",
+            "measures": "An examiner assesses skin stretch at a standardized site such as the inner forearm. Excess movement at that site documents increased extensibility.",
+            "limits": "Typical stretch argues against marked extensibility there. It cannot establish normal collagen content throughout the body or exclude hEDS.",
+            "source": "GeneReviews · TNXB-related classical-like Ehlers-Danlos syndrome",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK584019/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxforce",
+      "title": "When a muscle’s pull reaches the joint less effectively",
+      "system": "Muscle",
+      "tissue": "Calf muscle, tendon and connective tissue between muscles",
+      "assumption": "Partial loss would have to alter the stiffness of the tissues that pass force from contracting muscle to its attachments.",
+      "alternative": "Pain, altered joint position and reduced activity can all change force during a task. Performance alone cannot identify which tissue is responsible.",
+      "stages": [
+        {
+          "title": "Where muscle force travels",
+          "plain": "A contracting muscle pulls on its tendon. Some force also travels sideways through sheets of connective tissue shared with neighboring muscles. Tenascin-X could help those sheets resist stretch.",
+          "detail": "TNX interactions with collagen provide a candidate matrix mechanism. Mouse experiments examined mechanical coupling of adjacent muscles and the muscle–tendon unit. The role of a one-copy change in human muscle fascia has not been isolated.",
+          "grade": "D",
+          "refs": [
+            "tbind",
+            "tmus"
+          ]
+        },
+        {
+          "title": "Part of a contraction may take up slack",
+          "plain": "If the surrounding tissue stretches more easily, muscle fibers may first pull that tissue tight before much force reaches the joint. This could matter most in certain positions.",
+          "detail": "At shorter muscle lengths the isolated knockout mouse gastrocnemius complex developed less active force and showed greater delay before force rose. Mechanical interactions between neighboring muscles changed. The slack explanation is an interpretation of the force data.",
+          "grade": "D",
+          "refs": [
+            "tmus"
+          ]
+        },
+        {
+          "title": "Less force may be available for a task",
+          "plain": "Even if the nerves activate a muscle, less of its pull might reach the joint when needed. A person could find a push or lift unexpectedly difficult.",
+          "detail": "Two TNX-deficient patients had reduced quantitative muscle function with normal electromyography and muscle biopsy. The pilot study did not establish altered force transmission as the cause. In a separate mixed EDS series the group with partial TNX deficiency was least affected.",
+          "grade": "E",
+          "refs": [
+            "tquant",
+            "tns"
+          ]
+        }
+      ],
+      "time": [
+        "At rest there is little force to transfer.",
+        "Standing up or pushing against resistance requires tension.",
+        "Taking up extra slack might make the first part of a contraction less effective.",
+        "The length of a weakness episode cannot be inferred from the mouse measurements.",
+        "A change of joint position may alter how much force reaches the attachment.",
+        "Difficulty might recur in positions that demand the same type of force.",
+        "Only two people were studied in the early muscle pilot. In the mixed series partial deficiency was associated with milder findings."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Muscle weakness",
+          "plain": "A familiar task may require more effort or feel hard to start even when the person is trying fully.",
+          "detail": "The proposed endpoint is loss of measurable force. Difficulty due to pain or reduced endurance can feel similar.",
+          "check": {
+            "test": "Graded muscle strength examination",
+            "when": "A task such as pushing off the floor or rising from a chair has become difficult.",
+            "measures": "The examiner compares strength against resistance across muscle groups and records whether pain limits the effort. Repeatedly reduced force supports objective weakness.",
+            "limits": "Normal strength makes a consistent deficit in those positions less likely. Brief testing can miss task-specific difficulty and cannot separate tendon slack from changes in muscle or fascia.",
+            "source": "American Family Physician · Evaluation of muscle weakness in adults",
+            "url": "https://www.aafp.org/afp/2020/0115/p95"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxtouch",
+      "title": "When gentle touch becomes painful",
+      "system": "Peripheral nerves",
+      "tissue": "Myelinated touch fibers and sensory circuits in the spinal cord",
+      "assumption": "A partial change in nerve support would have to lower the threshold for mechanical signals and alter how those signals are processed.",
+      "alternative": "The same symptom can reflect altered sensory processing at several levels. Changes in the tissue around nerves and increased sensitivity have not been linked causally in people with this marker.",
+      "stages": [
+        {
+          "title": "The tissue around nerve fibers",
+          "plain": "Tenascin-X is found around the cable-like fibers of peripheral nerves. In mice without it, researchers saw changes in the fine support tissue surrounding individual fibers.",
+          "detail": "TNX is present in the perineurium, endoneurium and Schwann cells of mouse sciatic nerve. Knockout studies found lower endoneurial collagen fibril density and modestly smaller myelinated fibers. Neither finding demonstrates axon loss or predicts the effect of a single altered copy.",
+          "grade": "D",
+          "refs": [
+            "tam",
+            "tall"
+          ]
+        },
+        {
+          "title": "A lower threshold for a touch response",
+          "plain": "Mice lacking the protein responded to lighter mechanical stimulation. Tests pointed to changes in fast nerve fibers that normally carry touch and some sharp signals.",
+          "detail": "Electrical response thresholds fell at frequencies favoring Aβ and Aδ fibers but were preserved at the frequency used to probe C fibers. Additional mouse experiments supported participation of myelinated afferents. A structural explanation remains unproven.",
+          "grade": "D",
+          "refs": [
+            "tall",
+            "tam"
+          ]
+        },
+        {
+          "title": "Touch signals may enter pain circuits",
+          "plain": "If the spinal cord amplifies incoming signals, a light touch might produce pain. The mouse work measured responses to stimulation, not the experience of pain in people.",
+          "detail": "Knockout mice had mechanical allodynia and increased spinal dorsal horn activation markers. These results are compatible with sensitization. They cannot determine whether amplification precedes peripheral changes or reproduces a human symptom.",
+          "grade": "E",
+          "refs": [
+            "tall",
+            "tam"
+          ]
+        }
+      ],
+      "time": [
+        "The area may feel comfortable without contact.",
+        "Fabric or a gentle brush moves across the skin.",
+        "A lower sensory threshold could make a small stimulus produce a larger response.",
+        "Whether pain persists after contact in marker carriers is unknown.",
+        "Pain may ease when the contact stops.",
+        "Similar contact could trigger symptoms again in a sensitive area.",
+        "The electrical response associated with C fibers was unchanged. The model does not support universal sensory hypersensitivity."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Pain from light touch",
+          "plain": "A sleeve, bedsheet or gentle brush may hurt where it would normally feel soft.",
+          "detail": "Pain evoked by ordinarily painless touch is mechanical allodynia. This finding cannot identify the particular nerve fibers or signaling pathway involved.",
+          "check": {
+            "test": "Gentle touch comparison",
+            "when": "Normally painless contact regularly causes localized pain.",
+            "measures": "With consent, a clinician compares gentle brushing of the affected skin and nearby comfortable skin. Reproducible pain from that light contact maps the area of allodynia.",
+            "limits": "A painless response today makes persistent touch sensitivity there less evident. It does not exclude flares or test the tissue around individual nerve fibers.",
+            "source": "Clinical assessment of pain · Testing for touch-evoked pain",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7736598/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tnxsense",
+      "title": "When sensory signals may fail to reach the brain",
+      "system": "Peripheral nerves",
+      "tissue": "Large sensory axons in peripheral nerves",
+      "assumption": "Altered support would need to impair the function of enough sensory fibers to reduce information reaching the brain. Tissue differences alone are insufficient.",
+      "alternative": "Compression of one nerve can also change sensation. A response to gentle touch and a loss of sensory input are separate mechanisms.",
+      "stages": [
+        {
+          "title": "The tissue around nerve fibers",
+          "plain": "Tenascin-X is found around the cable-like fibers of peripheral nerves. In mice without it, researchers saw changes in the fine support tissue surrounding individual fibers.",
+          "detail": "TNX is present in the perineurium, endoneurium and Schwann cells of mouse sciatic nerve. Knockout studies found lower endoneurial collagen fibril density and modestly smaller myelinated fibers. Neither finding demonstrates axon loss or predicts the effect of a single altered copy.",
+          "grade": "D",
+          "refs": [
+            "tam",
+            "tall"
+          ]
+        },
+        {
+          "title": "What a loss of working fibers would change",
+          "plain": "Large nerve fibers carry information about touch and vibration. If fewer fibers carry an impulse successfully, a sensory message could become faint.",
+          "detail": "Reduced function of large sensory axons could attenuate the compound sensory response. Whether the modest structural changes in knockout nerves cause this deficit is unresolved. Axonal dysfunction is a separate assumption from altered sensitivity.",
+          "grade": "E",
+          "refs": [
+            "tam",
+            "tsens"
+          ]
+        },
+        {
+          "title": "Reduced input could feel like numbness",
+          "plain": "If sensory messages are weaker, a person might notice that some areas feel less distinct. A small human study found nerve abnormalities in some people with different forms of EDS.",
+          "detail": "Five of 40 participants in a mixed EDS study had electrophysiologic evidence of axonal polyneuropathy. This pooled observation cannot be assigned to the HEDGE marker. The subgroup with partial TNX deficiency was least affected overall.",
+          "grade": "E",
+          "refs": [
+            "tns"
+          ]
+        }
+      ],
+      "time": [
+        "A change in sensation may already be present at rest.",
+        "Touching a surface can bring reduced sensation to attention.",
+        "A larger number of poorly functioning fibers could make the difference easier to notice.",
+        "The persistence or progression of numbness in carriers is unknown.",
+        "No recovery course has been established for this hypothesis.",
+        "An intermittent pattern alone would not establish axonal injury.",
+        "The mouse tissue findings do not demonstrate loss of axons. The mixed human results cannot establish risk from this marker."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Numbness",
+          "plain": "An area may feel less sensitive to touch or vibration than the same area on the opposite side.",
+          "detail": "A reproducible sensory deficit may reflect peripheral nerve dysfunction. Clinical localization is essential before attributing it to any pathway.",
+          "check": {
+            "test": "Sensory examination and selected nerve conduction studies",
+            "when": "Numbness persists and the examination or clinical course raises concern about peripheral nerve dysfunction.",
+            "measures": "A clinician maps touch, vibration and reflexes. When indicated, reduced sensory response amplitudes on nerve conduction testing can support large-fiber involvement.",
+            "limits": "Normal studies weaken a substantial large-fiber explanation but may miss small-fiber problems. They cannot identify changes in tenascin-X or establish why a nerve is affected.",
+            "source": "American Family Physician · Evaluation of peripheral neuropathy",
+            "url": "https://www.aafp.org/afp/2020/1215/p732"
+          }
+        }
+      ]
+    }
+  ]
+}

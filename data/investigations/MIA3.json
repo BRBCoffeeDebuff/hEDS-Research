@@ -1,0 +1,494 @@
+{
+  "gene": "MIA3",
+  "label": "c.5637dup · p.(Leu1880ThrfsTer6)",
+  "kind": "Rare family finding in a published hEDS cohort",
+  "signal": "mia3-5637dup",
+  "genetics": "MIA3 encodes TANGO1, a protein that helps cells export collagen. A 2023 Polish journal study found this heterozygous frameshift in one of 100 unrelated people with hEDS and none of 100 matched controls. Table 1 reports an ExAC frequency of 0.001%. The proband and her daughter carried it and had joint hypermobility and pain. The text says the proband’s parents were untested. This is one family, with no independent replication in these sources.",
+  "limits": "The study did not test whether the altered protein is made or affects collagen release. The change is near the end of a region involved in binding the transport protein Sec23. Two parents carrying a different truncating MIA3 variant had about half the usual TANGO1 but normal type I collagen secretion and matrix organization in cultured skin cells. A single altered copy may be tolerated. Rare disorders affecting both copies are distinct from hEDS.",
+  "refs": [
+    "mfam",
+    "mcoat",
+    "mhalf",
+    "mspec"
+  ],
+  "sources": {
+    "mfam": {
+      "title": "Junkiert-Czarnecka et al. 2023 · MIA3 family report, Table 1 and Results",
+      "url": "https://advances.umw.edu.pl/pdf/2023/32/7/777.pdf"
+    },
+    "mcoat": {
+      "title": "TANGO1 and cTAGE5 binding to Sec23 · Figure 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5018777/"
+    },
+    "mhalf": {
+      "title": "Loss of TANGO1 and bone mineralization · Carrier studies, Figure 3 and Discussion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7990155/"
+    },
+    "mspec": {
+      "title": "MIA3-related odontochondrodysplasia · Discussion of heterozygous carriers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11964919/"
+    },
+    "mcell": {
+      "title": "Collagen-specific effects of TANGO1L deficiency in human fibroblasts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42749169/"
+    },
+    "mlig": {
+      "title": "Mechanical properties of tendons and ligaments in collagen V deficient mice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4417070/"
+    },
+    "mjoint": {
+      "title": "GeneReviews · Hypermobile Ehlers-Danlos syndrome, musculoskeletal manifestations and Table 3",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1279/"
+    },
+    "mmouse": {
+      "title": "Global defects in collagen secretion in a Mia3 knockout mouse",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21606205/"
+    },
+    "mload": {
+      "title": "Physiology of musculoskeletal junctions · Articular cartilage load support",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7735380/"
+    },
+    "mpain": {
+      "title": "Neural communication between subchondral bone and synovium in osteoarthritis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732130/"
+    },
+    "mcap": {
+      "title": "Bleeding and bruising in EDS and other collagen disorders",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15566352/"
+    },
+    "mvii": {
+      "title": "Procollagen VII export from the endoplasmic reticulum",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25619253/"
+    },
+    "mskin": {
+      "title": "Minor collagens of the skin · Type VII anchoring fibrils",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6637451/"
+    },
+    "mblister": {
+      "title": "DermNet · Friction blisters and sites of separation",
+      "url": "https://dermnetnz.org/topics/friction-blister"
+    },
+    "mliver": {
+      "title": "Unfolded protein response, TANGO1 and collagen I secretion in hepatic stellate cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28039913/"
+    }
+  },
+  "routes": [
+    {
+      "id": "restraint",
+      "title": "How a ligament could allow extra movement",
+      "system": "Joints",
+      "tissue": "Knee ligaments and joint capsule",
+      "assumption": "The altered copy would have to affect collagen export enough to change ligament structure despite the other copy.",
+      "alternative": "Joint flexibility can coexist with good stability. No ligament mechanics or collagen export were measured in the family.",
+      "stages": [
+        {
+          "title": "Getting collagen out of cells",
+          "plain": "TANGO1 helps organize exit points where large proteins leave the part of a cell that makes them. The genetic change affects the end of TANGO1, where it normally helps recruit the transport machinery.",
+          "detail": "The C-terminal proline-rich region binds Sec23 of the COPII coat. c.5637dup changes the reading frame near this end. The fate of the transcript, binding strength and any effect on normal TANGO1 remain unresolved.",
+          "grade": "U",
+          "refs": [
+            "mfam",
+            "mcoat",
+            "mhalf"
+          ]
+        },
+        {
+          "title": "Building the ligament’s fibers",
+          "plain": "A small amount of type V collagen helps organize larger bundles containing type I collagen. In cells missing the long form of TANGO1, some type V collagen stayed inside.",
+          "detail": "TANGO1L knockout in human fibroblasts caused intracellular collagen V accumulation. Separate mouse experiments removing collagen V from tendons and ligaments reduced stiffness and maximum load in the anterior cruciate ligament. Neither model tests this family’s allele.",
+          "grade": "D",
+          "refs": [
+            "mcell",
+            "mlig"
+          ]
+        },
+        {
+          "title": "Keeping a joint aligned",
+          "plain": "A ligament that resists movement less strongly could allow a joint to shift during a turn, especially if muscles cannot steady it quickly enough.",
+          "detail": "Lower passive stiffness could permit greater translation under a given load. Neuromuscular stabilization and joint geometry would determine whether this becomes symptomatic instability.",
+          "grade": "E",
+          "refs": [
+            "mlig",
+            "mjoint"
+          ]
+        }
+      ],
+      "time": [
+        "At rest the knee might feel steady.",
+        "A turn or sudden change of direction could expose reduced restraint.",
+        "Late muscle correction could let the joint shift farther.",
+        "Duration of a slip is unknown for this variant.",
+        "Repositioning or muscle support could restore alignment.",
+        "Similar loads could provoke further slips if control remains limited.",
+        "The family study described dislocations but did not measure ligament stiffness."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Joint giving way",
+          "plain": "The brief shift could feel like buckling or slipping.",
+          "detail": "Perceived giving way is compatible with a transient loss of restraint. It does not document a dislocation.",
+          "check": {
+            "test": "Joint-specific stability examination",
+            "when": "When a joint repeatedly buckles or feels painful after slipping.",
+            "measures": "For example, a clinician can check how far the shin moves relative to the thigh and how firmly it stops. Excess movement with a soft stop suggests reduced ligament restraint at the knee.",
+            "limits": "Normal restraint weakens fixed laxity as an explanation. It can miss instability during a turn. Laxity alone cannot identify a collagen defect or explain symptoms.",
+            "source": "American Family Physician · Physical examination maneuvers for the knee, Table 3",
+            "url": "https://www.aafp.org/afp/2018/1101/p576"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stabilizing",
+      "title": "The effort of keeping a joint steady",
+      "system": "Muscle",
+      "tissue": "Muscle groups around mobile joints",
+      "assumption": "A change in exported collagen would need to reduce passive support and increase the work of muscle stabilization.",
+      "alternative": "Muscle coordination can compensate efficiently. Fatigue in the proband was not localized to a particular muscle or activity.",
+      "stages": [
+        {
+          "title": "Supplying connective tissue",
+          "plain": "Cells use TANGO1 to release newly made collagen. Cells without its long form released type I collagen more slowly. Cells from carriers of a different single-copy change released it normally.",
+          "detail": "Human fibroblasts lacking TANGO1L delayed type I secretion and increased TANGO1S. Fibroblasts from two carriers of a different truncation preserved secretion. A defect in c.5637dup carriers remains unmeasured.",
+          "grade": "D",
+          "refs": [
+            "mcell",
+            "mhalf"
+          ]
+        },
+        {
+          "title": "Sharing the work",
+          "plain": "A joint relies on both strong bands of tissue and active muscles. If those bands give more easily, the muscles might have to work even when a person is standing still.",
+          "detail": "A change in ligament or tendon stiffness could increase active stabilization requirements. Collagen-deficient mouse mechanics and clinical observations in hEDS support separate portions of this model.",
+          "grade": "E",
+          "refs": [
+            "mlig",
+            "mjoint"
+          ]
+        },
+        {
+          "title": "Using energy without obvious movement",
+          "plain": "Muscles on opposite sides can pull together to steady a joint. They use energy even if the joint barely moves, leaving less reserve for continued effort.",
+          "detail": "Sustained co-contraction could increase motor-unit recruitment and energy use at low net joint torque. No such recruitment pattern has been demonstrated for this allele.",
+          "grade": "E",
+          "refs": [
+            "mjoint"
+          ]
+        }
+      ],
+      "time": [
+        "A supported position could require little muscle effort.",
+        "Standing or holding a joint in place may increase demand.",
+        "Longer muscle activation could reduce remaining reserve.",
+        "The time to fatigue is unknown.",
+        "Support or rest may reduce stabilizing effort.",
+        "Returning to the same posture could bring the sensation back.",
+        "Normal collagen export or efficient muscle coordination could prevent this sequence."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Muscle fatigue",
+          "plain": "The muscles around a joint might tire before the rest of the body does.",
+          "detail": "Task-specific muscle fatigue could follow sustained stabilization. This prediction is distinct from generalized chronic fatigue.",
+          "check": {
+            "test": "Assessment of muscle effort around a mobile joint",
+            "when": "When holding a position or keeping a joint steady brings on local fatigue or aching.",
+            "measures": "The clinician compares symptoms during ordinary supported and unsupported activities. Consistently greater effort or pain without support can guide an assessment of joint control.",
+            "limits": "A short comfortable task may miss fatigue that builds over time. This comparison cannot measure opposing muscles firing together or the chemical signals behind the ache.",
+            "source": "GeneReviews · Hypermobile Ehlers-Danlos syndrome, Table 3",
+            "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1279/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cartilage",
+      "title": "How cartilage distributes pressure",
+      "system": "Joints",
+      "tissue": "Articular cartilage, subchondral bone and joint lining",
+      "assumption": "A defect seen in developing mice would have to affect the maintenance of adult joint cartilage in a carrier.",
+      "alternative": "Adult cartilage may retain sufficient collagen. The family reported pain without evidence identifying cartilage as its source.",
+      "stages": [
+        {
+          "title": "Moving cartilage proteins",
+          "plain": "Cells that make cartilage need to move several types of collagen out of the cell. Mice lacking TANGO1 had trouble delivering these proteins to the growing skeleton.",
+          "detail": "Mia3-null chondrocytes showed impaired collagen trafficking and matrix deposition, including type II collagen. This severe developmental model cannot establish reduced secretion in adult heterozygotes.",
+          "grade": "D",
+          "refs": [
+            "mmouse",
+            "mhalf"
+          ]
+        },
+        {
+          "title": "Holding water under pressure",
+          "plain": "Water-attracting molecules swell inside a tough collagen network. Together they let cartilage spread the force of a step over the surface of a joint.",
+          "detail": "The type II collagen network provides tensile restraint to the swelling pressure generated by negatively charged aggrecan. Interstitial fluid pressurization contributes to compressive load support.",
+          "grade": "C",
+          "refs": [
+            "mload"
+          ]
+        },
+        {
+          "title": "Transmitting load to sensitive tissues",
+          "plain": "If that support weakened, more pressure might reach the bone beneath the cartilage. Nerves in nearby tissues can detect strain even though most cartilage has no pain fibers.",
+          "detail": "Changed load distribution could stimulate afferents in subchondral bone or synovium. Evidence on sensory innervation comes partly from osteoarthritis, a separate setting.",
+          "grade": "E",
+          "refs": [
+            "mload",
+            "mpain"
+          ]
+        }
+      ],
+      "time": [
+        "The joint may be comfortable without loading.",
+        "Weight bearing could raise local pressure.",
+        "Repeated steps could repeatedly stimulate sensitive structures.",
+        "No symptom duration is established for this variant.",
+        "Unloading might reduce pressure-related pain.",
+        "Pain could return with comparable loading.",
+        "Pain with movement does not identify a damaged cartilage surface."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Joint pain",
+          "plain": "Loading a sensitive area could make each step hurt.",
+          "detail": "A reproducible pain pattern during loading would fit a mechanical contribution but does not localize the pain generator.",
+          "check": {
+            "test": "Joint motion and loading examination",
+            "when": "For pain during ordinary movement or weight bearing, particularly after joint injury.",
+            "measures": "In a knee, the clinician checks active and passive motion, tenderness and swelling. Painful or restricted motion together with load-related symptoms can help localize the affected joint.",
+            "limits": "Normal motion weakens substantial restriction. It cannot exclude early cartilage changes or identify impaired collagen export.",
+            "source": "American Family Physician · Knee pain in adults and adolescents, initial evaluation",
+            "url": "https://www.aafp.org/afp/2026/0700/knee-pain-adults-adolescents"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vessels",
+      "title": "How skin supports tiny blood vessels",
+      "system": "Skin",
+      "tissue": "Dermis and small vessels",
+      "assumption": "Dermal cells would have to release less structural collagen, leaving some small vessels less supported.",
+      "alternative": "The proband reported easy bruising. A single family observation does not distinguish altered tissue support from an unrelated bleeding tendency.",
+      "stages": [
+        {
+          "title": "Delivering skin collagen",
+          "plain": "Cells beneath the skin release types I and III collagen into their surroundings. Human cells lacking the long form of TANGO1 released less of both.",
+          "detail": "Loss of TANGO1L in human fibroblasts reduced extracellular collagen I and III. Collagen synthesis also adapted, so a lack of intracellular buildup would not prove normal export.",
+          "grade": "D",
+          "refs": [
+            "mcell"
+          ]
+        },
+        {
+          "title": "Cushioning the small vessels",
+          "plain": "A mesh of fibers surrounds small blood vessels. When the skin moves, the tissue around them helps bear the strain.",
+          "detail": "The perivascular extracellular matrix contributes to capillary support. Clinical observations in several collagen disorders associate tissue fragility with bruising.",
+          "grade": "C",
+          "refs": [
+            "mcap"
+          ]
+        },
+        {
+          "title": "Letting blood escape into skin",
+          "plain": "If this mesh gave less support, an ordinary bump could stretch a small vessel enough for blood to leak into the tissue.",
+          "detail": "Increased local strain might cause microvascular injury and extravasation. Capillary structure and platelet function were not measured in c.5637dup carriers.",
+          "grade": "E",
+          "refs": [
+            "mcap",
+            "mfam",
+            "mhalf"
+          ]
+        }
+      ],
+      "time": [
+        "Intact vessels could look normal between events.",
+        "A small knock could deform a vessel.",
+        "More unsupported movement could enlarge a local leak.",
+        "Bruise duration has not been measured by genotype.",
+        "Bleeding may stop as the vessel seals and leaked blood clears.",
+        "Other small impacts could cause new marks.",
+        "Other MIA3 carriers retained normal type I collagen organization in skin cell cultures."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Easy bruising",
+          "plain": "Blood collecting beneath the surface could leave a visible mark after little impact.",
+          "detail": "Ecchymosis documents blood in tissue but cannot distinguish reduced capillary support from a hemostatic cause.",
+          "check": {
+            "test": "Bleeding history and skin examination",
+            "when": "Bruises repeatedly appear after very little impact.",
+            "measures": "Their size, location, photographs and relation to minor knocks can document a pattern of bleeding into the skin. Bleeding elsewhere matters too.",
+            "limits": "Clear skin at a visit can miss earlier bruising. This assessment cannot measure the strength of fibers supporting small blood vessels.",
+            "source": "American Family Physician · Bleeding and bruising",
+            "url": "https://www.aafp.org/afp/2024/1100/bleeding-bruising-evaluation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anchoring",
+      "title": "Blisters after rubbing",
+      "system": "Skin",
+      "tissue": "Junction between the epidermis and dermis",
+      "assumption": "A carrier would have to release too little type VII collagen at the skin boundary to maintain normal anchoring.",
+      "alternative": "Common friction blisters often split cells within the outer skin layer. That is a different level of separation from a failure of deeper anchors.",
+      "stages": [
+        {
+          "title": "Transporting an anchoring protein",
+          "plain": "TANGO1 and a partner help cells move type VII collagen out of the compartment where it is made. This cargo helps attach skin layers to one another.",
+          "detail": "The TANGO1 and cTAGE5 complex participates in procollagen VII export from the endoplasmic reticulum. No study here measures this cargo in c.5637dup carriers.",
+          "grade": "C",
+          "refs": [
+            "mvii",
+            "mcoat"
+          ]
+        },
+        {
+          "title": "Holding two skin layers together",
+          "plain": "Type VII collagen forms tiny loops that link the sheet underneath the surface cells to the deeper skin fibers.",
+          "detail": "Collagen VII forms antiparallel dimers and anchoring fibrils that engage dermal collagen beneath the basement membrane. Severe inherited disruption causes a separate blistering disorder.",
+          "grade": "C",
+          "refs": [
+            "mskin"
+          ]
+        },
+        {
+          "title": "Resisting sideways movement",
+          "plain": "If fewer loops carried the load, rubbing could pull the layers apart and create a space for fluid.",
+          "detail": "Reduced anchoring could raise susceptibility to shear below the basement membrane. Extrapolation from established type VII collagen disorders to a MIA3 allele remains remote.",
+          "grade": "E",
+          "refs": [
+            "mskin",
+            "mblister"
+          ]
+        }
+      ],
+      "time": [
+        "The skin may remain intact at rest.",
+        "Repeated rubbing could stress an attachment site.",
+        "Continued shear could enlarge a small separation.",
+        "The time to blistering is unknown.",
+        "The separated skin may heal once friction stops.",
+        "Repeat contact at the same site could trigger another blister.",
+        "A superficial friction blister would favor a different mechanism."
+      ],
+      "endpoints": [
+        {
+          "symptom": "Friction blisters",
+          "plain": "A pocket of fluid could appear where the skin has been rubbing.",
+          "detail": "A visible blister cannot identify the anatomical plane of separation or show a collagen VII defect.",
+          "check": {
+            "test": "Blister examination and friction history",
+            "when": "Blisters recur where footwear, clothing or tools rub the skin.",
+            "measures": "Fluid-filled blisters matching repeated contact points support separation of skin layers during friction. Blisters without clear friction warrant separate assessment.",
+            "limits": "Skin can heal between episodes. Even a typical blister cannot identify weakness of a specific anchoring protein or prove unusual tissue fragility.",
+            "source": "DermNet · Friction blisters",
+            "url": "https://dermnetnz.org/topics/friction-blister"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mineral",
+      "title": "Building the growing skeleton",
+      "system": "Skeletal",
+      "tissue": "Growth plate and mineralizing bone",
+      "assumption": "A major deficit in cartilage collagen export would have to persist during skeletal development.",
+      "alternative": "Stop before assigning symptoms. Both tested relatives reportedly had normal height and bone density. Severe loss of both copies belongs to a different setting.",
+      "stages": [
+        {
+          "title": "Delivering a scaffold for growth",
+          "plain": "Growing cartilage cells release collagen to build a temporary framework. Mice missing both copies of Mia3 deposited less of this framework.",
+          "detail": "Mia3-null mice show defective secretion of multiple collagens and impaired chondrocyte matrix deposition in the developing skeleton.",
+          "grade": "D",
+          "refs": [
+            "mmouse",
+            "mhalf"
+          ]
+        },
+        {
+          "title": "Replacing cartilage with bone",
+          "plain": "Blood vessels and bone-forming cells normally enter parts of this framework. In the mouse model this process stalled.",
+          "detail": "Loss of Mia3 delayed chondrocyte maturation, vascular recruitment and osteoblast-dependent ossification. Some developmental signaling remained intact.",
+          "grade": "D",
+          "refs": [
+            "mmouse",
+            "mhalf"
+          ]
+        },
+        {
+          "title": "Checking whether the family fits",
+          "plain": "The very severe bone changes seen when both copies fail were absent in the two reported relatives. The evidence gives no basis to predict this problem for them.",
+          "detail": "A fetus with biallelic loss had profound mineralization failure. Normal reported bone density and stature in the c.5637dup pair argue against direct transfer of that phenotype.",
+          "grade": "U",
+          "refs": [
+            "mhalf",
+            "mfam",
+            "mspec"
+          ]
+        }
+      ],
+      "time": [
+        "The severe model begins during development.",
+        "Matrix demand rises as cartilage is replaced by bone.",
+        "Poor matrix deposition could delay the next stage of growth.",
+        "No abnormal time course was established in carriers.",
+        "Recovery cannot be inferred from the severe model.",
+        "No pattern of repeated skeletal injury follows from these data.",
+        "Both relatives reportedly had normal stature and bone density."
+      ],
+      "endpoints": []
+    },
+    {
+      "id": "liver",
+      "title": "A liver cell’s response to excess collagen demand",
+      "system": "Hepatic",
+      "tissue": "Activated hepatic stellate cells",
+      "assumption": "A separate liver injury would have to activate scar-forming cells and expose an export limitation.",
+      "alternative": "Stop before assigning symptoms. Less liver scarring in injured mice with one altered copy argues against assuming that weaker export causes more fibrosis.",
+      "stages": [
+        {
+          "title": "Increasing export during repair",
+          "plain": "When the liver is injured, certain cells increase collagen production. They can also make more TANGO1 to help move the extra material.",
+          "detail": "In activated hepatic stellate cells, TGF-β induced an unfolded protein response that increased TANGO1 through the transcription factor XBP1.",
+          "grade": "D",
+          "refs": [
+            "mliver"
+          ]
+        },
+        {
+          "title": "Responding to a backlog",
+          "plain": "When researchers reduced TANGO1, collagen built up inside these cells. Prolonged stress could overwhelm their coping systems.",
+          "detail": "Experimental depletion impaired procollagen I export, promoted endoplasmic reticulum retention and induced stress-associated stellate cell apoptosis.",
+          "grade": "D",
+          "refs": [
+            "mliver"
+          ]
+        },
+        {
+          "title": "Why the direction matters",
+          "plain": "Fewer surviving scar-forming cells could reduce the amount of scar tissue. Mice with only one working copy developed less scarring in two injury models.",
+          "detail": "Heterozygous mice showed attenuated hepatic fibrosis after two different experimental insults. The effect of c.5637dup on human liver repair is unresolved.",
+          "grade": "U",
+          "refs": [
+            "mliver",
+            "mfam"
+          ]
+        }
+      ],
+      "time": [
+        "The model involves liver cells that normally remain quiet.",
+        "Independent injury activates collagen-producing cells.",
+        "Unreleased collagen can increase cellular stress.",
+        "No duration has been established for this allele.",
+        "Cell adaptation or loss could reduce the backlog.",
+        "The effect of recurrent injury in carriers is unknown.",
+        "The mouse experiments showed less scarring under the tested conditions."
+      ],
+      "endpoints": []
+    }
+  ]
+}

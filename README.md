@@ -1,10 +1,35 @@
-# KLK15 G226D and hEDS
+# hEDS research graph
+
+How could different changes in tissue biology lead to similar experiences? This graph follows six genetic leads through three layers of physiology. Every complete pathway remains a hypothesis. No entry can diagnose hypermobile Ehlers-Danlos syndrome (hEDS), establish a genotype or select a treatment.
+
+[Download the offline explorer](https://github.com/BRBCoffeeDebuff/hEDS-Research/raw/refs/heads/main/explorer.html) and open the saved file in a browser. Use **Symptoms** to trace an experience upstream, **Investigations** to follow a gene, or **Convergence** to compare routes. External publications need an internet connection.
+
+## Research index
+
+| Question | Where to start |
+| --- | --- |
+| What did researchers actually identify? | [Genetic evidence register](reports/candidates.md) · KLK15 and 14 further candidates, including nine with no symptom pathway assigned |
+| How could it affect tissue? | [KLK15](reports/KLK15.md) · [TNXB](reports/TNXB.md) · [MIA3](reports/MIA3.md) · [SLC39A13](reports/SLC39A13.md) · [CFDP1](reports/CFDP1.md) · [KCP](reports/KCP.md) |
+| Which hypotheses share a process or only a symptom? | [Convergence and clinical distinctions](reports/convergence.md) |
+| What might change over time or contradict the explanation? | [Timing and counterevidence for each route](reports/time.md) |
+| What overlaps with published hEDS descriptions? | [All 43 experiences and the clinical comparison](reports/all-symptoms.md) |
+| How is the graph built? | [Methods, evidence rules and queries](METHODS.md) · [Source records](data) · [Combined graph](graph.json) |
+
+There are 159 routes. Of these, 68 stop before an experience can be proposed. The rest yield 96 possible links to 43 distinct experiences. The selected clinical references describe 12 directly and 15 in related language. Another 16 have no match in this reference set. These counts describe this research collection. They do not measure likelihood, prevalence or the number of independent genetic discoveries.
+
+For example, a joint giving way could reflect reduced restraint by a ligament. Collagen modification, export and organization are different candidate routes to that process. Examining joint movement may help localize the functional problem. It cannot tell a clinician which protein is responsible. [Compare the routes](reports/convergence.md#how-a-joint-resists-a-sudden-load).
+
+## Rebuild
+
+Run `python3 build.py` and `python3 test_atlas.py` from the repository root with Python 3.10 or newer. The build produces the two JSON exports, reports, the offline explorer and SQL for a fresh database. The tests require no internet connection. The original KLK15 tables, reference records and detailed reports remain available below.
+
+## Original KLK15 G226D investigation
 
 **What changes in a tissue, how could that influence another system, and what might a person experience?** This first three-layer graph follows one candidate allele, KLK15 p.Gly226Asp. The human evidence includes segregation in two families. No complete human chain from the allele to a specific symptom has been demonstrated.
 
-[Download the interactive graph](https://github.com/BRBCoffeeDebuff/hEDS-Research/raw/refs/heads/main/explorer.html) and open the saved HTML file in a browser. It works offline apart from source links. Start with the blood–brain barrier, expand **Branch map**, or select **Symptoms** to trace an experience back to its possible mechanisms. The **Evidence** tab includes findings that could not support further inference.
+[Download the interactive graph](https://github.com/BRBCoffeeDebuff/hEDS-Research/raw/refs/heads/main/explorer.html) and open the saved HTML file in a browser. It works offline apart from source links. Choose **Original KLK15 explorer** to start with the blood–brain barrier, expand **Branch map**, or select **Symptoms** to trace an experience back to its possible mechanisms. The **Evidence** tab includes findings that could not support further inference.
 
-## Read the research
+### Read the KLK15 research
 
 | Question | Material |
 | --- | --- |
@@ -16,7 +41,7 @@
 | Which experiences overlap with hEDS? | [37 possible symptoms and visible signs](reports/symptoms.md) · [hEDS comparison](reports/clinical.md) |
 | What remains uncertain? | [Stopping points and next research questions](reports/gaps.md) · [Source register](reports/sources.md) |
 
-## Walk through the blood–brain barrier example
+### Walk through the blood–brain barrier example
 
 **Starting observation.** In mice bearing the corresponding Klk15 G224D/+ variant, LOX partitioned differently between tail extract fractions. [Figure 5C](https://pmc.ncbi.nlm.nih.gov/articles/PMC12424230/#fig5) plots a higher ratio in mutants, while the Results text says lower. Neither direction would by itself give the amount of active enzyme beside a brain capillary.
 
@@ -26,7 +51,7 @@
 
 The [perfusion route](reports/cascades.md#oxygen) is separate. An [hEDS referral cohort](https://pubmed.ncbi.nlm.nih.gov/40843452/) linked an upright reduction in cerebral blood flow velocity with dizziness. It did not establish barrier leakage, a pericyte defect or a KLK15 mechanism. A report of brain fog cannot distinguish these alternatives.
 
-## Scope and reuse
+### KLK15 scope and reuse
 
 The graph is a curated research hypothesis set. The starting inventory includes all 23 interaction hits from Figure 3A and all 11 reported serum differences from Figure S8. Eight screen hits stop at a compartment or evidence gap. The other two context-only records describe family segregation and tissue expression. The downstream literature is open-ended. The counts describe this release, without implying exhaustive coverage of physiology or independent replication.
 
