@@ -6,7 +6,7 @@
 
 The strongest lead is **KLK15 c.677G>A (p.Gly226Asp, rs113529853)**. Gensemer and colleagues found that it tracked with hEDS in two families. Mice carrying the equivalent substitution had smaller Achilles collagen fibrils and more compliant tendons at low strain. The missing link is whether altered distribution of lysyl oxidase (LOX) actually changes collagen cross-linking in those tendons.
 
-The analysis uses the peer-reviewed [iScience paper](https://doi.org/10.1016/j.isci.2025.113343) identified from the repository's KLK15 description. Table S1 yields 49 distinct variants in 14 KLK genes, 79 alleles and, according to the article, 67 carriers among 200 retained participants. Figure 1D refers to 198 individuals. We use the Table S1 cohort and preserve reported allele counts. The reported KLK15 burden comparison against gnomAD (p = 5.5 × 10⁻⁵) combines six variants. It cannot assign risk to any one of them.
+The analysis uses the peer-reviewed [iScience paper](https://doi.org/10.1016/j.isci.2025.113343) that followed the linked preprint. Table S1 yields 49 distinct variants in 14 KLK genes, 79 alleles and, according to the article, 67 carriers among 200 retained participants. Figure 1D refers to 198 individuals. We use the Table S1 cohort and preserve reported allele counts. The reported KLK15 burden comparison against gnomAD (p = 5.5 × 10⁻⁵) combines six variants. It cannot assign risk to any one of them.
 
 ## What the experiments resolve
 
@@ -41,11 +41,11 @@ The study provides no validated diagnostic test, penetrance estimate or treatmen
 
 ## Querying the graph
 
-In database `heds`, schema `kg`, 184 nodes and 187 edges yield 342 paths of one to five steps. All 76 fifth-order paths contain hypotheses. The 48 other variants enter through Table S1 annotations and use gene-level context only. Different genes can share endpoints such as fibronectin cleavage. The atlas includes all resulting combinations. No path probability or ranking is implied.
+In the `heds` database, `kg.study_nodes` and `kg.study_edges` cover 139 nodes and 104 links. The 139 paths include all 49 annotations. Only the variant modeled in mice has paths beyond the first step. All 17 paths at depth five contain hypotheses. The [physiology report](../physiology/README.md) separates downstream mechanisms from possible symptoms.
 
 ```sql
 -- Direct observations, family association and binding evidence
-SELECT src, dst, evidence, context, source, note FROM kg.edges
+SELECT src, dst, evidence, context, source, note FROM kg.study_edges
 WHERE evidence IN ('measurement','association','interaction');
 
 -- Follow the model from the recurrent allele
@@ -64,9 +64,5 @@ The SQL snapshot creates a fresh kg schema in an empty Postgres database. The va
 
 - [P · Gensemer et al. iScience 2025, 113343](https://pmc.ncbi.nlm.nih.gov/articles/PMC12424230/)
 - [S1 · Supplement Table S1 and Fig S8](https://pmc.ncbi.nlm.nih.gov/articles/instance/12424230/bin/mmc1.pdf)
-- [R · KLK specificity and candidate substrates table](https://pmc.ncbi.nlm.nih.gov/articles/PMC5543873/)
-- [E · KLK10 endothelial inflammation](https://pubmed.ncbi.nlm.nih.gov/35014606/)
-- [A · KLK activation profiles](https://pubmed.ncbi.nlm.nih.gov/17823117/)
-- [F · KLK12 fibronectin remodeling](https://pubmed.ncbi.nlm.nih.gov/29679011/)
 
 Variant facts extracted from Table S1 of Gensemer et al. (2025), [article license CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Whitespace and field labels were normalized. All proposed paths are interpretive additions.
