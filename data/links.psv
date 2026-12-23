@@ -1,0 +1,30 @@
+Feedback|contract|contract|D|Contraction activates matrix-bound TGF-β, supporting further contractile differentiation.|p2140013 10854066
+Feedback|klk5|klk5|E|Itching promotes scratching. Scratching disrupts the barrier and could renew epithelial signals.|21050944 33999461
+Feedback|forward|forward|C|Volume loading can dilate the annulus, worsening leakage and adding more volume.|M3
+Feedback|autocatalysis|autocatalysis|E|Processing more precursor could increase catalytic capacity until inhibitors or substrate exhaustion intervene.|p2838389
+Feedback|th17|th17|D|Th17 signals recruit further CCR6-positive cells through keratinocyte CCL20.|p2892172
+Feedback|muscle|muscle|D|Reciprocal LOX and TGF-β signaling helps balance muscle and surrounding stroma during development.|25715398
+Feedback|fragment|fragment|E|Fragment-induced proteases could produce further fragments. Product identity is unresolved.|26563875
+Feedback|pressor|pressor|E|More sympathetic drive could raise pressure and perpetuate injury in a hypertensive setting.|24343120 8800566
+Feedback|substance|substance|E|Uneven remodeling could concentrate strain and renew load-responsive signals.|22836729 21625050
+Convergence|docking|tendonlinks|E|Fibronectin scaffolding and LOX localization could affect the same maturation step. Tissue transfer required.|p5842187 p4481240
+Convergence|assembly|injury|E|Fibril assembly and observed diameter converge on load sharing. Causal ordering untested.|p2577133 J
+Convergence|il4scar|wound|E|PLOD2 changes the substrates available for LOX. Complementary chemistry could affect the same healing tissue.|p4681399 31488698
+Convergence|edema|drain|E|Excess filtration and impaired return could add to interstitial volume through different processes.|16456102 p9643678
+Convergence|klk14|edema|E|Complement-mediated swelling and impaired pressure recovery share a fluid endpoint, without proving mast-cell involvement.|p3922206 16456102
+Convergence|satellite|mitochondria|D|Two screen hits affect one collagen VI network. Their target is shared despite different downstream hypotheses.|p3682802 p3632061
+Convergence|pressure|forward|C|Two consequences of the same substantial valve leak share a prerequisite.|M1 M2
+Convergence|contract|muscle|E|Matrix traction and ligand restraint could both affect TGF-β. The tissues differ.|p2140013 25715398
+Convergence|par|klk5|E|These protease projections share a receptor and a downstream sensory hypothesis.|17625593 p2715042
+Convergence|repair|closure|E|Cell guidance and adhesive substrate are both needed to populate a wound bed.|17148686 9133673
+Convergence|fibrin|albumin|E|Different cargo effects both require plasma protein entry and local persistence.|30737131 17121744
+Counterpoint|marrow|platelet|D|Precursor expansion and platelet release per cell can move oppositely.|21665949 28411253
+Counterpoint|shedding|vesicle|D|Prolonged excess ligand can deplete receptors. Reduced support alone cannot identify the direction of ligand change.|37102631 34689641
+Counterpoint|vascular|endothelial|E|Loss of chemokine restraint could oppose weaker induction by IL-6 in a different vascular cell.|19683237 30185178
+Counterpoint|tr1|subunit|D|Total p28 cannot separate a change in intact IL-27 from a change in free competitor.|21057510 p2904948
+Counterpoint|treg|cd8|E|Reduced regulatory restraint and reduced effector capacity need separate measurements.|p3610532
+Counterpoint|oxygen|vesicle|D|Impaired oxygen supply and protein leakage are distinct readouts. Neither establishes the other.|28135240 20944627
+Counterpoint|oxygen|pooling|E|Altered local recruitment and reduced systemic delivery are different possible limits on cerebral perfusion.|28135240 p3524660
+Counterpoint|tone|pooling|E|Stronger peripheral constriction might partly defend systemic pressure despite venous pooling.|p5899263 p3524660
+Convergence|partition|docking|E|Association and scaffold routes could change the same matrix-localized enzyme pool.|J p5842187
+Feedback|mast|substance|E|Local inflammatory signaling could increase further strain-responsive mediator release.|p11169467 22836729

@@ -1,0 +1,56 @@
+Criterion|1 · Generalized joint hypermobility|GR|Adult evaluation uses age-dependent Beighton thresholds and historical assessment when applicable. Local laxity cannot establish generalized hypermobility.|-
+Criterion|2A · Soft or velvety skin|GR|Texture is a separate examination finding.|-
+Criterion|2A · Mild skin hyperextensibility|GR|Maximum stretch and elastic recovery are different measurements.|-
+Criterion|2A · Unexplained striae|GR|Specified distribution and absence of a predisposing cause are required.|-
+Criterion|2A · Bilateral heel papules|GR|Requires bilateral weight-bearing findings.|-
+Criterion|2A · Multiple or recurring abdominal hernias|GR|A bulge needs clinical confirmation, number and anatomical context.|related=Abdominal wall bulge
+Criterion|2A · Atrophic scars at two or more sites|GR|Width alone cannot establish atrophy or qualifying morphology.|related=Wide scars
+Criterion|2A · Qualifying pelvic, uterine or rectal prolapse|GR|Restricted population and exclusion of predisposing causes apply. Pressure alone is insufficient.|related=Pelvic heaviness
+Criterion|2A · Crowding with a high or narrow palate|GR|Both features are required. Tooth mobility is a different finding.|-
+Criterion|2A · Arachnodactyly|GR|Bilateral wrist or bilateral thumb sign.|-
+Criterion|2A · Arm span to height ≥1.05|GR|Requires anthropometry.|-
+Criterion|2A · Mitral valve prolapse|GR|Requires echocardiographic criteria. Palpitations cannot substitute.|-
+Criterion|2A · Aortic root dilation|GR|Root z score above 2. A mouse sinotubular measurement cannot satisfy this.|-
+Criterion|2B · Family history|GR|A first-degree relative must independently meet the clinical criteria. Segregation does not replace assessment.|-
+Criterion|2C · Recurrent limb pain|GR|Musculoskeletal pain in at least two limbs daily for three months or longer. No path supplies frequency or duration.|related=Joint pain,Muscle ache,Tendon pain
+Criterion|2C · Chronic widespread pain|GR|At least three months and a widespread distribution.|-
+Criterion|2C · Atraumatic dislocation or instability|GR|Specific recurrence or medically confirmed multisite instability required. A feeling of slipping alone is insufficient.|related=Joint giving way
+Criterion|3 · Exclusions|GR|Assess unusual fragility and alternative inherited, acquired and neuromuscular causes. All applicable exclusions required.|-
+Reported|Joint pain|CO|S3 · 347/423. Duration and distribution unspecified.|match=Joint pain
+Reported|Easy bruising|CO GR|S3 · 173/423. A symptom report cannot distinguish vessel support from platelet function.|match=Easy bruising
+Reported|Muscle weakness|CO|S3 · 152/423. Self-report does not identify contractile, neural or metabolic causes.|match=Muscle weakness
+Reported|Sensation of joint instability|GR|Instability can present during ordinary activity. The report is separate from confirmed dislocation.|related=Joint giving way
+Reported|Muscular or myofascial aching|GR|Pain description overlaps despite different possible mechanisms.|match=Muscle ache
+Reported|Tendon injury pain|GR|Localized tissue pain is recognized. A specific transmitter is unproven.|match=Tendon pain
+Reported|Near syncope|GR|Reported with orthostatic intolerance.|match=Near-fainting
+Reported|Orthostatic dizziness|AU|Selected autonomic referral cohort. Upright flow association does not identify the cause.|match=Lightheadedness on standing
+Reported|Palpitations|CO GR|S7 and S9 · 139/423. Same respondents counted once.|match=Palpitations
+Reported|Breathlessness|CO|S7 · 110/423. Exercise trigger unspecified.|related=Exertional breathlessness
+Reported|Brain fog|CO|S9 · 296/423. This broad term does not isolate memory or attention, or show brain barrier damage.|related=Memory difficulty,Difficulty concentrating
+Reported|Sense of imbalance|CO|S9 · 140/423. No mechanism assigned.|match=Unsteadiness
+Reported|Cold intolerance|CO|S9 · 151/423. Cold fingers alone are more specific and may reflect flow.|match=Cold intolerance/related=Cold hands
+Reported|Numbness or tingling in extremities|CO|S9 · 159/423. Combined item and restricted location.|related=Numbness
+Reported|Blurred vision|CO|S9 · 119/423. No ocular pathology specified.|match=Blurred vision
+Reported|Lower abdominal cramps or pain|CO|S9 and S11 · 157/423. Location and mechanism differ in specificity. No evidence for fibrotic narrowing.|related=Abdominal cramping
+Reported|Chronic fatigue|GR|Localized muscle fatigue and exercise limitation are distinct from persistent generalized fatigue.|related=Muscle fatigue,Exercise intolerance
+Reported|Mildly prolonged bleeding|GR|General bleeding tendency does not identify the particular wound or repair phase.|related=Wound bleeding
+Reported|Headache|CO|S9 · 288/423. Kept independent of any barrier speculation.|-
+Reported|Dry eyes|CO|S9 · 116/423. Irritation has multiple causes and cannot establish dryness.|-
+Reported|Tinnitus|CO|S9 · 192/423.|-
+Reported|Heat intolerance|CO|S9 · 124/423.|-
+Reported|Sleep disturbance|CO|S13 · 163/423.|-
+Reported|Nausea|CO|S11 · 231/423.|-
+Reported|Constipation|CO|S11 · 224/423.|-
+Reported|Diarrhea|CO|S11 · 205/423.|-
+Reported|Bleeding gums|CO|S5 · 189/423.|-
+Associated|Orthostatic intolerance and postural tachycardia syndrome|GR AU|Requires independent clinical evaluation. A single symptom or a proposed venous route cannot establish it.|related=Palpitations,Lightheadedness on standing,Near-fainting
+Associated|Peripheral and small fiber neuropathy|GR AU|A separate diagnostic entity. A repair hypothesis cannot establish neuropathy.|related=Numbness
+Associated|Migraine|GR CO|Reported in the clinic cohort. No headache mechanism imposed on the graph.|-
+Associated|Functional bowel disorders|GR|The proposed structural wall pathway cannot explain a functional diagnosis by symptom overlap.|-
+Associated|Anxiety disorders|GR|Separate assessment required.|-
+Associated|Mast cell activation disorders|GR|Association described in the reference. Nonspecific skin symptoms and mouse signals are insufficient evidence.|-
+Associated|Sleep apnea|GR CO|S13 self-reported condition. A respiratory symptom does not establish sleep obstruction.|-
+Finding|Reduced upright cerebral blood flow velocity|AU|Observed in a selected hEDS referral cohort during tilt. Velocity is distinct from permeability and does not establish a LOX link.|related=Lightheadedness on standing
+Finding|Mitral leaflet prolapse|GR J|Clinical echo finding with a corresponding mouse observation, independent of severe regurgitation. Often mild in hEDS.|-
+Finding|Aortic root measurement|GR V|Clinical root dilation is a distinct finding from the inconclusive mouse dimension trend.|-
+Finding|Proprioceptive impairment|GR|May contribute to injury. Subjective imbalance cannot confirm a measured sensory deficit.|related=Unsteadiness

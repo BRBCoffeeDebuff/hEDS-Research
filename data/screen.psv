@@ -1,0 +1,23 @@
+FN1|A|64|54|Fibronectin organizes adhesive fibrils and provisional clots. Secreted FN1 co-precipitated, and amino-terminal fragments mapped in yeast. No variant comparison or cleavage result.
+REV3L|A|26|5|DNA polymerase ζ catalytic subunit bypasses lesions. Nuclear access by processed KLK15 unsupported.
+LOX|B|4|2|Lysyl oxidase initiates matrix cross-links. Co-precipitation in lysate and medium may involve a complex. Mapped fragments include signal-region sequence. Mature contact needs resolution.
+ADAM9|C|3|2|Cell-surface sheddase. Extracellular contact possible, affected domain unknown.
+CCDC80|C|3|3|Secreted adhesion protein linked to fibronectin. Matrix accessibility plausible. Functional coupling untested.
+COL6A3|C|2|2|Type VI collagen α3 contributes to beaded microfibrils. Native assembled-chain exposure unknown.
+LAMB2|C|2|2|Laminin β2 organizes basement membranes. Access to assembled laminin in kidney or synapse unknown.
+PREP|C|3|3|Prolyl endopeptidase processes short peptides. Predominantly cytosolic. Only a shared extracellular pool could support the proposed route.
+Attractin|D|1|1|Reported name, likely ATRN. Secreted immune adhesion form could meet KLK15. Clone isoform unspecified.
+COL6A2|D|2|1|Type VI collagen α2 contributes to the same microfibril as α3. Accessibility unknown.
+CTSB|D|1|1|Lysosomal cathepsin B digests proteins. Requires release and a permissive local milieu.
+CYC1|D|1|1|Respiratory complex III transfers electrons. Inner mitochondrial compartment inaccessible without a separate transport mechanism.
+EFEMP1|D|1|1|Fibulin-3 maintains elastic fascia. Matrix contact plausible, native association unknown.
+GTPBP6|D|2|1|GTP-binding protein. No shared compartment or functional substrate relationship established.
+HMCN1|D|2|2|Hemicentin-1 supports basement membrane interfaces. Co-localization in loaded junctions unknown.
+PRRC2C|D|1|1|Stress granule organization. Cytosolic access unverified.
+PTK7|D|1|1|Surface polarity receptor, ectodomain potentially accessible. No evidence KLK15 is its sheddase.
+RECK|D|1|1|Surface regulator of matrix metalloproteinases. Native interaction and direction unknown.
+SEC23IP|D|1|1|ER exit site organization. Cytoplasmic face of secretory traffic differs from luminal cargo.
+SEC24D|D|1|1|COPII cargo selection. No evidence of contact across ER membrane.
+SP100|D|1|1|Nuclear body protein linked to antiviral responses. Nuclear access unverified.
+TARS|D|3|2|Threonyl-tRNA synthetase, now TARS1. Cytosolic translation inaccessible. Conditional route uses a secreted pool only.
+UBR2|D|1|1|Intracellular E3 ligase handles protein degradation. No demonstrated shared compartment.
