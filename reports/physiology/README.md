@@ -1,6 +1,6 @@
 # From a KLK variant to a possible symptom
 
-[Read the 21 routes](routes.md) · [Look up a variant](variants.md) · [Download the interactive explorer](https://github.com/BRBCoffeeDebuff/hEDS-Research/raw/refs/heads/main/reports/physiology/explorer.html) · [SQL](physiology.sql)
+[Read the four G226D routes](routes.md) · [Look up a variant](variants.md) · [Download the interactive explorer](https://github.com/BRBCoffeeDebuff/hEDS-Research/raw/refs/heads/main/reports/physiology/explorer.html) · [SQL](physiology.sql)
 
 **What could make walking hurt?** In the [2024 preprint](https://www.researchsquare.com/article/rs-4547888/v1), mice carrying the equivalent of human **KLK15 p.Gly226Asp** had Achilles tendons that stretched more easily early in loading. The authors did not measure pain signaling. The chain below asks what else would have to happen for that difference to be felt.
 
@@ -20,29 +20,17 @@
 |---|---|---|
 | [Calves tire during a walk](routes.md#effort) | Calf muscles compensate for extra tendon stretch by recruiting more muscle fibers, raising the energy cost of each step. | Greater compliance can sometimes improve efficiency. |
 | [Breathlessness on exertion](routes.md#valve) | Prolapsing valve leaflets fail to seal, a substantial leak raises left atrial pressure and that pressure reaches the lungs. | Prolapse can occur with an effective seal. A significant leak is essential to this explanation. |
-| [Itching](routes.md#itch) | If skin KLK5 is overactive, receptor signaling can induce TSLP release and excite itch-sensitive nerves. Scratching may injure the skin and induce more TSLP. | The S4 variants have no established direction of effect. This is a conditional example of feedback. |
-| [Full after a few bites](routes.md#accommodation) | The upper stomach relaxes too little, leaving less space at low pressure. A small meal can feel large. | This can occur with normal emptying. No causal link to a KLK variant was found. |
 
 A route can also stop before any symptom. The later [journal paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12424230/) measured protein distribution in mouse tail tissue. It did not measure active lysyl oxidase in tendon. The [matrix hypothesis](routes.md#matrix) shows the missing steps. The journal report and preprint share a research project and are not independent replications.
 
-## The bile example has two separate signals
-
-- [Compensation](routes.md#bile) — If fewer bile acids enter ileal cells, FXR activation and FGF19 release can fall. This removes some inhibition of the liver enzyme CYP7A1, allowing synthesis to rise if the liver can respond. Restored bile acid return then restrains production again.
-- [Fullness after eating](routes.md#fullness) — Exposure to certain bile acids can stimulate GLP-1. Higher GLP-1 can slow stomach emptying in experiments. Reduced production alone does not establish higher GLP-1. [Less interest in the next meal](routes.md#appetite) is a separate sensation from [getting full during a meal](routes.md#accommodation).
-
-These four digestive routes illustrate physiology. Neither KLK paper demonstrates an allele-to-bile-to-GLP-1 chain. [A motility study](https://pubmed.ncbi.nlm.nih.gov/39745483/) found similar delayed emptying rates in symptomatic patients with and without HSD/hEDS.
 
 ## How to read the graph
 
-The earlier [v1 atlas](../klk15/preprint.md) counted graph edges, including sequence annotations. Here an order is a **change in function, signaling or tissue behavior**. The initiating variant, mouse mapping, hypothetical starting condition and final experience receive no effect number. Feedback is recorded separately. A measured outcome may sit downstream of a hypothetical link. A citation can support a premise without proving the arrow.
+Each numbered step is a proposed change in tissue function or signaling. The variant, species mapping, feedback and final symptom sit outside that count. A direct comparison between mutant and control mice can establish a difference without explaining how it arose.
 
-| Starting point | Routes | How to interpret them |
-|---|---:|---|
-| Specific mouse model | 4 | Three start from preprint measurements. One starts from the later journal paper. Each requires further assumptions. |
-| Conditional gene activity | 13 | Each starts by assuming an increase or decrease in a particular tissue. These are examples of gene function across other settings. No S4 allele is assigned that change. |
-| Digestive comparison | 4 | Independent physiology with no KLK link. |
+All [49 variants in Figure S4](variants.md) are indexed. The authors reported that G226D tracked with hEDS in two families. They tested the equivalent G224D substitution in mice. The other 48 variants were observed in the cohort, and each stops at its sequence annotation. A gene-level association cannot identify which allele changes tissue function.
 
-All [49 Figure S4 entries](variants.md) are accounted for. Only G226D had a matching mouse model. None has an established end-to-end human symptom mechanism here. An undetermined effect can be neutral or opposite to the example. The atlas is a targeted literature synthesis, not a systematic review or a diagnostic tool. The 100 transitions are route occurrences, including shared steps. Four return paths describe possible feedback. Counts do not measure risk or confidence.
+All four routes start from G226D model observations. Three start from findings in the preprint and the matrix route starts with a later measurement. They contain 20 numbered effects across routes, three possible symptom endpoints and one proposed valve feedback loop. Repeated effects are shared observations, not independent confirmations. No complete chain is established in people carrying the variant.
 
 ## Use the data
 
@@ -58,7 +46,7 @@ FROM physiology.outcomes o JOIN physiology.cascades c USING (route)
 WHERE o.possible_outcome ILIKE '%ankle%'
 ORDER BY c.route, c.position DESC;
 
--- Check which links depend on assumed activity
+-- Check which alleles have a corresponding model
 SELECT * FROM physiology.variant_review WHERE gene = 'KLK15';
 SELECT * FROM physiology.feedback_edges;
 SELECT * FROM physiology.sources ORDER BY code;
