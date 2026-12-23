@@ -1,5 +1,23 @@
 # Evidence, boundaries and data model
 
+## Reviewing symptom evidence
+
+This targeted literature review adds human evidence after hypothesis generation. The review is neither a systematic search nor a meta-analysis. The [data](data/symptom-studies.json) retain each study’s sample, recruitment limits, original outcome, result, location and relevance. The study review uses separately reported hEDS groups. Older definitions, preprints, pilot samples and conference abstracts are identified where applicable. Descriptive findings can disagree across settings. A combined scale, an objective measure or a correlated diagnosis is tagged related when it cannot isolate the specified experience. No percentages from mixed HSD and hEDS groups enter the symptom estimates. Cohort tags indicate known or possible overlap. Neither study counts nor counts of responses measure independent replication.
+
+The original clinical degree is preserved in each experience. The review coverage is direct, related or gap. The combined comparison in review.degree takes a direct clinical description or a directly measured symptom first, then a related measure, and otherwise remains unmatched. It never upgrades the evidence for a proposed gene or a causal edge. Diagnostic criteria, comorbid diagnoses and symptom reports retain distinct roles.
+
+[Evaluation questions](data/evaluation.psv) classify what can be checked on each route. The classes describe the kind of evidence a physician can obtain. They do not rate test accuracy or rank history below a laboratory test. Each endpoint has the clinical indication, test or examination, possible interpretation, limits and a clinical source. KLK15 assessments are in [their own file](data/klk-assessments.json). Others are part of the gene investigations.
+
+[Medication examples](data/medications.json) require an indication, clinical prerequisites, measured patient outcome, comparator, safety considerations and limits. Reviews, professional guidelines and randomized trials concern the named diagnosis. An off-label example requires clinical judgment. A small exploratory report can be retained separately as context even when the evidence is inadequate to include it as a treatment option. Drug response cannot serve as a diagnostic test. All examples omit doses. No coverage means that the curated set contains no selected example for this route. It cannot establish that a symptom is untreatable.
+
+The builder resolves every clinical question against the original route and symptom together. PostgreSQL views in [clinical_views.sql](clinical_views.sql) expose symptom_findings, clinical_assessment and condition_medication. clinical_errors feeds the release checks. Run the following queries after a fresh build.
+
+```sql
+SELECT measure,fit,result,population,limits,url,location FROM heds_graph.symptom_findings WHERE symptom='Blurred vision';
+SELECT path,method,question,checks FROM heds_graph.clinical_assessment WHERE symptom='Palpitations';
+SELECT condition,drug,design,outcome,boundary,caution FROM heds_graph.condition_medication WHERE symptom='Constipation';
+```
+
 ## Independent investigations
 
 Each review starts with what a human study actually measured. Variant segregation, a small case series, a preliminary deletion association, regional association and genetically predicted expression answer different questions. Check the [genetic register](reports/candidates.md) for the study, identifier, assignment limits, population and competing explanations. Read article and preprint versions of one study as one source of evidence. The SLC39A13, MADD and PSMC3 leads share a linked signal. A record under review cannot supply an endpoint.

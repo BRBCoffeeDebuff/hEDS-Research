@@ -120,11 +120,14 @@ def build(t):
     a['experience']=experiences
     a['signal']={}
     for gene,v in {**g,**C}.items():a['signal'].setdefault(v['signal'],[]).append(gene)
-    return a
+    from clinical_review import compile_review
+    return compile_review(a)
 def render(a,t,stats):
     write('atlas.json',compact(a))
     print('Investigations',len(a['gene']),'Routes',len(a['route']),'Symptoms',len(a['experience']),'Projections',sum(len(x['paths']) for x in a['experience'].values()),Counter(x['degree'] for x in a['experience'].values()))
     docs(a,t)
+    from clinical_review import report
+    report(a)
     graph={'schema':2,'tables':t,'grades':json.loads(Path('graph.json').read_text())['grades'],'stats':stats,'atlas':a}
     graph['atlasStats']={k:len(d) for k,d in a.items()}
     graph['atlasStats']['projections']=sum(len(x['paths']) for x in a['experience'].values())
@@ -132,7 +135,7 @@ def render(a,t,stats):
     html=Path('template.html').read_text().replace('__DATA__',compact(graph).replace('</','<\\/'))
     write('explorer.html',html.replace('__BROWSE__',Path('browse.html').read_text()))
     sql=Path('rebuild.sql').read_text().rstrip().removesuffix('COMMIT;')
-    sql+=Path('atlas.sql').read_text()
+    sql+=Path('atlas.sql').read_text().replace('CREATE VIEW heds_graph.atlas_errors AS',Path('clinical_views.sql').read_text()+'\nCREATE VIEW heds_graph.atlas_errors AS')
     for k,items in a.items():
         for i,x in items.items():
             body=compact(x)
@@ -194,7 +197,7 @@ def docs(a,t):
     save('convergence',rows)
     rows=['# All projected experiences','Direct match, related language and no match refer only to the [selected hEDS reference set](clinical.md). Each projection is hypothetical.']
     for name,x in sorted(a['experience'].items()):
-        rows+=['## '+name,'Comparison · '+x['degree'],'\n'.join('- '+pathlink(k) for k in x['paths'])]
+        rows+=['## '+name,'Combined reference · '+x['review']['degree']+' · [Human studies](human-evidence.md) · Original reference · '+x['degree'],'\n'.join('- '+pathlink(k) for k in x['paths'])]
         for cid,degree in x['overlay']:
             record=next(c for c in t['clinical'] if c['id']==cid)
             rows+=[degree+' · '+record['category']+' · '+record['label']+' · '+record['note']+' '+' '.join(link(S[y]) for y in record['refs'])]

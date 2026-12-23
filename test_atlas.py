@@ -42,6 +42,21 @@ class Atlas(unittest.TestCase):
         self.assertIn('rs942298286',atlas['candidate']['SEC23A']['label'])
         self.assertIn('rs559013736',atlas['gene']['KCP']['label'])
         self.assertIn('kcsupp',atlas['gene']['KCP']['refs'])
+    def test_human_evidence(self):
+        reviews=[x['review'] for x in atlas['experience'].values()]
+        self.assertEqual(Counter(x['coverage'] for x in reviews),{'direct':18,'related':22,'gap':3})
+        self.assertEqual(Counter(x['degree'] for x in reviews),{'match':19,'related':21,'none':3})
+        seen=[q for x in reviews for q in x['observations']]
+        self.assertEqual((len(seen),len({q['study'] for q in seen})),(110,31))
+        self.assertEqual(sum(len(v['tests']) for v in reviews),96)
+        for x in atlas['experience'].values():
+            self.assertCountEqual(x['paths'],x['review']['tests'])
+            for q in x['review']['tests'].values():
+                self.assertTrue(q['checks'])
+                for k in q['medications']:self.assertEqual(atlas['study'][k]['category'],'condition')
+        self.assertEqual(atlas['experience']['Palpitations']['review']['tests']['pooling']['medications'],['beta'])
+        self.assertEqual(atlas['experience']['Palpitations']['review']['tests']['forward']['medications'],[])
+        self.assertEqual(atlas['experience']['Early satiation']['review']['coverage'],'related')
     def test_klk(self):
         original=graph['tables']
         self.assertEqual(len(original['path']),120)

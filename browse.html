@@ -16,6 +16,27 @@ function geneHeader(g){
  const other=a.signal[g.signal].filter(v=>v!==g.gene)
  return '<h2>'+esc(g.gene)+' · '+esc(g.label)+'</h2><div class="over">'+esc(g.kind)+'</div><p>'+esc(g.genetics)+'</p><section class="warn">'+esc(g.limits)+(other.length?'<p>Shared evidence with '+esc(other.join(', '))+'</p>':'')+'</section>'+(g.refs?refset(g,g.refs):ref(a.study[g.study])+(a.study[g.study].supplement?ref(a.study[g.study].supplement):''))
 }
+function studies(x){
+ const v=x.review
+ return '<h2>Studies in hEDS</h2><p>Different clinics and surveys can recruit overlapping groups. Counts describe each sample. No result establishes the entire pathway.</p>'+
+ (v.gap?'<section class="warn">'+esc(v.gap)+'</section>':'')+(v.exclusion?ref(v.exclusion):'')+
+ v.observations.map(row=>{
+  const s=a.study[row.study]
+  return '<section><div class="over">'+(row.fit==='direct'?'Direct report':'Related measure')+'</div><h3>'+esc(row.measure)+'</h3><p><b>'+esc(row.result)+'</b></p><p>'+esc(row.scope)+'</p><details><summary>Study population and source</summary><p>'+esc(s.population+' '+s.limits)+'</p><p>'+esc(s.cohort+' · '+row.location)+'</p>'+ref(s)+'</details></section>'
+ }).join('')
+}
+function evidence(e,k){
+ const v=a.experience[e.symptom].review,q=v.tests[k]
+ return '<section>'+button('sym',e.symptom,e.symptom+' · Review hEDS studies')+'<p>'+esc(e.detail)+'</p><h3>'+esc(q.question)+'</h3><div class="over">'+esc(q.kind)+'</div>'+
+ q.checks.map(c=>'<p><b>'+esc(c.test)+'</b></p><p>'+esc(c.when+' '+c.measures+' '+c.limits)+'</p>'+ref(c)).join('')+
+ '<h3>Medication evidence</h3><p>No medication in this review has been shown to correct the complete proposed genetic pathway. Any drug example requires a separately assessed diagnosis and individual safety review.</p>'+
+ (v.drugContext?'<p>'+esc(v.drugContext.note)+'</p>'+ref(v.drugContext):'')+
+ (q.medications.length?q.medications.map(key=>{
+  const m=a.study[key]
+  return '<details><summary>'+esc(m.condition+' · '+m.drug)+'</summary><p>'+esc(m.gate)+'</p><p><b>'+esc(m.evidence)+'</b></p><p>'+esc(m.outcome)+'</p><p>'+esc(m.limit)+'</p><p>Safety considerations · '+esc(m.caution)+'</p>'+m.sources.map(ref).join('')+'</details>'
+ }).join(''):'<p>No condition-specific medication example was selected for this pathway.</p>')+'</section>'
+}
+
 function draw(){
  document.getElementById('shell').hidden=true;document.querySelector('header').hidden=true;root.hidden=false
  let h='<div class="over">hEDS RESEARCH ATLAS</div><h1>From genetic evidence to possible symptoms</h1><p class="lead">All complete pathways are hypotheses. No symptom identifies a genetic change.</p><div class="r">'+Object.entries(menu).map(([k,v])=>button('view',k,v,view===k)).join('')+button('old','','Original KLK15 explorer')+'</div>'
@@ -24,9 +45,9 @@ function draw(){
  h+='<div class="r">'+Object.keys(a.gene).map(k=>button('gene',k,k,gene===k)).join('')+'</div>'+geneHeader(g)+'<h2>Investigated pathways</h2><div class="rowlinks">'+Object.values(a.route).filter(p=>p.gene===gene).map(p=>button('path',p.id,p.title+(p.endpoints.length?'':' · No symptom'),current===p.id)).join('')+'</div>'
  }else if(view==='sym'){
  const x=a.experience[sym]
- h+='<label>Experience <select id="experience">'+Object.keys(a.experience).sort().map(k=>'<option '+(sym===k?'selected':'')+'>'+esc(k)+'</option>').join('')+'</select></label><p>Comparison to the selected hEDS clinical reference · '+esc(x.degree)+'</p>'
+ h+='<label>Experience <select id="experience">'+Object.keys(a.experience).sort().map(k=>'<option '+(sym===k?'selected':'')+'>'+esc(k)+'</option>').join('')+'</select></label><p>Combined hEDS reference · '+esc(x.review.degree)+'</p>'
  for(const [id,d] of x.overlay){const c=t.clinical.find(c=>c.id===id);h+='<p>'+esc(d+' · '+c.label+' · '+c.note)+'</p>'}
- h+='<div class="rowlinks">'+x.paths.map(path).join('')+'</div>'
+ h+='<div class="rowlinks">'+x.paths.map(path).join('')+'</div>'+studies(x)
  }else if(view==='group'){
  h+='<p>These comparisons do not create new causal links. Two routes may share a symptom alone.</p>'
  for(const g of Object.values(a.group))h+='<section><div class="over">'+esc(g.kind)+'</div><h3>'+esc(g.title)+'</h3><p>'+esc(g.why)+'</p><p>'+esc(g.check)+'</p><div class="rowlinks">'+g.members.map(path).join('')+'</div></section>'
@@ -43,7 +64,7 @@ function draw(){
  h+='<section><div class="over">Layer '+(i+1)+'</div><h3>'+esc(s.title||s.label)+'</h3>'+(legacy?t.event.filter(x=>x.topic===st).map(x=>'<p>'+esc(x.grade+' · '+x.claim)+'</p>').join(''):'<p>'+esc(s.plain)+'</p><p>'+esc(s.grade+' · '+s.detail)+'</p>')+refset(g,s.refs)+'</section>'
  })
  h+='<p>'+esc(p.alternative)+'</p><h3>How it might change over time</h3><p>E means hypothetical. U means unresolved. The references describe the background physiology.</p>'+p.time.map((v,i)=>'<p><b>'+['Baseline','Trigger','Amplification','Duration','Recovery','Recurrence','Counterevidence'][i]+'</b> · '+p.timeStatus[i]+' · '+esc(v)+'</p>').join('')
- for(const e of p.endpoints)h+='<section>'+button('sym',e.symptom,e.symptom)+'<p>'+esc(e.detail)+'</p>'+(e.check?'<b>'+esc(e.check.test)+'</b><p>'+esc(e.check.when+' '+e.check.measures+' '+e.check.limits)+'</p>'+ref(e.check):'')+'</section>'
+ for(const e of p.endpoints)h+=evidence(e,p.id)
  h+='</article>'
  }
  root.innerHTML=h

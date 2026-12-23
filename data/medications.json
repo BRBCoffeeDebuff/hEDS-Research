@@ -1,0 +1,239 @@
+{
+  "peg": {
+    "paths": [
+      "tnxb-tnxcolon"
+    ],
+    "drug": "Polyethylene glycol (PEG)",
+    "condition": "Chronic idiopathic constipation in adults",
+    "gate": "A clinician has assessed persistent constipation, other causes and signs of blockage. A slow transit result alone does not establish the diagnosis.",
+    "evidence": "Strong guideline recommendation, moderate certainty",
+    "outcome": "In one placebo-controlled study, the PEG group averaged 2.90 more complete spontaneous bowel movements per week than placebo (95% CI 2.12 to 3.68).",
+    "limit": "PEG retains water in stool. A response cannot establish a problem with tenascin-X or colon nerves.",
+    "caution": "Bloating, cramps and diarrhea can occur. Suspected obstruction needs medical assessment.",
+    "sources": [
+      {
+        "title": "AGA and ACG guideline · 2023, recommendations 2 and 8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10544839/"
+      }
+    ]
+  },
+  "lin": {
+    "paths": [
+      "tnxb-tnxcolon"
+    ],
+    "drug": "Linaclotide",
+    "condition": "Chronic idiopathic constipation in adults",
+    "gate": "The clinician has established the diagnosis and over-the-counter options have not helped enough.",
+    "evidence": "Strong guideline recommendation, moderate certainty",
+    "outcome": "Across trials, the likelihood of overall relief was 1.96 times that with placebo (95% CI 1.63 to 2.35).",
+    "limit": "Increasing fluid secretion into the bowel can improve stool passage without identifying why movement slowed.",
+    "caution": "Diarrhea may lead to stopping treatment. It must not be used with known or suspected mechanical bowel obstruction.",
+    "sources": [
+      {
+        "title": "AGA and ACG guideline · 2023, recommendations 2 and 8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10544839/"
+      }
+    ]
+  },
+  "ibs": {
+    "paths": [
+      "tnxb-tnxcramp"
+    ],
+    "drug": "Linaclotide",
+    "condition": "Irritable bowel syndrome with constipation in adults",
+    "gate": "Recurrent pain with a bowel habit change fits a clinician’s diagnosis of IBS with constipation. Pain alone is insufficient.",
+    "evidence": "Randomized placebo-controlled trial, 12 weeks",
+    "outcome": "136 of 405 (33.6%) on linaclotide and 83 of 395 (21.0%) on placebo met both targets for at least half the weeks. The targets were at least 30% less abdominal pain and at least one extra complete spontaneous bowel movement in the same week.",
+    "limit": "The 800 participants had IBS with constipation. This cannot establish a TNXB sensory defect or apply to suspected bowel narrowing.",
+    "caution": "Diarrhea can be severe. Known or suspected bowel obstruction rules out this drug.",
+    "sources": [
+      {
+        "title": "Rao et al. · IBS trial, 2012, primary combined outcome",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22986440/"
+      },
+      {
+        "title": "AGA and ACG guideline · 2023, recommendations 2 and 8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10544839/"
+      }
+    ]
+  },
+  "beta": {
+    "paths": [
+      "pooling"
+    ],
+    "drug": "Propranolol",
+    "condition": "Postural orthostatic tachycardia syndrome (POTS)",
+    "gate": "A clinician confirms sustained excessive heart rate rise on standing with chronic upright symptoms, without significant orthostatic hypotension or another cause of tachycardia.",
+    "evidence": "Randomized crossover trial, short-term symptom score",
+    "outcome": "Of 54 people with POTS, 36 completed symptom scores on both days. At two hours the median change in total symptom burden was −4.5 points with low-dose propranolol and 0 with placebo (p = 0.044).",
+    "limit": "This measured a combined score over hours. It does not demonstrate long-term benefit, prevention of fainting or correction of vein elasticity.",
+    "caution": "Propranolol can lower pulse and blood pressure and worsen asthma. A faster pulse may be compensatory. Use for POTS is off-label in the US.",
+    "sources": [
+      {
+        "title": "Raj et al. · 2009, Protocol 1 and Table 2",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2758650/"
+      },
+      {
+        "title": "CMAJ · POTS diagnosis and treatment, 2022, Box 2 and Table 2",
+        "url": "https://www.cmaj.ca/content/194/10/E378"
+      }
+    ]
+  },
+  "mid": {
+    "paths": [
+      "pooling"
+    ],
+    "drug": "Midodrine",
+    "condition": "Symptomatic neurogenic orthostatic hypotension",
+    "gate": "The clinician documents a sustained blood pressure fall upright, establishes a neurological cause and assesses blood pressure when lying down.",
+    "evidence": "Multicenter randomized placebo-controlled trial",
+    "outcome": "Of 171 enrolled, 162 were evaluable. Midodrine improved standing systolic pressure and reported symptoms versus placebo by the end of the second treatment week (symptoms p = 0.001).",
+    "limit": "An improvement in upright pressure does not confirm venous pooling from a connective tissue change. The trial did not establish prevention of fainting in hEDS.",
+    "caution": "Important risks include high blood pressure when lying down and urinary retention.",
+    "sources": [
+      {
+        "title": "Low et al. · 1997, outcomes and adverse effects",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9091692/"
+      }
+    ]
+  },
+  "ray": {
+    "paths": [
+      "tone"
+    ],
+    "drug": "Calcium channel blockers such as nifedipine",
+    "condition": "Primary Raynaud phenomenon",
+    "gate": "A clinician identifies episodic attacks with characteristic color changes and checks for secondary causes. Cold fingers by themselves are insufficient.",
+    "evidence": "Cochrane review of seven randomized trials, 296 participants",
+    "outcome": "The drug class reduced attacks by an average of 1.72 per week versus placebo (95% CI 0.60 to 2.84 fewer). Benefit was modest.",
+    "limit": "The studies concerned primary Raynaud attacks. They do not establish the cause of cold hands or an effect on LOX.",
+    "caution": "Vessel dilation may cause lightheadedness or ankle swelling. Low blood pressure matters when considering this option.",
+    "sources": [
+      {
+        "title": "Cochrane review · Primary Raynaud phenomenon, 2016",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26914257/"
+      },
+      {
+        "title": "Evidence-based management of Raynaud’s phenomenon · Calcium channel blockers",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5700788/"
+      }
+    ]
+  },
+  "oa": {
+    "paths": [
+      "cartilage",
+      "mia3-cartilage",
+      "jointv"
+    ],
+    "drug": "Topical diclofenac",
+    "condition": "Painful osteoarthritis, mainly of the knee",
+    "gate": "A clinician finds osteoarthritis that fits the site and pattern of pain. Instability or hypermobility alone does not establish osteoarthritis.",
+    "evidence": "Cochrane review of six trials, moderate certainty",
+    "outcome": "Over 6–12 weeks, 716 of 1,185 (60%) using diclofenac and 582 of 1,158 (50%) using the carrier alone met the pain relief outcome.",
+    "limit": "These trials evaluated pain relief. They did not test collagen export, joint stability or prevention of cartilage damage in hEDS.",
+    "caution": "Skin reactions may occur. A clinician should review NSAID allergies, bleeding risk and other anti-inflammatory medicines.",
+    "sources": [
+      {
+        "title": "Cochrane review · Topical NSAIDs, 2016, Figure 3",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6494263/"
+      },
+      {
+        "title": "MedlinePlus · Topical diclofenac",
+        "url": "https://medlineplus.gov/druginfo/meds/a611002.html"
+      }
+    ]
+  },
+  "itch": {
+    "paths": [
+      "klk5",
+      "par"
+    ],
+    "drug": "Dupilumab",
+    "condition": "Moderate to severe atopic dermatitis",
+    "gate": "A clinician confirms active atopic dermatitis and assesses whether treatment applied to the skin is insufficient or unsuitable. Itching alone is insufficient.",
+    "evidence": "Analysis of placebo-controlled phase 3 trials",
+    "outcome": "In the adult SOLO trials the weekly average worst-itch score fell by 47.5% with dupilumab versus 20.5% with placebo. Those are changes in scores, not percentages of people who improved.",
+    "limit": "This concerns itch in diagnosed dermatitis. The results cannot identify a kallikrein abnormality or explain itch without dermatitis.",
+    "caution": "A specialist reviews suitability and possible eye inflammation or allergic reactions.",
+    "sources": [
+      {
+        "title": "Phase 3 itch analysis · SOLO 1 and SOLO 2",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32135208/"
+      },
+      {
+        "title": "MedlinePlus · Dupilumab",
+        "url": "https://medlineplus.gov/druginfo/meds/a617021.html"
+      }
+    ]
+  },
+  "nose": {
+    "paths": [
+      "nasal"
+    ],
+    "drug": "Intranasal fluticasone furoate",
+    "condition": "Year-round allergic rhinitis",
+    "gate": "A clinician identifies allergic inflammation and checks for other causes such as a structural blockage.",
+    "evidence": "Pooled analysis of three double-blind randomized trials",
+    "outcome": "Over four weeks, 460 participants received the nasal spray and 459 received placebo. The combined nasal symptom score improved by 0.93 points more with treatment. Congestion improved individually too.",
+    "limit": "The score included sneezing, discharge and itch. The result does not establish a kallidin mechanism or correct structural obstruction.",
+    "caution": "Nosebleeds and irritation can occur. Recent nasal surgery, injury or sores warrant review.",
+    "sources": [
+      {
+        "title": "Integrated analysis · Perennial allergic rhinitis, 2013",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23676578/"
+      },
+      {
+        "title": "MedlinePlus · Fluticasone nasal spray",
+        "url": "https://medlineplus.gov/druginfo/meds/a695002.html"
+      }
+    ]
+  },
+  "eye": {
+    "paths": [
+      "ocular"
+    ],
+    "drug": "Lifitegrast eye drops",
+    "condition": "Diagnosed dry eye disease",
+    "gate": "An eye clinician identifies dry eye disease and considers injury, infection and other causes of irritation.",
+    "evidence": "OPUS-3 randomized placebo-controlled trial, 711 adults",
+    "outcome": "At day 84, dryness improved by 7.16 points more on a 100-point scale with lifitegrast than with placebo (95% CI 3.04 to 11.28). A separate discomfort score showed no significant difference.",
+    "limit": "Dryness and irritation differ. This trial gives no evidence of faster healing after a corneal abrasion.",
+    "caution": "Eye irritation and changes in taste are possible. Sudden visual changes or a painful red eye need prompt assessment.",
+    "sources": [
+      {
+        "title": "OPUS-3 · Primary and secondary symptom outcomes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28079022/"
+      },
+      {
+        "title": "MedlinePlus · Lifitegrast",
+        "url": "https://medlineplus.gov/druginfo/meds/a616039.html"
+      }
+    ]
+  },
+  "nerve": {
+    "paths": [
+      "tnxb-tnxtouch"
+    ],
+    "drug": "Gabapentin",
+    "condition": "Diagnosed neuropathic pain in adults",
+    "gate": "A history and examination support a lesion or disease of the sensory system. Pain from touch alone cannot establish neuropathic pain.",
+    "evidence": "Guideline option with trial results from other nerve disorders",
+    "outcome": "In eight trials involving 2,260 people with nerve pain after shingles, 32% on gabapentin versus 17% on placebo reported substantial benefit, meaning at least 50% pain relief or feeling very much improved.",
+    "limit": "This estimate comes from pain after shingles. The size of any benefit in hEDS or TNXB-related sensitivity is unknown.",
+    "caution": "Dizziness, drowsiness and balance problems matter when falls are a concern. Kidney function and other sedating medicines require review.",
+    "sources": [
+      {
+        "title": "NICE CG173 · Recommendation 1.1.8",
+        "url": "https://www.nice.org.uk/guidance/cg173/chapter/Recommendations"
+      },
+      {
+        "title": "Cochrane review · Gabapentin, 2017",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6452908/"
+      },
+      {
+        "title": "MedlinePlus · Gabapentin",
+        "url": "https://medlineplus.gov/druginfo/meds/a694007.html"
+      }
+    ]
+  }
+}

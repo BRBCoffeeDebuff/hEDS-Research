@@ -4,6 +4,14 @@ How could different changes in tissue biology lead to similar experiences? This 
 
 [Download the offline explorer](https://github.com/BRBCoffeeDebuff/hEDS-Research/raw/refs/heads/main/explorer.html) and open the saved file in a browser. Use **Symptoms** to trace an experience upstream, **Investigations** to follow a gene, or **Convergence** to compare routes. External publications need an internet connection.
 
+## Symptom studies, tests and medication evidence
+
+[Human study results](reports/human-evidence.md) · [Clinical questions, assessments and condition-specific treatment studies](reports/evaluation.md)
+
+The evidence review records 110 observations from 31 human studies. Eighteen experiences have direct symptom data, 22 have related measurements only and three still lack a suitable result. Open **Symptoms** in the offline explorer to see the populations, original measures, numbers, source locations and limitations. Select a pathway to see which part a clinician can assess and where testing stops. Study counts can include several papers from an overlapping sample.
+
+Eleven medication examples come from trials or guidelines for separately assessed conditions. None has been shown in the reviewed studies to correct a complete hEDS genetic pathway. The examples are discussion aids. They are not a prescribing guide or a comprehensive treatment list.
+
 ## Research index
 
 | Question | Where to start |
@@ -15,7 +23,7 @@ How could different changes in tissue biology lead to similar experiences? This 
 | What overlaps with published hEDS descriptions? | [All 43 experiences and the clinical comparison](reports/all-symptoms.md) |
 | How is the graph built? | [Methods, evidence rules and queries](METHODS.md) · [Source records](data) · [Combined graph](graph.json) |
 
-There are 159 routes. Of these, 68 stop before an experience can be proposed. The rest yield 96 possible links to 43 distinct experiences. The selected clinical references describe 12 directly and 15 in related language. Another 16 have no match in this reference set. These counts describe this research collection. They do not measure likelihood, prevalence or the number of independent genetic discoveries.
+There are 159 routes. Of these, 68 stop before an experience can be proposed. The rest yield 96 possible links to 43 distinct experiences. The original clinical comparison and added studies together cover 19 directly, with 21 related and three unmatched. Tendon pain has a direct clinical reference but only related measurements in the study review. The original comparison is preserved for reproducibility. These counts describe this research collection. They do not measure likelihood, prevalence or the number of independent genetic discoveries.
 
 For example, a joint giving way could reflect reduced restraint by a ligament. Collagen modification, export and organization are different candidate routes to that process. Examining joint movement may help localize the functional problem. It cannot tell a clinician which protein is responsible. [Compare the routes](reports/convergence.md#how-a-joint-resists-a-sudden-load).
 

@@ -77,4 +77,5 @@ CREATE VIEW heds_graph.atlas_errors AS
    coalesce(jsonb_array_length(r.body->'paths'),0)=0 OR r.body->>'degree' IS DISTINCT FROM
     CASE WHEN EXISTS(SELECT FROM jsonb_array_elements(r.body->'overlay') o WHERE o->>1='match') THEN 'match'
     WHEN jsonb_array_length(r.body->'overlay')>0 THEN 'related' ELSE 'none' END
-   OR EXISTS(SELECT FROM jsonb_array_elements(r.body->'overlay') o WHERE NOT EXISTS(SELECT FROM heds_graph.clinical c WHERE c.id=o->>0) OR o->>1 NOT IN ('related','match')));
+   OR EXISTS(SELECT FROM jsonb_array_elements(r.body->'overlay') o WHERE NOT EXISTS(SELECT FROM heds_graph.clinical c WHERE c.id=o->>0) OR o->>1 NOT IN ('related','match')))
+ UNION ALL SELECT id,issue FROM heds_graph.clinical_errors;

@@ -4,7 +4,7 @@ Direct match, related language and no match refer only to the [selected hEDS ref
 
 ## Abdominal cramping
 
-Comparison · related
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Wall compliance](cascades.md#bowel)
 - [TNXB · When food may leave the stomach faster](TNXB.md#tnxb-tnxfast)
@@ -14,7 +14,7 @@ related · Reported · Lower abdominal cramps or pain · S9 and S11 · 157/423. 
 
 ## Abdominal wall bulge
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Pressure-dependent protrusion](cascades.md#fascia)
 
@@ -22,7 +22,7 @@ related · Criterion · 2A · Multiple or recurring abdominal hernias · A bulge
 
 ## Blurred vision
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Blood–retinal barrier](cascades.md#retina)
 - [KLK15 · Optical curvature](cascades.md#cornea)
@@ -32,7 +32,7 @@ match · Reported · Blurred vision · S9 · 119/423. No ocular pathology specif
 
 ## Cold hands
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Vasomotor sensitivity](cascades.md#tone)
 
@@ -40,7 +40,7 @@ related · Reported · Cold intolerance · S9 · 151/423. Cold fingers alone are
 
 ## Cold intolerance
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Thermogenic drive](cascades.md#heat)
 - [KCP · Energy use and sensitivity to cold](KCP.md#kcp-kcheatbalance)
@@ -49,7 +49,7 @@ match · Reported · Cold intolerance · S9 · 151/423. Cold fingers alone are m
 
 ## Constipation
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [TNXB · When the lower colon pushes less firmly](TNXB.md#tnxb-tnxcolon)
 
@@ -57,7 +57,7 @@ match · Reported · Constipation · S11 · 224/423. [Clinic questionnaire • h
 
 ## Difficulty concentrating
 
-Comparison · related
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Activity-dependent oxygen delivery](cascades.md#oxygen)
 
@@ -65,19 +65,19 @@ related · Reported · Brain fog · S9 · 296/423. This broad term does not isol
 
 ## Dry skin
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Surface cohesion](cascades.md#klk7)
 
 ## Early satiation
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [TNXB · Why a small meal might feel filling](TNXB.md#tnxb-tnxmeal)
 
 ## Easy bruising
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Capillary support](cascades.md#bruise)
 - [KLK15 · Clot architecture](cascades.md#hemostasis)
@@ -88,7 +88,7 @@ match · Reported · Easy bruising · S3 · 173/423. A symptom report cannot dis
 
 ## Exercise intolerance
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Forward flow reserve](cascades.md#forward)
 - [KLK15 · Diastolic closure](cascades.md#aorticvalve)
@@ -98,7 +98,7 @@ related · Reported · Chronic fatigue · Localized muscle fatigue and exercise 
 
 ## Exertional breathlessness
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Pulmonary vascular remodeling](cascades.md#pulmonary)
 - [KLK15 · Ventricular filling](cascades.md#heart)
@@ -112,33 +112,33 @@ related · Reported · Breathlessness · S7 · 110/423. Exercise trigger unspeci
 
 ## Eye irritation
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Surface nociception](cascades.md#ocular)
 
 ## Flushing
 
-Comparison · none
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Kinin signaling](cascades.md#kinin)
 
 ## Friction blisters
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Shear resistance](cascades.md#interface)
 - [MIA3 · Blisters after rubbing](MIA3.md#mia3-anchoring)
 
 ## Itching
 
-Comparison · none
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Protease receptor signaling](cascades.md#par)
 - [KLK15 · Itch–scratch loop](cascades.md#klk5)
 
 ## Joint giving way
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Passive joint restraint](cascades.md#ligament)
 - [TNXB · When a joint slips under load](TNXB.md#tnxb-tnxlax)
@@ -151,7 +151,7 @@ related · Reported · Sensation of joint instability · Instability can present
 
 ## Joint pain
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Vessel and nerve ingrowth](cascades.md#jointv)
 - [KLK15 · Passive joint restraint](cascades.md#ligament)
@@ -165,7 +165,7 @@ match · Reported · Joint pain · S3 · 347/423. Duration and distribution unsp
 
 ## Lightheadedness on standing
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Upright venous return](cascades.md#pooling)
 
@@ -177,7 +177,7 @@ related · Finding · Reduced upright cerebral blood flow velocity · Observed i
 
 ## Memory difficulty
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · BBB fibrinogen and microglia](cascades.md#fibrin)
 - [CFDP1 · How newly learned information might be retained](CFDP1.md#cfdp1-cfmemorytrace)
@@ -186,7 +186,7 @@ related · Reported · Brain fog · S9 · 296/423. This broad term does not isol
 
 ## Muscle ache
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Active stabilization costs](cascades.md#guard)
 
@@ -196,7 +196,7 @@ match · Reported · Muscular or myofascial aching · Pain description overlaps 
 
 ## Muscle fatigue
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Active stabilization costs](cascades.md#guard)
 - [KLK15 · Walking economy](cascades.md#gait)
@@ -209,7 +209,7 @@ related · Reported · Chronic fatigue · Localized muscle fatigue and exercise 
 
 ## Muscle weakness
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Muscle–stroma balance](cascades.md#muscle)
 - [KLK15 · Regenerative reserve](cascades.md#satellite)
@@ -222,13 +222,13 @@ match · Reported · Muscle weakness · S3 · 152/423. Self-report does not iden
 
 ## Nasal obstruction
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Nasal vascular filling](cascades.md#nasal)
 
 ## Near-fainting
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Upright venous return](cascades.md#pooling)
 
@@ -238,7 +238,7 @@ related · Associated · Orthostatic intolerance and postural tachycardia syndro
 
 ## Numbness
 
-Comparison · related
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Reinnervation scaffold](cascades.md#axon)
 - [TNXB · When sensory signals may fail to reach the brain](TNXB.md#tnxb-tnxsense)
@@ -249,13 +249,13 @@ related · Associated · Peripheral and small fiber neuropathy · A separate dia
 
 ## Pain from light touch
 
-Comparison · none
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · none
 
 - [TNXB · When gentle touch becomes painful](TNXB.md#tnxb-tnxtouch)
 
 ## Palpitations
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · BBB access to angiotensin II](cascades.md#pressor)
 - [KLK15 · Upright venous return](cascades.md#pooling)
@@ -268,7 +268,7 @@ related · Associated · Orthostatic intolerance and postural tachycardia syndro
 
 ## Pelvic heaviness
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Pelvic load sharing](cascades.md#pelvis)
 
@@ -276,32 +276,32 @@ related · Criterion · 2A · Qualifying pelvic, uterine or rectal prolapse · R
 
 ## Persistent pain at a healing fracture
 
-Comparison · none
+Combined reference · none · [Human studies](human-evidence.md) · Original reference · none
 
 - [KCP · Building new bone across a healing fracture](KCP.md#kcp-kcbonebridge)
 
 ## Scar tightness
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Tension-dependent scarring](cascades.md#contract)
 - [KCP · How a scar might become less flexible](KCP.md#kcp-kcscarflex)
 
 ## Skin scaling
 
-Comparison · none
+Combined reference · none · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Epidermal shedding](cascades.md#klk8)
 
 ## Slow skin recoil
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Elastic recovery](cascades.md#skin)
 
 ## Slow wound closure
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Wound bed recruitment](cascades.md#repair)
 - [KLK15 · Surface closure](cascades.md#closure)
@@ -311,7 +311,7 @@ Comparison · none
 
 ## Stretchy skin
 
-Comparison · related
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · related
 
 - [TNXB · Why skin might stretch farther](TNXB.md#tnxb-tnxskin)
 
@@ -319,7 +319,7 @@ related · Criterion · 2A · Mild skin hyperextensibility · Maximum stretch an
 
 ## Swelling
 
-Comparison · none
+Combined reference · none · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Interstitial pressure recovery](cascades.md#edema)
 - [KLK15 · Lymphatic filling](cascades.md#drain)
@@ -329,7 +329,7 @@ Comparison · none
 
 ## Tendon pain
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Glutamate and pain](cascades.md#glutamate)
 - [KLK15 · Neuroimmune feedback](cascades.md#mast)
@@ -340,7 +340,7 @@ match · Reported · Tendon injury pain · Localized tissue pain is recognized. 
 
 ## Tissue protruding from the anus
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [TNXB · How tissue might protrude during a bowel movement](TNXB.md#tnxb-tnxrect)
 
@@ -348,14 +348,14 @@ related · Criterion · 2A · Qualifying pelvic, uterine or rectal prolapse · R
 
 ## Tooth mobility
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Tooth support during chewing](cascades.md#jaw)
 - [SLC39A13 · How a tooth stays anchored while chewing](SLC39A13.md#slc39a13-root)
 
 ## Unsteadiness
 
-Comparison · match
+Combined reference · match · [Human studies](human-evidence.md) · Original reference · match
 
 - [KLK15 · Standing balance](cascades.md#balance)
 
@@ -365,14 +365,14 @@ related · Finding · Proprioceptive impairment · May contribute to injury. Sub
 
 ## Weak push-off
 
-Comparison · none
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · none
 
 - [KLK15 · Tendon overload](cascades.md#injury)
 - [KLK15 · Muscle force transmission](cascades.md#myotendon)
 
 ## Wide scars
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Scar load tolerance](cascades.md#wound)
 - [SLC39A13 · How a scar gains strength after closure](SLC39A13.md#slc39a13-repair)
@@ -381,7 +381,7 @@ related · Criterion · 2A · Atrophic scars at two or more sites · Width alone
 
 ## Wound bleeding
 
-Comparison · related
+Combined reference · related · [Human studies](human-evidence.md) · Original reference · related
 
 - [KLK15 · Collagen substrate preparation](cascades.md#il4scar)
 

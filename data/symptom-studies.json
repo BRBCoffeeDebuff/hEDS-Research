@@ -1,0 +1,1344 @@
+{
+  "studies": {
+    "mayo": {
+      "title": "Mayo Clinic symptom survey · 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11630848/",
+      "population": "Clinic questionnaire with 423 participants meeting 2017 hEDS criteria, 1,389 with HSD and 55 clinic controls in the comparisons used here.",
+      "limits": "Specialty clinic referrals and self-report. Overall comparisons across three groups cannot establish a difference between hEDS and controls alone.",
+      "cohort": "Mayo Clinic Florida · overlapping recruitment"
+    },
+    "ritelli": {
+      "title": "Ritelli et al. · Italian hEDS clinical features, 2024",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ajmg.a.63426",
+      "population": "Retrospective Italian referral-center study applying the 2017 criteria. Figures 3 and 4 compare 87 hEDS index patients with 126 HSD index patients.",
+      "limits": "These figures describe the first affected person evaluated in each family. Some items group several experiences together.",
+      "cohort": "Brescia referral center · possible overlap"
+    },
+    "daylor": {
+      "title": "Daylor et al. · International survey, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12386360/",
+      "population": "Online survey of adults including 3,360 reporting hEDS and 546 reporting HSD. Responses were screened against the first two 2017 hEDS criteria.",
+      "limits": "Voluntary online recruitment and self-reported diagnoses. The survey did not independently confirm all three criteria by clinical examination.",
+      "cohort": "Daylor global online survey 2023–2024"
+    },
+    "benistanpain": {
+      "title": "Bénistan and Martinez · Pain in hEDS, 2019",
+      "url": "https://sedinfrance.org/wp-content/uploads/2019/07/benistan_2019_pain_in_hEDS.pdf",
+      "population": "French reference center study of 37 consecutive patients from 34 families meeting 2017 hEDS criteria. Some tests compared the painful joint with the opposite side.",
+      "limits": "Small specialist sample with no healthy comparison group. Some examinations involved only a subset.",
+      "cohort": "French hEDS pain study 2017"
+    },
+    "coussens": {
+      "title": "Coussens et al. · Strength and muscle endurance, 2022",
+      "url": "https://biblio.ugent.be/publication/8744376/file/8744379.pdf",
+      "population": "Cross-sectional testing of 20 adult women meeting 2017 hEDS criteria, 23 women with HSD and 28 age-matched healthy women.",
+      "limits": "Small sample of women. Performance depends on the task and may be affected by pain. Many comparisons were made.",
+      "cohort": "Ghent strength study 2022"
+    },
+    "whitmore": {
+      "title": "Whitmore et al. · Balance and postural sway, 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10312239/",
+      "population": "Balance platform testing in 56 people with an existing hEDS diagnosis or meeting all three checklist criteria. Conditions were compared within the group.",
+      "limits": "No comparison group without hEDS. Standing sway and symptoms during daily activity are different measures.",
+      "cohort": "Whitmore balance cohort 2023"
+    },
+    "ballgait": {
+      "title": "Ball et al. · Gait mechanics conference abstract, 2023",
+      "url": "https://digitalcommons.wku.edu/ijesab/vol16/iss2/200/",
+      "population": "Three-dimensional treadmill analysis in 11 people with clinically diagnosed hEDS and 11 matched asymptomatic controls.",
+      "limits": "Conference abstract with a small sample. Diagnostic criteria version unspecified. Participants chose their walking speed.",
+      "cohort": "University of Kentucky treadmill study 2023"
+    },
+    "hakimi": {
+      "title": "Hakimi et al. · Functional exercise capacity, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37406924/",
+      "population": "Prospective study of 25 referred patients with hEDS. A nine-week comparison period preceded a nine-week rehabilitation program. Of these, 22 completed the program and 19 completed follow-up.",
+      "limits": "Nonrandomized study without a concurrent comparison group. The abstract does not specify the diagnostic criteria version.",
+      "cohort": "Hakimi outpatient cohort 2023"
+    },
+    "skfair": {
+      "title": "Fairweather et al. · Expanded Mayo comparison (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380834/",
+      "population": "Florida clinic survey through August 2024, with 493 people meeting 2017 hEDS criteria, HSD comparison groups and 281 clinic controls.",
+      "limits": "Overlaps the earlier Mayo study. The control group came from the same referral clinic.",
+      "cohort": "Mayo Clinic Florida · overlapping recruitment"
+    },
+    "skwil": {
+      "title": "Wilson et al. · Skin symptoms by mast cell symptom score (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844312/",
+      "population": "Mayo Florida clinic study of 500 people meeting 2017 hEDS criteria and 1,641 with HSD. Compared low scores of 0–1 with high scores of 5–11 within each diagnosis.",
+      "limits": "Self-reported categories on an exploratory score. The comparison excludes middle scores. It cannot diagnose mast cell activation or estimate overall prevalence. Mayo participants overlap.",
+      "cohort": "Mayo Clinic Florida · overlapping recruitment"
+    },
+    "skmen": {
+      "title": "Menton et al. · Symptoms by laryngeal obstruction screen (2026)",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/lary.70980",
+      "population": "Mayo Florida retrospective study of 507 people with hEDS by 2017 criteria and 1,655 with HSD. The skin item groups included 332 and 117 hEDS respondents.",
+      "limits": "A symptom screen was used for inducible laryngeal obstruction. The analysis overlaps other Mayo samples and is not independent replication.",
+      "cohort": "Mayo Clinic Florida · overlapping recruitment"
+    },
+    "skgene": {
+      "title": "Martinez et al. · Multicenter hEDS GENE study (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11841374/",
+      "population": "Multicenter study with 98 participants meeting 2017 hEDS criteria, 27 with HSD and 23 asymptomatic relatives.",
+      "limits": "Selected participants and relatives. Skin features can contribute to hEDS classification and were counted during that assessment.",
+      "cohort": "hEDS GENE multicenter cohort"
+    },
+    "skcin": {
+      "title": "Cinquina et al. · Italian and US clinical features (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13081554/",
+      "population": "Study of 88 adults with hEDS by 2017 criteria, 44 each from Italy and the US, plus 88 with HSD and 176 healthy donors.",
+      "limits": "Primarily women. The skin comparison covers hEDS and HSD participants. Recruitment includes Brescia, which may overlap the Italian diagnostic review.",
+      "cohort": "Brescia referral center · possible overlap"
+    },
+    "skpet": {
+      "title": "Petrucci et al. · hEDS registry phenotypes (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11109295/",
+      "population": "Registry survey of 2,149 participants reporting a clinical hEDS diagnosis, 2021–23. No unaffected comparison group.",
+      "limits": "Self-selected, predominantly White and female respondents. Questionnaire responses were not direct measurements. This registry overlaps the Snyder survey period.",
+      "cohort": "Medical University of South Carolina EDS registry"
+    },
+    "sksny": {
+      "title": "Snyder et al. · Dermatology survey (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11563728/",
+      "population": "Separate registry survey of 1,354 respondents described as having hEDS, 2020–22. This is distinct from the paper’s chart review.",
+      "limits": "Self-report without uniform diagnostic confirmation. The registry and dates overlap Petrucci et al. The two estimates cannot be pooled.",
+      "cohort": "Medical University of South Carolina EDS registry"
+    },
+    "skpie": {
+      "title": "Piérard et al. · Skin suction pilot (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3748421/",
+      "population": "Skin mechanics study of 15 people diagnosed with hypermobile EDS and 60 healthy reference participants. Other conditions were studied separately.",
+      "limits": "Small sample predating 2017 criteria. The size of the probe and how suction was applied affected the results.",
+      "cohort": "Piérard skin mechanics pilot"
+    },
+    "skhic": {
+      "title": "Hickey et al. · Pediatric bleeding survey (2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556229/",
+      "population": "Genetics clinic questionnaire in 25 children aged 9–18 with hEDS by the older Villefranche criteria. No healthy comparison group.",
+      "limits": "Small pediatric sample. The analysis excluded children with known bleeding disorders and incomplete questionnaires.",
+      "cohort": "Hickey pediatric genetics cohort"
+    },
+    "skhir": {
+      "title": "Hirosawa et al. · Japanese POTS pilot (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13786086/",
+      "population": "Records of four people with postural tachycardia syndrome (POTS) and specialist-confirmed hEDS by 2017 criteria, compared with 17 with POTS alone.",
+      "limits": "Very small group selected for orthostatic symptoms. The survey grouped several different experiences in one item.",
+      "cohort": "Japanese POTS pilot"
+    },
+    "oguk": {
+      "title": "Gastrointestinal symptoms in Marfan syndrome and hEDS (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6087563/",
+      "population": "Hospital questionnaire study with 45 outpatients with an existing hEDS diagnosis and 45 age- and sex-matched controls. Only the separate hEDS comparison is used.",
+      "limits": "The paper did not document individual reassessment against 2017 criteria. The clinic sample excluded known organic gastrointestinal disease.",
+      "cohort": "St George’s Hospital hEDS questionnaire cohort"
+    },
+    "ogindiana": {
+      "title": "Wearable and symptom survey pilot in hEDS (2026 preprint)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13060409/",
+      "population": "Prospective pilot with 30 adults with a specialist-confirmed hEDS diagnosis and 28 healthy controls. The GI survey covered the previous two weeks.",
+      "limits": "Preprint. Small selected sample. Eleven of 30 had a prior gastroparesis diagnosis. Questionnaire scores do not establish gastric physiology.",
+      "cohort": "Smartwatch and digestive symptom pilot, 58 participants"
+    },
+    "ogcleveland": {
+      "title": "Gastrointestinal dysmotility in hEDS at Cleveland Clinic (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255528/",
+      "population": "Retrospective records of 218 patients reclassified with 2017 hEDS criteria. No separate healthy comparison group.",
+      "limits": "Tertiary genetics referrals. Only selected patients had motility tests. Several symptom percentages in Table 2 have unclear denominators.",
+      "cohort": "Cleveland Clinic genetics records 2007–2017"
+    },
+    "ogwomen": {
+      "title": "Orthostatic intolerance in young women across the hypermobility spectrum (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9305471/",
+      "population": "Tilt and active standing study in women aged 14–30. Fifteen met 2017 hEDS criteria, 15 had generalized HSD and 15 were controls.",
+      "limits": "Small young female sample. A test stopped for symptoms measures a narrower outcome than any symptom during a test. The same people did both tests.",
+      "cohort": "Young women 45-person tilt and active stand study"
+    },
+    "ognovak": {
+      "title": "Cerebrovascular and autonomic findings in hEDS (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12365377/",
+      "population": "Retrospective autonomic testing in 270 patients with hEDS and 29 healthy controls. Earlier diagnoses were checked retrospectively against 2017 criteria.",
+      "limits": "Referral for autonomic symptoms and completion of testing and skin biopsy selected a highly symptomatic group. Passive tilt differs from standing up unaided.",
+      "cohort": "Brigham and Women’s Faulkner autonomic referrals 2016–2023"
+    },
+    "ogcohen": {
+      "title": "Cardiac symptoms in hEDS and HSD, pilot study (2026)",
+      "url": "https://www.hmpgloballearningnetwork.com/site/jic/original-contribution/prevalence-cardiac-symptoms-ehlers-danlos-syndrome-and-hypermobility",
+      "population": "Retrospective review of cardiology referrals with 75 patients with hEDS by 2017 criteria and 34 with HSD.",
+      "limits": "Symptoms were recorded in cardiology notes. Referral for these very symptoms makes the frequencies unsuitable as community estimates.",
+      "cohort": "NYIT cardiology referrals 2019–2023"
+    },
+    "ogmayosex": {
+      "title": "Mayo Clinic symptom survey by sex (2026 preprint)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12869590/",
+      "population": "Extended Mayo Clinic Florida intake review of 635 people with hEDS by 2017 criteria, 575 female and 60 male. HSD results were separate.",
+      "limits": "Preprint with an uneven sex distribution and overlapping recruitment with the 2024 Mayo study. The two reports cannot be counted as independent samples.",
+      "cohort": "Mayo Clinic Florida · overlapping recruitment"
+    },
+    "ogmemory": {
+      "title": "Self-reported cognition and neuropsychological testing in hEDS (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12123449/",
+      "population": "Case–control study of 12 people with documented 2017 hEDS and 12 matched healthy controls aged 18–45, recruited largely through NYIT.",
+      "limits": "Small study with exclusions for other disorders affecting cognition. Results were adjusted for race and multiple comparisons. The tests sample performance at one assessment.",
+      "cohort": "NYIT neuropsychology sample 2021–2023"
+    },
+    "ogtap": {
+      "title": "Attention, pain and autonomic symptoms in hEDS (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13068739/",
+      "population": "Prospective pilot with 29 people clinically diagnosed with hEDS using 2017 criteria and 29 matched healthy controls.",
+      "limits": "Small specialist sample. Several tests and body positions were compared. A group difference does not establish a mechanism in any individual.",
+      "cohort": "Cognition and posture pilot NCT03681080"
+    },
+    "neck": {
+      "title": "Hauser and colleagues · Neck clinic intake, 2026",
+      "url": "https://doi.org/10.3390/jcm15062212",
+      "population": "Chart review of 84 adults aged 20–50 who met the 2017 hEDS criteria at a specialist neck clinic.",
+      "limits": "Patients sought specialist care for complex symptoms. No control group. These reports cannot identify a neck, vascular or genetic cause.",
+      "cohort": "Florida neck clinic 2022–2024"
+    },
+    "dice": {
+      "title": "DICE registry · Reported conditions, 2026",
+      "url": "https://link.springer.com/article/10.1007/s44162-025-00141-7",
+      "population": "Registry survey of 2,572 respondents reporting hEDS.",
+      "limits": "Self-reported conditions in a voluntary registry may include self-diagnosis. Severity and frequency were unavailable for rhinitis.",
+      "cohort": "DICE registry 2026"
+    },
+    "vent": {
+      "title": "Breathing measurements during exercise · 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35941284/",
+      "population": "Twelve patients with hEDS completed breathing tests at two exercise intensities. Eleven were women.",
+      "limits": "Small exploratory study without an unaffected comparison group. It cannot estimate how often breathlessness occurs in hEDS.",
+      "cohort": "Exercise flow-volume study 2022"
+    },
+    "dental": {
+      "title": "Oral examinations and imaging · 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31206735/",
+      "population": "Researchers compared 26 patients classified as having hEDS with 39 healthy controls.",
+      "limits": "Small study of selected teeth. The bone measurements and the experience of a loose tooth are different outcomes.",
+      "cohort": "Dental imaging cohort 2019"
+    }
+  },
+  "symptoms": {
+    "Abdominal cramping": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "direct",
+          "measure": "Bowel cramps",
+          "result": "152 of 423 people with hEDS (35.9%) reported bowel cramps.",
+          "scope": "This specifically asks about cramping in the bowel. Timing, triggers and intestinal movement were not measured.",
+          "location": "Supplementary Table S11, bowel cramps row"
+        },
+        {
+          "study": "mayo",
+          "fit": "related",
+          "measure": "Lower abdominal pain or cramps",
+          "result": "157 of 423 (37.1%) reported pain or cramps in the lower abdomen.",
+          "scope": "The question combined pain and cramping. Respondents could also report bowel cramps, so these counts cannot be added.",
+          "location": "Supplementary Tables S9 and S11, same item"
+        },
+        {
+          "study": "oguk",
+          "fit": "related",
+          "measure": "Abdominal pain",
+          "result": "31 of 45 people with hEDS and 12 of 45 controls reported abdominal pain (p < 0.0001).",
+          "scope": "The question included other kinds of pain. It did not identify cramps during bowel filling or after meals.",
+          "location": "Table 3, symptoms"
+        },
+        {
+          "study": "daylor",
+          "measure": "Abdominal pain",
+          "result": "3,120 of 3,360 (92.9%) reported abdominal pain.",
+          "scope": "This broad item includes pain that may have no cramping component.",
+          "location": "Table 15",
+          "fit": "related"
+        }
+      ],
+      "gap": ""
+    },
+    "Abdominal wall bulge": {
+      "observations": [
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Multiple abdominal hernias",
+          "result": "10.34% of the 87 hEDS index patients had multiple abdominal hernias.",
+          "scope": "A hernia can produce a bulge. This grouped clinical finding misses single hernias and bulges without a hernia.",
+          "location": "Figure 3a, hEDS column"
+        },
+        {
+          "study": "daylor",
+          "fit": "related",
+          "measure": "Abdominal hernia diagnosis",
+          "result": "341 of 3,360 (10.1%) reported an abdominal hernia diagnosis.",
+          "scope": "This was a reported diagnosis. The survey did not establish whether people could see or feel a bulge.",
+          "location": "Table 14, abdominal hernia row"
+        },
+        {
+          "study": "ogwomen",
+          "fit": "related",
+          "measure": "Recurrent or multiple hernias",
+          "result": "0 of 15 participants with hEDS met this item.",
+          "scope": "The diagnostic item is narrow. No cases in this small group cannot exclude a single hernia or other causes of a bulge.",
+          "location": "Table 2, diagnostic features"
+        }
+      ],
+      "gap": "No separate frequency for a visible or palpable abdominal wall bulge was found. A diagnosed hernia and a bulge are different observations."
+    },
+    "Blurred vision": {
+      "observations": [
+        {
+          "study": "mayo",
+          "measure": "Blurred vision",
+          "result": "119 of 423 (28.1%) reported blurred vision. So did 16 of 55 (29.1%) comparison patients.",
+          "scope": "The symptom was present in both groups at similar rates. The survey cannot tell whether the cornea, retina or another factor contributed.",
+          "location": "Supplementary Table S9",
+          "fit": "direct"
+        },
+        {
+          "study": "neck",
+          "measure": "Blurred vision",
+          "result": "63 of 84 (75.0%) reported blurred vision.",
+          "scope": "This selected group reported blur more often than the larger clinic survey. Different referral patterns limit the comparison.",
+          "location": "Table 3",
+          "fit": "direct"
+        }
+      ],
+      "gap": ""
+    },
+    "Cold hands": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "related",
+          "measure": "Cold intolerance",
+          "result": "151 of 423 (35.7%) reported cold intolerance.",
+          "scope": "Feeling generally sensitive to cold may occur without cold hands. The item did not identify a body part.",
+          "location": "Supplementary Table S9, cold intolerance"
+        },
+        {
+          "study": "daylor",
+          "fit": "related",
+          "measure": "Reported Raynaud’s phenomenon",
+          "result": "1,130 of 3,360 (33.6%) reported Raynaud’s phenomenon.",
+          "scope": "This diagnosis can involve the fingers, but the question did not measure hand temperature or isolated cold hands.",
+          "location": "Table 10, Raynaud’s phenomenon"
+        }
+      ],
+      "gap": "No hand-specific cold symptom frequency was identified in the separate hEDS results reviewed here."
+    },
+    "Cold intolerance": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "direct",
+          "measure": "Cold intolerance",
+          "result": "151 of 423 (35.7%) reported cold intolerance.",
+          "scope": "This measures the experience of cold sensitivity. It does not identify whether the underlying change involves circulation, sensation or heat production.",
+          "location": "Supplementary Table S9, cold intolerance"
+        },
+        {
+          "study": "ogmayosex",
+          "fit": "direct",
+          "measure": "Cold intolerance by sex",
+          "result": "282 of 575 female respondents (49.0%) and 15 of 60 male respondents (25.0%) with hEDS reported cold intolerance (p < 0.001).",
+          "scope": "This is an expanded, overlapping Mayo sample. The sex comparison cannot establish why sensitivity differed.",
+          "location": "Table 6, cold intolerance"
+        },
+        {
+          "study": "daylor",
+          "fit": "related",
+          "measure": "Temperature regulation difficulties",
+          "result": "3,090 of 3,360 (92%) reported thermoregulatory dysfunction.",
+          "scope": "This broader category may include difficulties with heat. It gives no separate frequency for cold sensitivity.",
+          "location": "Table 13, thermoregulatory dysfunction"
+        }
+      ],
+      "gap": ""
+    },
+    "Constipation": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "direct",
+          "measure": "Constipation at clinic intake",
+          "result": "224 of 423 (53.0%) reported constipation. The difference from the HSD group was not statistically significant (p = 0.127).",
+          "scope": "The survey records the symptom without identifying whether stool moved slowly or was hard to pass.",
+          "location": "Supplementary Tables S11 and S12"
+        },
+        {
+          "study": "oguk",
+          "fit": "direct",
+          "measure": "Constipation and functional constipation",
+          "result": "33 of 45 with hEDS reported constipation compared with 7 of 45 controls (p < 0.0001). Of the 45 with hEDS, 23 met the questionnaire criteria for functional constipation.",
+          "scope": "A symptom report was more common than meeting the full definition. These are overlapping measures in the same group.",
+          "location": "Table 3, symptoms and bowel disorders"
+        },
+        {
+          "study": "daylor",
+          "fit": "direct",
+          "measure": "Constipation symptom versus diagnosis",
+          "result": "2,925 of 3,360 (87.1%) reported the symptom. Separately, 1,467 of 3,360 (43.7%) reported a constipation diagnosis.",
+          "scope": "These are different questions in one selected sample. Neither estimate identifies the physiological mechanism.",
+          "location": "Tables 15 and 14, respectively"
+        },
+        {
+          "study": "neck",
+          "measure": "Constipation",
+          "result": "65 of 84 (77.4%) reported constipation.",
+          "scope": "No transit time can be inferred from this response.",
+          "location": "Table 3",
+          "fit": "direct"
+        }
+      ],
+      "gap": ""
+    },
+    "Difficulty concentrating": {
+      "observations": [
+        {
+          "study": "neck",
+          "measure": "Concentration difficulty",
+          "result": "77 of 84 (91.7%) reported concentration difficulty.",
+          "scope": "The report distinguishes difficulty concentrating from the broader term brain fog. It did not measure blood flow during a lapse.",
+          "location": "Table 3",
+          "fit": "direct"
+        },
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Impaired memory and concentration",
+          "result": "71.26% of the 87 hEDS index patients had this combined feature.",
+          "scope": "The authors grouped memory and concentration. Separate symptom rates cannot be recovered from this figure.",
+          "location": "Figure 4c, hEDS column"
+        },
+        {
+          "study": "mayo",
+          "fit": "related",
+          "measure": "Brain fog",
+          "result": "296 of 423 (70.0%) reported brain fog. The comparison with HSD did not reach statistical significance (p = 0.052).",
+          "scope": "Brain fog can describe several experiences. It cannot isolate memory, attention or a particular change in brain function.",
+          "location": "Supplementary Tables S9 and S10"
+        },
+        {
+          "study": "ogtap",
+          "fit": "related",
+          "measure": "Attention test performance",
+          "result": "The TAP attention score averaged 38.90 in the hEDS group versus 44.5 in controls (p = 0.006). All 29 with hEDS and 28 of 29 controls were tested.",
+          "scope": "The hEDS group scored lower on this test. The result does not quantify how many people reported trouble focusing during daily tasks.",
+          "location": "Table 2, TAP median row and testing footnote"
+        },
+        {
+          "study": "ogmemory",
+          "fit": "related",
+          "measure": "Sustained attention test",
+          "result": "Adjusted mean IVA-2 scores were 70.5 with hEDS and 74.4 in controls (p = 0.86). Each group had 12 participants.",
+          "scope": "This study found no significant difference in sustained attention. A short assessment can miss fluctuations across the day.",
+          "location": "Table 3, IVA-2 sustained attention"
+        }
+      ],
+      "gap": "The neck clinic recorded this complaint separately. The two small studies of attention used different tasks and did not agree on a group difference."
+    },
+    "Dry skin": {
+      "observations": [
+        {
+          "study": "skhir",
+          "fit": "related",
+          "measure": "Absent sweating, heat intolerance or dry skin",
+          "result": "2/4 people with hEDS and POTS (50%) had at least one of these. The difference from POTS alone was not significant (p = 0.586).",
+          "scope": "Any of the three qualified. The study cannot tell us how many reported dry skin itself.",
+          "location": "Tables 1 and 2, combined symptom row"
+        }
+      ],
+      "gap": "The combined survey item gives no separate count for dry skin."
+    },
+    "Early satiation": {
+      "observations": [
+        {
+          "study": "ogindiana",
+          "fit": "related",
+          "measure": "Fullness and early satiety score",
+          "result": "On a six-point symptom scale, the mean was 2.97 (SD 1.26) in 30 people with hEDS and 0.14 (SD 0.26) in 28 controls (p < 0.001).",
+          "scope": "The scale combines feeling full after eating with being unable to finish a meal. A severity score cannot be read as the percentage who stop eating early.",
+          "location": "Table 2, PAGI-SYM fullness and early satiety"
+        },
+        {
+          "study": "oguk",
+          "fit": "related",
+          "measure": "Functional dyspepsia",
+          "result": "17 of 45 with hEDS and 4 of 45 controls met the study definition (p = 0.0291).",
+          "scope": "Early satiation was one qualifying symptom. Fullness after meals, upper abdominal pain or burning could also qualify.",
+          "location": "Methods, gastroduodenal disorders, and Table 3"
+        },
+        {
+          "study": "ogcleveland",
+          "fit": "related",
+          "measure": "Direction of gastric emptying",
+          "result": "Of 26 selected patients who underwent gastric emptying studies, 6 had accelerated emptying and 12 had delayed emptying.",
+          "scope": "The studies measured meal transit. Participants were not grouped by early satiation. Feeling full early cannot identify the direction of emptying.",
+          "location": "Results, Gastric Emptying Study"
+        }
+      ],
+      "gap": "The available hEDS studies did not isolate how often people felt too full to finish a normal meal. Fullness scores and gastric emptying measurements cannot supply that rate.",
+      "drugContext": {
+        "note": "A pilot trial in 34 people with functional dyspepsia and substantial weight loss found greater improvement in early satiation with mirtazapine. Overall symptom change did not differ significantly from placebo at eight weeks. This small study cannot establish routine treatment or a TNXB effect.",
+        "title": "Functional dyspepsia pilot trial · symptom-specific and overall outcomes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26538208/"
+      }
+    },
+    "Easy bruising": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "direct",
+          "measure": "Self-reported easy bruising",
+          "result": "173/423 people with hEDS (40.9%) reported easy bruising.",
+          "scope": "This measures the experience of bruising easily. The survey cannot distinguish effects of blood vessels, tissue support or clotting.",
+          "location": "Supplementary Tables S3 and S4, same respondents"
+        },
+        {
+          "study": "ritelli",
+          "fit": "direct",
+          "measure": "Bruising in index patients",
+          "result": "The authors found no significant difference in easy bruising between the hEDS and HSD groups.",
+          "scope": "This comparison does not establish how often bruising occurs relative to unaffected people. The percentage reported in the text combines both diagnoses and is excluded here.",
+          "location": "Section 3.4.1 and Figure 3a"
+        },
+        {
+          "study": "skfair",
+          "fit": "direct",
+          "measure": "Bruising in the expanded clinic sample",
+          "result": "219/493 participants with hEDS (44.4%) reported easy bruising. The table marks no significant difference from clinic controls.",
+          "scope": "This is an expanded, overlapping Mayo group. The result does not establish excess bruising over other people referred for evaluation.",
+          "location": "Table 5, easy bruising and control comparison markers"
+        },
+        {
+          "study": "neck",
+          "measure": "Bruises easily",
+          "result": "65 of 84 (77.4%) reported bruises easily.",
+          "scope": "The report does not separate vessel fragility from clotting changes.",
+          "location": "Table 3",
+          "fit": "direct"
+        },
+        {
+          "study": "skhic",
+          "fit": "related",
+          "measure": "Cutaneous bleeding in children",
+          "result": "9/25 children with hEDS (36%) scored for bleeding into the skin.",
+          "scope": "A skin bleeding score is broader than a question about easy bruising. Bleeding from minor wounds was recorded separately.",
+          "location": "Table 1A, pediatric bleeding questionnaire"
+        }
+      ],
+      "gap": ""
+    },
+    "Exercise intolerance": {
+      "observations": [
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Limited walking autonomy",
+          "result": "75.86% of the 87 hEDS index patients had limited walking autonomy.",
+          "scope": "Difficulty sustaining independent walking can overlap with exercise limitation. Pain and instability can also affect walking.",
+          "location": "Figure 3b"
+        },
+        {
+          "study": "hakimi",
+          "fit": "related",
+          "measure": "Functional exercise capacity over time",
+          "result": "Of 25 participants, 22 completed the program. Functional exercise capacity showed no significant change during the nine-week comparison period and improved after the program (P < 0.05).",
+          "scope": "Measured performance could change within this selected group. The study does not specify how many people experienced exercise intolerance or why.",
+          "location": "Abstract, Participants and Results"
+        }
+      ],
+      "gap": "The hEDS-specific results here describe walking or exercise performance. A commonly cited dysautonomia series pooled hEDS and HSD, so its exercise intolerance frequency is excluded."
+    },
+    "Exertional breathlessness": {
+      "observations": [
+        {
+          "study": "mayo",
+          "measure": "Shortness of breath",
+          "result": "110 of 423 (26.0%) reported shortness of breath, compared with 13 of 55 (23.6%) comparison patients.",
+          "scope": "The question did not specify whether it began with exercise.",
+          "location": "Supplementary Table S7",
+          "fit": "related"
+        },
+        {
+          "study": "vent",
+          "measure": "Breathing during exercise",
+          "result": "6 of 12 had a limit on how quickly they could breathe out. Average inspiratory capacity fell from 3.12 to 2.97 litres between 30% and 80% of peak workload (p = 0.028).",
+          "scope": "Less room to take the next breath may contribute to discomfort. The measurements neither identify a specific muscle defect nor count people who felt breathless.",
+          "location": "Abstract, methods and results",
+          "fit": "related"
+        }
+      ],
+      "gap": "Neither the general survey nor the breathing measurements count the specific experience of becoming short of breath with exertion."
+    },
+    "Eye irritation": {
+      "observations": [
+        {
+          "study": "mayo",
+          "measure": "Dry eyes",
+          "result": "116 of 423 (27.4%) reported dry eyes, compared with 15 of 55 (27.3%) comparison patients.",
+          "scope": "Dryness can feel gritty. The question did not ask about a scratch or delayed surface healing.",
+          "location": "Supplementary Table S9",
+          "fit": "related"
+        },
+        {
+          "study": "daylor",
+          "measure": "Dry eyes",
+          "result": "2,307 of 3,360 (68.7%) reported dry eyes.",
+          "scope": "The survey recorded dryness without confirming an eye surface injury or asking about irritation separately.",
+          "location": "Table 27",
+          "fit": "related"
+        }
+      ],
+      "gap": "Dryness can cause discomfort. The frequency of irritation itself remains uncertain."
+    },
+    "Flushing": {
+      "observations": [
+        {
+          "study": "skwil",
+          "fit": "direct",
+          "measure": "Flushing by symptom score",
+          "result": "28/98 with a low score (28.6%) and 104/133 with a high score (78.2%) reported flushing.",
+          "scope": "Both groups had hEDS. The association does not identify which signal widened skin blood vessels or show that a mast cell disorder caused the flushing.",
+          "location": "Table 3, flushing"
+        },
+        {
+          "study": "skmen",
+          "fit": "direct",
+          "measure": "Flushing by airway symptom screen",
+          "result": "Within hEDS, the odds ratio for flushing in those screening positive versus negative for inducible laryngeal obstruction was 2.02 (95% CI 1.31–3.14, p = 0.002).",
+          "scope": "The groups differed in reported flushing. These overlapping Mayo data cannot show that one symptom triggered the other.",
+          "location": "Allergy symptoms odds ratio plot, PDF page 6"
+        }
+      ],
+      "gap": ""
+    },
+    "Friction blisters": {
+      "observations": [
+        {
+          "study": "skwil",
+          "fit": "related",
+          "measure": "Wheals or blisters",
+          "result": "4/98 people with hEDS and a low score (4.1%) and 34/133 with a high score (25.6%) reported wheals or blisters.",
+          "scope": "The item combines raised welts with blisters and does not identify rubbing or pressure.",
+          "location": "Table 3, weal/blisters"
+        },
+        {
+          "study": "skmen",
+          "fit": "related",
+          "measure": "Wheals or blisters by airway symptom screen",
+          "result": "28/332 screening negative (8.4%) and 26/117 screening positive (22.2%) reported wheals or blisters within hEDS.",
+          "scope": "The same broad wording in an overlapping sample cannot show whether skin layers separated after friction.",
+          "location": "Table 3, weal/blisters"
+        }
+      ],
+      "gap": "Neither survey separated fluid-filled blisters from welts or recorded friction as the trigger."
+    },
+    "Itching": {
+      "observations": [
+        {
+          "study": "skwil",
+          "fit": "direct",
+          "measure": "Itching by symptom score",
+          "result": "30/98 with a low score (30.6%) and 102/133 with a high score (76.7%) reported itching.",
+          "scope": "This directly records itch in two selected hEDS groups. The survey cannot identify which skin or nerve signal produced it.",
+          "location": "Table 3, pruritus"
+        },
+        {
+          "study": "skmen",
+          "fit": "direct",
+          "measure": "Itching by airway symptom screen",
+          "result": "176/332 screening negative (53.0%) and 79/117 screening positive (67.5%) reported itching within hEDS.",
+          "scope": "This overlapping sample used a different grouping. The data do not establish the cause, site or duration of itching.",
+          "location": "Table 3, pruritus"
+        },
+        {
+          "study": "daylor",
+          "measure": "Recurrent hives",
+          "result": "1,636 of 3,360 (48.7%) reported recurrent hives.",
+          "scope": "Hives often itch, but this cannot measure persistent itch after barrier injury.",
+          "location": "Table 24",
+          "fit": "related"
+        }
+      ],
+      "gap": ""
+    },
+    "Joint giving way": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "related",
+          "measure": "Reported partial and full dislocations",
+          "result": "301/423 (71.2%) reported subluxations and 162/423 (38.3%) reported dislocations.",
+          "scope": "A joint can feel as though it gives way without leaving its normal position. Respondents could select both events.",
+          "location": "Supplementary Table S3"
+        },
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Recurrent dislocations or definite instability without trauma",
+          "result": "90.80% of the 87 hEDS index patients met this combined item.",
+          "scope": "This diagnostic item includes more than one type of instability. It does not count episodes of buckling.",
+          "location": "Figure 3b"
+        },
+        {
+          "study": "daylor",
+          "fit": "related",
+          "measure": "Reported subluxations",
+          "result": "3,254/3,360 (96.8%) reported joint subluxations.",
+          "scope": "Self-reported partial dislocation is related to slipping. The survey did not verify each episode or measure giving way alone.",
+          "location": "Table 8"
+        }
+      ],
+      "gap": "No separate estimate for the sensation of a joint giving way was identified in these reports.",
+      "drugContext": {
+        "note": "A review of medicines for hypermobility-related pain found low-level evidence. It did not establish a drug that corrects the underlying disorder.",
+        "title": "Pharmacotherapy review · 2026, Expert opinion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42899629/"
+      }
+    },
+    "Joint pain": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "direct",
+          "measure": "Self-reported joint pain",
+          "result": "347/423 (82.0%) reported joint pain.",
+          "scope": "The survey captures pain in joints without distinguishing the affected tissue or its cause.",
+          "location": "Supplementary Table S3"
+        },
+        {
+          "study": "benistanpain",
+          "fit": "direct",
+          "measure": "Number of painful joints",
+          "result": "The 37 participants reported a mean of 9 painful joints, with a standard deviation of 3 and a range of 2–20.",
+          "scope": "This describes the distribution of pain among patients in the study. It does not estimate population prevalence.",
+          "location": "Table 1"
+        }
+      ],
+      "gap": "",
+      "drugContext": {
+        "note": "A review of medicines for hypermobility-related pain found low-level evidence. It did not establish a drug that corrects the underlying disorder.",
+        "title": "Pharmacotherapy review · 2026, Expert opinion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42899629/"
+      }
+    },
+    "Lightheadedness on standing": {
+      "observations": [
+        {
+          "study": "ognovak",
+          "fit": "direct",
+          "measure": "Upright lightheadedness or dizziness",
+          "result": "72.6% of 270 people with hEDS and 20.7% of 29 controls reported lightheadedness or dizziness during tilt (p < 0.001).",
+          "scope": "The study grouped both sensations during upright tilt. Lower cerebral blood flow velocity was associated with symptoms, but neither the cause nor a genetic pathway was established.",
+          "location": "Table 7 and results on head-up tilt"
+        },
+        {
+          "study": "ogwomen",
+          "fit": "related",
+          "measure": "Any symptoms on active standing",
+          "result": "11 of 15 (73%) with hEDS reported symptoms during active standing. None of the 15 met criteria for sustained orthostatic hypotension.",
+          "scope": "Several symptoms counted, including dizziness and visual changes. This is a broader outcome than lightheadedness alone.",
+          "location": "Table 4, active stand"
+        },
+        {
+          "study": "mayo",
+          "fit": "related",
+          "measure": "Lightheadedness",
+          "result": "180 of 423 (42.6%) reported lightheadedness.",
+          "scope": "The intake question did not specify whether symptoms started on standing.",
+          "location": "Supplementary Table S9, lightheadedness"
+        },
+        {
+          "study": "neck",
+          "measure": "Lightheadedness",
+          "result": "75 of 84 (89.3%) reported lightheadedness.",
+          "scope": "The intake item did not specify a change in posture.",
+          "location": "Table 3",
+          "fit": "related"
+        }
+      ],
+      "gap": ""
+    },
+    "Memory difficulty": {
+      "observations": [
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Impaired memory and concentration",
+          "result": "71.26% of the 87 hEDS index patients had this combined feature.",
+          "scope": "The authors grouped memory and concentration. Separate symptom rates cannot be recovered from this figure.",
+          "location": "Figure 4c, hEDS column"
+        },
+        {
+          "study": "mayo",
+          "fit": "related",
+          "measure": "Brain fog",
+          "result": "296 of 423 (70.0%) reported brain fog. The comparison with HSD did not reach statistical significance (p = 0.052).",
+          "scope": "Brain fog can describe several experiences. It cannot isolate memory, attention or a particular change in brain function.",
+          "location": "Supplementary Tables S9 and S10"
+        },
+        {
+          "study": "ogmemory",
+          "fit": "related",
+          "measure": "Delayed recall of a word list",
+          "result": "Adjusted mean recall after 30 minutes was 8.0 words with hEDS versus 12.4 in controls (p = 0.04). Total learning trial recall did not differ significantly (p = 0.08).",
+          "scope": "The difference concerned delayed verbal recall in a study of 12 people per group. It does not establish a general memory deficit or brain barrier damage.",
+          "location": "Tables 1 and 3, Rey Auditory Verbal Learning Test"
+        },
+        {
+          "study": "ogtap",
+          "fit": "related",
+          "measure": "Short-term spatial memory",
+          "result": "Mean Corsi scores lying down were 5.24 with hEDS and 5.31 in controls (p = 0.812). Differences were also nonsignificant standing (p = 0.441) and standing with legs crossed (p = 0.138).",
+          "scope": "The 29 people in each group performed similarly on this task. Remembering spatial sequences differs from recalling a word list after a delay.",
+          "location": "Table 3, Corsi block-tapping test"
+        },
+        {
+          "study": "neck",
+          "measure": "Brain fog",
+          "result": "80 of 84 (95.2%) reported brain fog.",
+          "scope": "Brain fog may involve recall, fatigue or attention. Memory was not isolated.",
+          "location": "Table 3",
+          "fit": "related"
+        }
+      ],
+      "gap": "The survey findings do not isolate memory complaints. The objective studies assessed different kinds of memory and cannot supply a symptom frequency."
+    },
+    "Muscle ache": {
+      "observations": [
+        {
+          "study": "benistanpain",
+          "fit": "direct",
+          "measure": "Spontaneous muscle pain",
+          "result": "19 of the 37 participants reported spontaneous muscle pain.",
+          "scope": "This captures pain arising in muscles. Quality and activity triggers were not isolated in this count.",
+          "location": "Results 3.2, page 4"
+        },
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Recurrent muscle pains and cramps",
+          "result": "93.10% of the 87 hEDS index patients had this combined feature.",
+          "scope": "The grouped result cannot estimate the frequency of aching without cramps.",
+          "location": "Figure 3d"
+        }
+      ],
+      "gap": "",
+      "drugContext": {
+        "note": "A review of medicines for hypermobility-related pain found low-level evidence. It did not establish a drug that corrects the underlying disorder.",
+        "title": "Pharmacotherapy review · 2026, Expert opinion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42899629/"
+      }
+    },
+    "Muscle fatigue": {
+      "observations": [
+        {
+          "study": "coussens",
+          "fit": "related",
+          "measure": "Loss of work across repeated knee extensions",
+          "result": "Median work fatigue was 41.4% in hEDS and 38.9% in controls. The three-group difference was not significant (P = 0.273).",
+          "scope": "The test compared work in the first and last ten of 30 repetitions. Feeling tired and losing measurable output can differ.",
+          "location": "Table 3, knee extensors"
+        },
+        {
+          "study": "coussens",
+          "fit": "related",
+          "measure": "Time maintaining a wall sit",
+          "result": "Median duration was 31.0 seconds in hEDS and 78.5 seconds in controls. The pairwise difference was significant.",
+          "scope": "Less time holding a position documents task endurance. Strength, pain and other factors can affect this result.",
+          "location": "Table 3, posture maintenance"
+        },
+        {
+          "study": "benistanpain",
+          "fit": "related",
+          "measure": "Severe fatigue",
+          "result": "28/37 participants reported severe fatigue.",
+          "scope": "This broader measure does not distinguish local muscle fatigue from whole-body exhaustion.",
+          "location": "Results 3.1"
+        }
+      ],
+      "gap": "The studies measured task performance or broad fatigue. They do not provide a separate frequency for a specific muscle tiring during activity."
+    },
+    "Muscle weakness": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "direct",
+          "measure": "Reported muscle weakness",
+          "result": "152/423 (35.9%) reported muscle weakness.",
+          "scope": "This was self-reported weakness. The observed proportion was lower than in clinic controls. The overall three-group test cannot establish a pairwise difference.",
+          "location": "Supplementary Table S3"
+        },
+        {
+          "study": "coussens",
+          "fit": "related",
+          "measure": "Peak knee extension torque",
+          "result": "Mean peak torque was 86.7 ± 29.54 N·m in hEDS and 134.3 ± 32.87 N·m in controls at 60°/s. The pairwise difference was significant.",
+          "scope": "This measures force turning the knee during one task. The study found no significant group differences in muscle mass or density.",
+          "location": "Tables 1 and 2"
+        },
+        {
+          "study": "coussens",
+          "fit": "related",
+          "measure": "Dominant hand grip",
+          "result": "Mean grip force was 282.5 ± 63.54 N in hEDS and 331.8 ± 63.58 N in controls. The three-group difference was not significant (P = 0.093).",
+          "scope": "Findings for the knee may not generalize to the hands. This small study cannot rule out a grip difference.",
+          "location": "Table 2"
+        },
+        {
+          "study": "neck",
+          "measure": "Weakness",
+          "result": "63 of 84 (75.0%) reported weakness.",
+          "scope": "The response did not identify a particular muscle or measure strength.",
+          "location": "Table 3",
+          "fit": "related"
+        }
+      ],
+      "gap": ""
+    },
+    "Nasal obstruction": {
+      "observations": [
+        {
+          "study": "daylor",
+          "measure": "Chronic sinusitis",
+          "result": "899 of 3,360 (26.8%) reported chronic sinusitis.",
+          "scope": "Sinusitis may include obstruction. The study did not measure airflow or the proposed vascular response.",
+          "location": "Table 25",
+          "fit": "related"
+        },
+        {
+          "study": "dice",
+          "measure": "Allergic rhinitis",
+          "result": "2,010 of 2,572 (78.15%) reported allergic rhinitis.",
+          "scope": "This is a different diagnosis from chronic sinusitis. Either can affect airflow, and neither number estimates the frequency of a blocked nose.",
+          "location": "Allergic rhinitis results",
+          "fit": "related"
+        }
+      ],
+      "gap": "The studies below counted related conditions. Neither counted episodes of obstruction."
+    },
+    "Near-fainting": {
+      "observations": [
+        {
+          "study": "ogwomen",
+          "fit": "direct",
+          "measure": "Tests stopped for presyncope",
+          "result": "Of 15 with hEDS, 2 stopped the active stand and 1 stopped the tilt test early because they felt close to fainting.",
+          "scope": "These are test interruptions. Episodes that did not stop testing are missed. The same person could stop both tests.",
+          "location": "Table 4, early stop rows and footnote"
+        },
+        {
+          "study": "ogcohen",
+          "fit": "direct",
+          "measure": "History of presyncope",
+          "result": "74 of 75 with hEDS had presyncope recorded. There was no significant overall difference from the HSD group (p = 0.58).",
+          "scope": "This counts near-fainting in people referred for heart symptoms. It does not establish a drop in blood pressure or actual loss of consciousness.",
+          "location": "Table 1, presyncope"
+        }
+      ],
+      "gap": ""
+    },
+    "Numbness": {
+      "observations": [
+        {
+          "study": "daylor",
+          "fit": "direct",
+          "measure": "Reported numbness",
+          "result": "2,365/3,360 (70.4%) reported numbness.",
+          "scope": "Numbness was recorded separately from tingling. The survey did not establish a particular nerve injury or impaired nerve recovery.",
+          "location": "Table 11"
+        },
+        {
+          "study": "mayo",
+          "fit": "related",
+          "measure": "Numbness or tingling in the limbs",
+          "result": "159/423 (37.6%) reported numbness or tingling in the extremities.",
+          "scope": "This combined question was limited to the limbs. Its frequency cannot be directly compared with a question about numbness alone.",
+          "location": "Supplementary Table S9"
+        },
+        {
+          "study": "benistanpain",
+          "fit": "related",
+          "measure": "Reduced sensitivity to temperature",
+          "result": "9/35 (26%) had reduced temperature sensation around the most painful joint compared with the opposite joint.",
+          "scope": "Altered temperature detection is one aspect of sensory function. It does not establish reported numbness or its cause.",
+          "location": "Results 3.2 and Table 3"
+        }
+      ],
+      "gap": ""
+    },
+    "Pain from light touch": {
+      "observations": [
+        {
+          "study": "benistanpain",
+          "fit": "direct",
+          "measure": "Pain on repeated gentle stroking",
+          "result": "20 of 37 reported heightened touch sensitivity. Of those 20, 16 experienced pain during repeated stroking of the forearm.",
+          "scope": "Repeated gentle contact provoked pain in a selected subgroup. This does not establish the response to a single light touch in all patients.",
+          "location": "Results 3.2, page 4"
+        },
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Allodynia",
+          "result": "59.77% of the 87 hEDS index patients had allodynia.",
+          "scope": "Allodynia means pain after a normally painless stimulus. The figure does not specify whether light touch was the trigger.",
+          "location": "Figure 4c"
+        }
+      ],
+      "gap": ""
+    },
+    "Palpitations": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "direct",
+          "measure": "Palpitations at intake",
+          "result": "139 of 423 (32.9%) reported palpitations.",
+          "scope": "The same responses appear in two tables. They document awareness of a heartbeat without identifying the rhythm or trigger.",
+          "location": "Supplementary Tables S7 and S9, same item"
+        },
+        {
+          "study": "ogcohen",
+          "fit": "direct",
+          "measure": "Palpitations in cardiology records",
+          "result": "Table 1 reports 67 of 75 (89.3%) with hEDS. The comparison with HSD was not statistically significant (p = 0.085).",
+          "scope": "This selected group was referred for heart symptoms. The text gives 90.0% and p = 0.11. Both versions show no significant group difference.",
+          "location": "Table 1 and overall results paragraph"
+        },
+        {
+          "study": "daylor",
+          "fit": "direct",
+          "measure": "Heart palpitations on a broad survey",
+          "result": "3,177 of 3,360 (94.6%) reported heart palpitations.",
+          "scope": "The question and recruitment differed from clinic intake. This report cannot distinguish a normal rhythm from an arrhythmia.",
+          "location": "Table 13, heart palpitations"
+        },
+        {
+          "study": "neck",
+          "measure": "Heart palpitations",
+          "result": "60 of 84 (71.4%) reported heart palpitations.",
+          "scope": "A sensation of pounding or racing cannot establish an abnormal rhythm.",
+          "location": "Table 3",
+          "fit": "direct"
+        }
+      ],
+      "gap": ""
+    },
+    "Pelvic heaviness": {
+      "observations": [
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Pelvic floor, rectal or uterine prolapse",
+          "result": "18.39% of the 87 hEDS index patients had a prolapse in this combined category.",
+          "scope": "Several sites were grouped. A prolapse may cause pressure, but this outcome did not ask about heaviness.",
+          "location": "Figure 4d, hEDS column"
+        },
+        {
+          "study": "daylor",
+          "fit": "related",
+          "measure": "Pelvic organ prolapse",
+          "result": "455 of 3,360 (13.5%) reported a pelvic organ prolapse diagnosis.",
+          "scope": "The denominator includes the entire hEDS survey group. A report of prolapse does not establish a feeling of pressure or heaviness.",
+          "location": "Table 20, pelvic organ prolapse"
+        },
+        {
+          "study": "ogwomen",
+          "fit": "related",
+          "measure": "Qualifying prolapse",
+          "result": "0 of 15 with hEDS met the pelvic floor, rectal or uterine prolapse item.",
+          "scope": "This was a specific diagnostic item in a small, young group. The study did not count heaviness.",
+          "location": "Table 2, diagnostic features"
+        }
+      ],
+      "gap": "No qualifying study here separately quantified a sensation of pelvic heaviness in hEDS."
+    },
+    "Persistent pain at a healing fracture": {
+      "observations": [],
+      "gap": "No separate hEDS estimate was found for pain persisting at a healing fracture. Reports of fractures alone do not describe pain duration or healing."
+    },
+    "Scar tightness": {
+      "observations": [
+        {
+          "study": "skpet",
+          "fit": "related",
+          "measure": "Self-reported abnormal scarring",
+          "result": "1,496/2,149 registry participants (69.61%) reported abnormal scarring.",
+          "scope": "The broad item does not specify pulling, tethering or reduced movement.",
+          "location": "Figure 2B, total column"
+        },
+        {
+          "study": "skwil",
+          "fit": "related",
+          "measure": "Abnormal scarring by symptom score",
+          "result": "46/115 with a low score (40.0%) and 90/144 with a high score (62.5%) reported abnormal scarring. The difference did not pass the study’s multiple-comparison threshold.",
+          "scope": "The hEDS groups reported changes in scarring. Scar flexibility and movement were not measured.",
+          "location": "Table 4, abnormal scarring and correction footnote"
+        },
+        {
+          "study": "daylor",
+          "measure": "Hypertrophic scarring",
+          "result": "1,331 of 3,360 (39.6%) reported hypertrophic scarring.",
+          "scope": "A raised scar can affect movement. The survey did not measure tightness or range of motion.",
+          "location": "Table 24",
+          "fit": "related"
+        }
+      ],
+      "gap": "These studies did not quantify scar tightness, contracture or how far skin moved over a joint."
+    },
+    "Skin scaling": {
+      "observations": [],
+      "gap": "No separate estimate of flaking or scale was verified in the hEDS samples reviewed. Counts for eczema and psoriasis cannot establish how many people had scaling."
+    },
+    "Slow skin recoil": {
+      "observations": [
+        {
+          "study": "skpie",
+          "fit": "related",
+          "measure": "Skin displacement remaining after suction",
+          "result": "After 5 seconds of recovery with a 4 mm probe, median displacement was 0.09 mm in hypermobile EDS and 0.14 mm in healthy controls (p < 0.05). The 2 mm comparison was not significant.",
+          "scope": "Less displacement remained in the hypermobile group. This finding runs against a simple prediction of slower recoil and does not measure the time to complete recovery.",
+          "location": "Table 1, steep suction, residual deformation and Results"
+        }
+      ],
+      "gap": "The pilot measured displacement after a fixed interval. How long complete recovery took remains unknown."
+    },
+    "Slow wound closure": {
+      "observations": [
+        {
+          "study": "skpet",
+          "fit": "related",
+          "measure": "Self-reported poor wound healing",
+          "result": "1,327/2,149 participants (61.75%) reported poor wound healing.",
+          "scope": "The question did not specify the time until the wound surface closed or distinguish a slow start from later complications.",
+          "location": "Figure 2B, total column"
+        },
+        {
+          "study": "sksny",
+          "fit": "related",
+          "measure": "Abnormal wound healing",
+          "result": "69.0% of 1,354 registry respondents reported abnormal wound healing.",
+          "scope": "This overlapping registry survey did not measure closure time. It is separate from the clinical chart review in the same paper.",
+          "location": "Survey results, third paragraph"
+        },
+        {
+          "study": "daylor",
+          "measure": "Poor wound healing",
+          "result": "2,445 of 3,360 (72.8%) reported poor wound healing.",
+          "scope": "Poor healing can involve breakdown or scarring, even with normal time to closure.",
+          "location": "Table 24",
+          "fit": "related"
+        }
+      ],
+      "gap": "The registry surveys did not time surface closure. One additional clinic table gives incompatible wound counts and group sizes, so that estimate is excluded."
+    },
+    "Stretchy skin": {
+      "observations": [
+        {
+          "study": "skgene",
+          "fit": "direct",
+          "measure": "Mild skin hyperextensibility",
+          "result": "50/98 people with hEDS (51.0%) had this feature. The three-group comparison was not significant (p = 0.2578).",
+          "scope": "This records how far skin stretched during a clinical assessment. It does not measure recoil speed.",
+          "location": "Table 1, mild skin hyperextensibility"
+        },
+        {
+          "study": "skcin",
+          "fit": "direct",
+          "measure": "Mild skin hyperextensibility",
+          "result": "72/88 adults with hEDS (81.82%) met the skin stretch measure. The Italian and US hEDS samples did not differ significantly (p = 0.167).",
+          "scope": "The supplementary table used a threshold above 1.5 cm. This selected group cannot establish how common the finding is in all hEDS.",
+          "location": "Additional Table 5, Supplementary Material 7"
+        },
+        {
+          "study": "skpet",
+          "fit": "direct",
+          "measure": "Self-reported unusually stretchy skin",
+          "result": "1,461/2,149 participants (67.99%) reported abnormally stretchy skin.",
+          "scope": "The survey asked about perceived stretch. It did not measure stretch distance.",
+          "location": "Figure 2B, total column"
+        },
+        {
+          "study": "skpie",
+          "fit": "direct",
+          "measure": "Maximum skin displacement under suction",
+          "result": "With a 4 mm probe, median displacement was 0.61 mm in hypermobile EDS versus 0.42 mm in controls (p < 0.05). The 2 mm comparison was not significant.",
+          "scope": "The larger probe detected greater deformation. These measurements are different from a manual skin stretch examination.",
+          "location": "Table 1, steep suction, maximum deformation"
+        },
+        {
+          "study": "daylor",
+          "measure": "Abnormally stretchy skin",
+          "result": "2,602 of 3,360 (77.4%) reported abnormally stretchy skin.",
+          "scope": "No clinician measured the amount of stretch in this survey.",
+          "location": "Table 24",
+          "fit": "direct"
+        }
+      ],
+      "gap": ""
+    },
+    "Swelling": {
+      "observations": [],
+      "gap": "The lower-limb edema count in the dysautonomia study combines hEDS and HSD. It cannot give an hEDS-only estimate. The study also concerned leg swelling, which is narrower than this entry.",
+      "exclusion": {
+        "title": "Dysautonomia and exercise intolerance · Table 2, pooled outcomes excluded",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8595563/"
+      }
+    },
+    "Tendon pain": {
+      "observations": [
+        {
+          "study": "daylor",
+          "fit": "related",
+          "measure": "Reported tendonitis diagnosis",
+          "result": "1,631/3,360 (48.5%) reported tendonitis.",
+          "scope": "A history of tendonitis does not specify current pain, its site or what provokes it.",
+          "location": "Table 7"
+        },
+        {
+          "study": "ritelli",
+          "fit": "related",
+          "measure": "Soft tissue rheumatism",
+          "result": "52.87% of the 87 hEDS index patients had this grouped finding.",
+          "scope": "The group included tendinitis and tenosynovitis along with bursitis, muscle pain and other conditions. No isolated tendon pain rate follows.",
+          "location": "Figure 3b and section 3.4.2"
+        }
+      ],
+      "gap": "Neither report isolates the experience of a painful tendon during loading.",
+      "drugContext": {
+        "note": "A review of medicines for hypermobility-related pain found low-level evidence. It did not establish a drug that corrects the underlying disorder.",
+        "title": "Pharmacotherapy review · 2026, Expert opinion",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42899629/"
+      }
+    },
+    "Tissue protruding from the anus": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "related",
+          "measure": "Rectal prolapse at intake",
+          "result": "36 of 423 (8.5%) reported rectal prolapse.",
+          "scope": "The questionnaire did not verify which tissue protruded, whether the prolapse was external or whether it was visible during a bowel movement.",
+          "location": "Supplementary Table S11, rectal prolapse"
+        },
+        {
+          "study": "ogcleveland",
+          "fit": "related",
+          "measure": "History of rectal prolapse",
+          "result": "4 of 218 (1.8%) had a recorded history of rectal prolapse.",
+          "scope": "A prior diagnosis in a chart can miss intermittent protrusion. The study did not separate external from internal prolapse.",
+          "location": "Table 2, history of rectal prolapse"
+        }
+      ],
+      "gap": "Neither study counted the visible symptom itself. A rectal prolapse diagnosis captures only one possible explanation."
+    },
+    "Tooth mobility": {
+      "observations": [
+        {
+          "study": "dental",
+          "measure": "Bone support around teeth",
+          "result": "After accounting for dental debris, the gap from the tooth’s enamel boundary to supporting bone was greater at two molars in the hEDS group.",
+          "scope": "The team measured bone support on images. A larger gap does not establish that the tooth moved abnormally.",
+          "location": "Abstract, results",
+          "fit": "related"
+        },
+        {
+          "study": "mayo",
+          "measure": "Bleeding gums",
+          "result": "189 of 423 (44.7%) reported gum bleeding, compared with 19 of 55 (34.5%) comparison patients.",
+          "scope": "Gum bleeding can prompt a dental examination. It cannot tell us how many people had a loose adult tooth.",
+          "location": "Supplementary Table S5",
+          "fit": "related"
+        }
+      ],
+      "gap": "Neither study supplies a rate of loose adult teeth in people with hEDS."
+    },
+    "Unsteadiness": {
+      "observations": [
+        {
+          "study": "mayo",
+          "fit": "direct",
+          "measure": "Sense of imbalance",
+          "result": "140/423 (33.1%) reported a sense of imbalance.",
+          "scope": "This captures perceived unsteadiness. The result does not isolate balance in the dark or establish a sensory cause.",
+          "location": "Supplementary Table S9"
+        },
+        {
+          "study": "neck",
+          "measure": "Balance difficulties",
+          "result": "66 of 84 (78.6%) reported balance difficulties.",
+          "scope": "Balance difficulty can have several causes. The survey did not test position sense.",
+          "location": "Table 3",
+          "fit": "direct"
+        },
+        {
+          "study": "whitmore",
+          "fit": "related",
+          "measure": "Standing sway on foam",
+          "result": "Mean sway velocity on foam was 0.76°/s with eyes open and 1.37°/s with eyes closed.",
+          "scope": "The same participants swayed more on average without visual cues. The study cannot establish whether the difference is unusual for hEDS.",
+          "location": "Table 2, modified sensory interaction and balance test"
+        }
+      ],
+      "gap": ""
+    },
+    "Weak push-off": {
+      "observations": [
+        {
+          "study": "ballgait",
+          "fit": "related",
+          "measure": "Ankle turning force late in a step",
+          "result": "Mean ankle plantarflexor moment in terminal stance was −1.34 ± 0.25 N·m/kg in hEDS versus −1.85 ± 0.65 N·m/kg in controls (P = 0.03).",
+          "scope": "The smaller magnitude suggests less turning force at the ankle late in the step. The minus sign reflects direction. The study did not measure a sensation of weakness or diagnose tendon injury.",
+          "location": "Abstract, Results"
+        }
+      ],
+      "gap": "Only a small conference report was identified for this closely related walking measure. The frequency of feeling weak at push-off remains unknown."
+    },
+    "Wide scars": {
+      "observations": [
+        {
+          "study": "skgene",
+          "fit": "related",
+          "measure": "Atrophic scarring",
+          "result": "54/98 people with hEDS (55.1%) had atrophic scarring.",
+          "scope": "Atrophy describes thinning or a depression in the scar. A scar may widen without becoming thin.",
+          "location": "Table 1, atrophic scarring"
+        },
+        {
+          "study": "skcin",
+          "fit": "related",
+          "measure": "Atrophic scars at two or more sites",
+          "result": "40/88 adults with hEDS (45.45%) had this feature.",
+          "scope": "The study counted affected sites. It did not separately measure the width of a scar.",
+          "location": "Additional Table 5, Supplementary Material 7"
+        },
+        {
+          "study": "daylor",
+          "measure": "Atrophic scarring",
+          "result": "2,114 of 3,360 (62.9%) reported atrophic scarring.",
+          "scope": "Atrophy describes loss of tissue. Scar width was not measured.",
+          "location": "Table 24",
+          "fit": "related"
+        }
+      ],
+      "gap": "The studies recorded thin or depressed scars. They did not report widening after closure as a separate outcome."
+    },
+    "Wound bleeding": {
+      "observations": [
+        {
+          "study": "skhic",
+          "fit": "related",
+          "measure": "Bleeding from minor wounds",
+          "result": "3/25 children (12%) reported bleeding from minor wounds on the pediatric bleeding questionnaire.",
+          "scope": "The item records minor wound bleeding. It cannot distinguish immediate bleeding from later oozing as tissue repairs.",
+          "location": "Table 1A, bleeding from minor wounds"
+        }
+      ],
+      "gap": "The directly measured group used older diagnostic criteria. Minor wound bleeding was recorded without specifying whether it occurred during healing."
+    }
+  }
+}

@@ -1,0 +1,742 @@
+{
+  "Memory difficulty": {
+    "fibrin": [
+      {
+        "test": "Neuropsychological testing of learning and recall",
+        "when": "Persistent trouble retaining new information affects everyday tasks and the pattern remains unclear after initial assessment.",
+        "measures": "A clinician compares learning over repeated attempts with recall after a delay. Consistently low scores can document the type of memory difficulty and guide practical supports.",
+        "limits": "Typical scores make a consistent deficit on those tasks less likely. They can miss fluctuations. The tests cannot show blood–brain barrier leakage, fibrinogen entry or loss of connections between brain cells.",
+        "source": "American Family Physician · Neuropsychological Evaluations in Adults",
+        "url": "https://www.aafp.org/afp/2019/0115/p101"
+      }
+    ]
+  },
+  "Difficulty concentrating": {
+    "oxygen": [
+      {
+        "test": "Neuropsychological assessment of attention and processing speed",
+        "when": "Problems concentrating interfere with work or daily activities and a clinician needs to clarify which tasks are affected.",
+        "measures": "Timed tasks and attention measures can document slowing or missed information. A pattern across tasks can help identify when breaks or other accommodations may help.",
+        "limits": "Normal scores make a consistent deficit under those conditions less likely. They may miss a decline during a longer day. Performance cannot establish that brain capillaries failed to deliver enough oxygen.",
+        "source": "American Family Physician · Neuropsychological Evaluations in Adults",
+        "url": "https://www.aafp.org/afp/2019/0115/p101"
+      }
+    ]
+  },
+  "Palpitations": {
+    "pressor": [
+      {
+        "test": "ECG and, if indicated, a wearable rhythm monitor",
+        "when": "Recurrent unexplained palpitations warrant checking whether the rhythm changes during symptoms.",
+        "measures": "A resting ECG records electrical activity. When appropriate, a monitor worn during daily life can match an episode to a fast or irregular rhythm. This can guide rhythm care.",
+        "limits": "A normal tracing between episodes can miss the change. Normal rhythm during a typical episode makes an arrhythmia less likely for that episode. Neither test can establish the cause of a faster pulse. No routine rhythm test establishes blood–brain barrier permeability or angiotensin entry into the brain.",
+        "source": "ISHNE–HRS · Ambulatory ECG consensus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6931745/"
+      }
+    ],
+    "pooling": [
+      {
+        "test": "Lying and standing pulse and blood pressure",
+        "when": "Symptoms reliably appear when standing, especially if lying down brings relief.",
+        "measures": "A clinician can record symptoms, heart rate and blood pressure after rest and during supervised standing. A pressure drop or pronounced heart rate rise at the time of symptoms can guide further evaluation of the response to standing.",
+        "limits": "An ordinary cuff may miss brief early changes. A normal visit can miss intermittent episodes. This assessment does not measure the elasticity of veins, blood flow inside the brain or LOX activity.",
+        "source": "ASH · Evaluation and treatment of orthostatic hypotension",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8033893/"
+      },
+      {
+        "test": "ECG and, if indicated, a wearable rhythm monitor",
+        "when": "Recurrent unexplained palpitations warrant checking whether the rhythm changes during symptoms.",
+        "measures": "A resting ECG records electrical activity. When appropriate, a monitor worn during daily life can match an episode to a fast or irregular rhythm. This can guide rhythm care.",
+        "limits": "A normal tracing between episodes can miss the change. Normal rhythm during a typical episode makes an arrhythmia less likely for that episode. Neither test can establish the cause of a faster pulse.",
+        "source": "ISHNE–HRS · Ambulatory ECG consensus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6931745/"
+      }
+    ],
+    "forward": [
+      {
+        "test": "Echocardiogram with Doppler",
+        "when": "An examination or history suggests a valve problem, such as a murmur with reduced exercise capacity.",
+        "measures": "Ultrasound shows how the mitral valve moves. Doppler measures backward flow. A substantial leak and changes in chamber size could support a valve contribution and guide cardiology follow-up.",
+        "limits": "Prolapse without appreciable leakage weakens this particular explanation. Even a substantial leak cannot prove why a person feels their heartbeat or link it to a gene.",
+        "source": "Merck Manual · Mitral regurgitation",
+        "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-regurgitation"
+      },
+      {
+        "test": "ECG and, if indicated, a wearable rhythm monitor",
+        "when": "Recurrent unexplained palpitations warrant checking whether the rhythm changes during symptoms.",
+        "measures": "A resting ECG records electrical activity. When appropriate, a monitor worn during daily life can match an episode to a fast or irregular rhythm. This can guide rhythm care.",
+        "limits": "A normal tracing between episodes can miss the change. Normal rhythm during a typical episode makes an arrhythmia less likely for that episode. Neither test can establish the cause of a faster pulse.",
+        "source": "ISHNE–HRS · Ambulatory ECG consensus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6931745/"
+      }
+    ]
+  },
+  "Blurred vision": {
+    "retina": [
+      {
+        "test": "Dilated retinal exam and macular OCT",
+        "when": "Central vision is blurred or distorted and the eye examination suggests swelling at the back of the eye.",
+        "measures": "Optical coherence tomography (OCT) images the layers of the retina. Fluid or thickening in the area used for sharp central vision would support swelling as a contributor to blur.",
+        "limits": "A normal scan during symptoms makes central retinal swelling less likely. OCT cannot identify a defect in PDGF signaling or show why the vessels developed as they did.",
+        "source": "National Eye Institute · Macular Edema",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/macular-edema"
+      }
+    ],
+    "cornea": [
+      {
+        "test": "Refraction and corneal topography",
+        "when": "Blur persists despite glasses or the eye examination suggests an irregular curve at the front of the eye.",
+        "measures": "Refraction checks how well lenses sharpen vision. A map showing uneven steepening of the cornea could explain why light fails to focus evenly.",
+        "limits": "A regular map makes a significant distortion of corneal shape less likely. Mapping cannot measure LOX enzyme activity or the strength of links between collagen fibers.",
+        "source": "Mayo Clinic · Keratoconus diagnosis and treatment",
+        "url": "https://www.mayoclinic.org/diseases-conditions/keratoconus/diagnosis-treatment/drc-20351357"
+      }
+    ]
+  },
+  "Slow wound closure": {
+    "repair": [
+      {
+        "test": "Serial wound measurements",
+        "when": "A wound seems slow to fill in after injury.",
+        "measures": "A clinician can track depth, area and the growth of new repair tissue at dressing changes. A persistent gap with little new tissue supports delayed filling.",
+        "limits": "Steady progress argues against a sustained delay but could miss an early lag. The exam cannot measure how cells respond to PDGF.",
+        "source": "Nursing Skills · Wound care",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593201/"
+      }
+    ],
+    "closure": [
+      {
+        "test": "Serial examination of wound closure",
+        "when": "An injury stays open longer than expected.",
+        "measures": "Tracking the open area and whether a thin surface layer grows in from the edges can show delayed coverage, even if tissue beneath is filling in.",
+        "limits": "A shrinking gap supports ongoing repair. A closed surface cannot establish how effectively cells used fibronectin to cross the wound.",
+        "source": "Nursing Skills · Wound care",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593201/"
+      }
+    ],
+    "vegf": [
+      {
+        "test": "Lower-limb wound perfusion assessment",
+        "when": "A foot or leg wound fails to heal and the clinician needs to assess blood supply.",
+        "measures": "Foot pulses and ankle or toe pressure measurements can reveal reduced arterial supply that may impair healing.",
+        "limits": "Normal pressures make substantial arterial obstruction less likely. They cannot establish small-vessel growth in the wound or how the tissue presents VEGF to cells.",
+        "source": "American Family Physician · Chronic wounds",
+        "url": "https://www.aafp.org/afp/2020/0201/p159"
+      }
+    ],
+    "adam": [
+      {
+        "test": "Comparison of wound edges and wound bed",
+        "when": "A wound fills in beneath the surface but still looks open.",
+        "measures": "A clinician can compare the advance of the skin edges with the buildup of repair tissue below. An open surface over a filling wound supports a lag in surface repair.",
+        "limits": "Steady edge advancement weakens the case for persistent delay. Routine inspection cannot measure ADAM9 or determine why cells moved slowly.",
+        "source": "Nursing Skills · Wound care",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593201/"
+      }
+    ]
+  },
+  "Swelling": {
+    "edema": [
+      {
+        "test": "Examination of swelling during a flare",
+        "when": "A patch of skin stays puffy after local inflammation.",
+        "measures": "A clinician can document where fluid collects, whether pressure leaves a dent and how long swelling lasts after the redness subsides.",
+        "limits": "A normal exam between flares can miss swelling. An exam cannot distinguish slow recovery of tissue tension from fluid leaking out of vessels.",
+        "source": "MSD Manual · Edema",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+      }
+    ],
+    "drain": [
+      {
+        "test": "Limb examination and selective lymphoscintigraphy",
+        "when": "Persistent limb swelling suggests impaired lymph drainage and the diagnosis remains uncertain after examination.",
+        "measures": "A specialist may use a scan to follow tracer movement through lymph vessels. Delayed transport supports a drainage problem.",
+        "limits": "Normal transport weighs against substantial drainage failure. The scan cannot show whether microscopic anchoring fibers open the entry flaps normally.",
+        "source": "American Family Physician · Peripheral edema",
+        "url": "https://www.aafp.org/afp/2022/1100/peripheral-edema"
+      }
+    ],
+    "klk14": [
+      {
+        "test": "Examination of localized swelling",
+        "when": "A specific area swells during an inflammatory episode.",
+        "measures": "A clinician can record timing, distribution, redness and tenderness. Swelling at the inflamed site supports local fluid accumulation.",
+        "limits": "A normal exam after recovery cannot exclude an earlier episode. Visible swelling cannot identify local complement activation or KLK14 as its trigger.",
+        "source": "MSD Manual · Edema",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+      }
+    ],
+    "urine": [
+      {
+        "test": "Urine protein and blood albumin measurements",
+        "when": "Persistent swelling raises clinical concern about protein loss through the kidneys.",
+        "measures": "A urine albumin-to-creatinine ratio or timed urine collection can quantify albumin loss. Heavy loss with low blood albumin supports a kidney contribution to swelling.",
+        "limits": "Normal urine protein and blood albumin make substantial ongoing protein loss unlikely. Neither result identifies a change in the laminin network of the kidney filter.",
+        "source": "NIDDK · Nephrotic syndrome in adults",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/nephrotic-syndrome-adults"
+      }
+    ]
+  },
+  "Exertional breathlessness": {
+    "pulmonary": [
+      {
+        "test": "Echocardiogram focused on the right heart",
+        "when": "Exertional breathlessness and other clinical findings raise concern about high pressure in the lung arteries.",
+        "measures": "The ultrasound combines blood flow measurements with the size and shape of the right heart. Signs of pressure overload increase the likelihood of pulmonary hypertension and can guide specialist evaluation.",
+        "limits": "Reassuring findings lower the likelihood of marked pressure overload at rest. The scan alone cannot confirm pulmonary hypertension, distinguish vessel wall thickening from temporary narrowing or identify a PDGF effect.",
+        "source": "British Society of Echocardiography · Echocardiographic assessment of pulmonary hypertension",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6055509/"
+      }
+    ],
+    "heart": [
+      {
+        "test": "Doppler echocardiography of heart filling",
+        "when": "The clinician suspects that the left side of the heart fills under excessive pressure during exertion.",
+        "measures": "Ultrasound tracks blood flow and heart muscle relaxation. A pattern suggesting raised filling pressure could help explain pressure backing up toward the lungs. A specialist may assess this during exercise if resting results are inconclusive.",
+        "limits": "Normal filling at rest makes sustained high pressure less likely but can miss changes during exercise. The scan cannot establish that collagen cross-links stiffened the heart muscle.",
+        "source": "British Society of Echocardiography · The assessment of left ventricular diastolic function",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11145885/"
+      }
+    ],
+    "lung": [
+      {
+        "test": "Spirometry and lung volume testing",
+        "when": "Exertional breathlessness raises concern that the lungs have trouble emptying.",
+        "measures": "Spirometry measures how quickly air comes out. An unusually large fraction of air remaining after a full exhalation can support air trapping, especially alongside limited airflow.",
+        "limits": "Normal results make substantial air trapping at rest less likely. They can miss changes with rapid breathing during activity. These tests cannot show that altered elastic fibers caused the problem.",
+        "source": "ERS/ATS · Technical standard on interpretive strategies for routine lung function tests",
+        "url": "https://doi.org/10.1183/13993003.01499-2021"
+      }
+    ],
+    "diaphragm": [
+      {
+        "test": "Inspiratory muscle pressure testing",
+        "when": "Breathing in feels unusually effortful and examination suggests possible breathing muscle weakness.",
+        "measures": "Maximum pressure at the mouth during inhalation and pressure during a sniff estimate the force the breathing muscles generate. Repeated low values with good technique can prompt specialist assessment.",
+        "limits": "Strong results make significant overall breathing muscle weakness less likely. Low values can reflect technique. Neither measurement isolates the diaphragm or tests its connective tissue attachments.",
+        "source": "Association for Respiratory Technology and Physiology · Statement on pulmonary function testing",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7337892/"
+      }
+    ],
+    "pressure": [
+      {
+        "test": "Mitral valve Doppler ultrasound, with exercise assessment if indicated",
+        "when": "A mitral valve leak is suspected or known and breathlessness during activity needs explanation.",
+        "measures": "Ultrasound grades backward blood flow. If a significant leak is present, a cardiologist may compare symptoms, leakage and estimated lung artery pressure during exercise. A rise alongside symptoms supports a pressure-related contribution.",
+        "limits": "Little or no leakage during symptoms weakens this explanation. Valve prolapse alone cannot establish a significant leak. Ultrasound cannot show that KLK15 caused the valve changes.",
+        "source": "British Society of Echocardiography · The assessment of mitral valve disease",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8495880/"
+      }
+    ],
+    "alveolar": [
+      {
+        "test": "Supervised walking assessment with pulse oximetry",
+        "when": "Breathlessness occurs during activity and a clinician suspects that blood oxygen levels fall with exertion.",
+        "measures": "A monitored walk records oxygen saturation, effort and symptoms. A reproducible fall in oxygen saturation with a reliable signal supports impaired oxygenation during that activity.",
+        "limits": "Stable readings argue against substantial oxygen loss at that workload. A drop cannot identify a buildup of surfactant in the air sacs or establish abnormal GM-CSF signaling.",
+        "source": "BJA Education · Physiology and conduct of pulmonary function tests",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808018/"
+      }
+    ]
+  },
+  "Joint pain": {
+    "jointv": [
+      {
+        "test": "Joint examination during weight bearing",
+        "when": "For persistent pain on loading a joint such as the knee, especially when joint degeneration is suspected.",
+        "measures": "The clinician asks where each step hurts and checks for focal tenderness and restricted motion. Pain consistently tied to loading supports a mechanical component.",
+        "limits": "A painless exam weakens that pattern on the day. It cannot identify new vessels or pain fibers in bone beneath the cartilage, or establish a PDGF effect.",
+        "source": "American Family Physician · Knee pain in adults and adolescents, initial evaluation",
+        "url": "https://www.aafp.org/afp/2026/0700/knee-pain-adults-adolescents"
+      }
+    ],
+    "ligament": [
+      {
+        "test": "Joint-specific stability examination",
+        "when": "When a joint repeatedly buckles or feels painful after slipping.",
+        "measures": "For example, a clinician can check how far the shin moves relative to the thigh and how firmly it stops. Excess movement with a soft stop suggests reduced ligament restraint at the knee.",
+        "limits": "Normal restraint weakens fixed laxity as an explanation. It can miss instability during a turn. Laxity alone cannot identify a collagen defect or explain symptoms.",
+        "source": "American Family Physician · Physical examination maneuvers for the knee, Table 3",
+        "url": "https://www.aafp.org/afp/2018/1101/p576"
+      }
+    ],
+    "cartilage": [
+      {
+        "test": "Joint motion and loading examination",
+        "when": "For pain during ordinary movement or weight bearing, particularly after joint injury.",
+        "measures": "In a knee, the clinician checks active and passive motion, tenderness and swelling. Painful or restricted motion together with load-related symptoms can help localize the affected joint.",
+        "limits": "Normal movement weakens a major motion restriction. It cannot exclude early cartilage changes, identify which nearby tissue hurts or show altered collagen cross-linking.",
+        "source": "American Family Physician · Knee pain in adults and adolescents, initial evaluation",
+        "url": "https://www.aafp.org/afp/2026/0700/knee-pain-adults-adolescents"
+      }
+    ],
+    "fragment": [
+      {
+        "test": "Examination for joint fluid and tenderness",
+        "when": "When joint pain with movement comes with swelling or stiffness.",
+        "measures": "The clinician checks for extra fluid inside the joint, tenderness and pain with motion. An effusion supports a joint process that may include irritation of its lining.",
+        "limits": "No effusion makes substantial fluid accumulation less likely at that visit. Neither finding identifies a fibronectin fragment or shows that KLK15 generated it.",
+        "source": "American Family Physician · Knee pain in adults and adolescents, initial evaluation",
+        "url": "https://www.aafp.org/afp/2026/0700/knee-pain-adults-adolescents"
+      }
+    ]
+  },
+  "Joint giving way": {
+    "ligament": [
+      {
+        "test": "Joint-specific stability examination",
+        "when": "When a joint repeatedly buckles or feels painful after slipping.",
+        "measures": "For example, a clinician can check how far the shin moves relative to the thigh and how firmly it stops. Excess movement with a soft stop suggests reduced ligament restraint at the knee.",
+        "limits": "Normal restraint weakens fixed laxity as an explanation. It can miss instability during a turn. Laxity alone cannot identify a collagen defect or explain symptoms.",
+        "source": "American Family Physician · Physical examination maneuvers for the knee, Table 3",
+        "url": "https://www.aafp.org/afp/2018/1101/p576"
+      }
+    ]
+  },
+  "Muscle fatigue": {
+    "guard": [
+      {
+        "test": "Assessment of muscle effort around a mobile joint",
+        "when": "When holding a position or keeping a joint steady brings on local fatigue or aching.",
+        "measures": "The clinician compares symptoms during ordinary supported and unsupported activities. Consistently greater effort or pain without support can guide an assessment of joint control.",
+        "limits": "A short comfortable task may miss fatigue that builds over time. This comparison cannot measure opposing muscles firing together or the chemical signals behind the ache.",
+        "source": "GeneReviews · Hypermobile Ehlers-Danlos syndrome, Table 3",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1279/"
+      }
+    ],
+    "gait": [
+      {
+        "test": "Supervised six-minute walk with leg fatigue rating",
+        "when": "When calf fatigue limits walking and measuring walking capacity is clinically useful and safe.",
+        "measures": "Distance, rests and a leg fatigue rating document tolerance. A walk limited by calf fatigue helps distinguish that experience from stopping because of breathlessness.",
+        "limits": "A comfortable walk makes limitation at that workload less evident. Longer walks may differ. The test does not measure tendon stiffness or the energy cost of each calf contraction.",
+        "source": "Objective methods for preoperative assessment of functional capacity · Six-minute walk test",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9463693/"
+      }
+    ],
+    "synapse": [
+      {
+        "test": "Specialist repetitive nerve stimulation",
+        "when": "When examination suggests fluctuating weakness that worsens with repeated use and a neurologist suspects impaired nerve-to-muscle transmission. Fatigue alone is insufficient.",
+        "measures": "A reproducible decline in the electrical muscle response during repeated low-frequency stimulation can support a transmission problem.",
+        "limits": "A normal response provides less support in that muscle without excluding every transmission problem. The test cannot link a finding to laminin organization or KLK15.",
+        "source": "Handbook of Clinical Neurology · Clinical neurophysiology of neuromuscular junction disease",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31307607/"
+      }
+    ],
+    "fuel": [
+      {
+        "test": "Activity and recovery history",
+        "when": "For muscle fatigue that develops during sustained activity.",
+        "measures": "The clinician records the activity, duration, muscles affected and recovery time. A repeatable drop in endurance during longer tasks helps define the functional limitation.",
+        "limits": "Normal performance on short tasks leaves prolonged effort unresolved. No routine clinical assessment establishes that muscle IL-6 signaling or local fuel depletion caused the fatigue.",
+        "source": "CMAJ · Fatigue, a practical approach to diagnosis in primary care",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1402370/"
+      }
+    ]
+  },
+  "Muscle ache": {
+    "guard": [
+      {
+        "test": "Assessment of muscle effort around a mobile joint",
+        "when": "When holding a position or keeping a joint steady brings on local fatigue or aching.",
+        "measures": "The clinician compares symptoms during ordinary supported and unsupported activities. Consistently greater effort or pain without support can guide an assessment of joint control.",
+        "limits": "A short comfortable task may miss fatigue that builds over time. This comparison cannot measure opposing muscles firing together or the chemical signals behind the ache.",
+        "source": "GeneReviews · Hypermobile Ehlers-Danlos syndrome, Table 3",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1279/"
+      }
+    ]
+  },
+  "Wide scars": {
+    "wound": [
+      {
+        "test": "Scar measurements over time",
+        "when": "A closed cut or surgical incision gradually widens.",
+        "measures": "Comparing width, contour and photographs over time can document a scar spreading after closure. A sunken scar can be recorded separately.",
+        "limits": "Stable width makes ongoing separation less likely. Appearance cannot establish weak collagen cross-links or predict scar strength.",
+        "source": "BMJ · Skin scarring",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1125033/"
+      }
+    ]
+  },
+  "Easy bruising": {
+    "bruise": [
+      {
+        "test": "Bleeding history and skin examination",
+        "when": "Bruises repeatedly appear after very little impact.",
+        "measures": "Their size, location, photographs and relation to minor knocks can document a pattern of bleeding into the skin. Bleeding elsewhere matters too.",
+        "limits": "Clear skin at a visit can miss earlier bruising. This assessment cannot measure the strength of fibers supporting small blood vessels.",
+        "source": "American Family Physician · Bleeding and bruising",
+        "url": "https://www.aafp.org/afp/2024/1100/bleeding-bruising-evaluation"
+      }
+    ],
+    "hemostasis": [
+      {
+        "test": "Bleeding assessment and initial clotting tests",
+        "when": "The bleeding history, including bruising after minor injuries, suggests abnormal clotting.",
+        "measures": "Platelet count, blood smear, PT/INR, aPTT and fibrinogen can identify some problems forming a clot. Abnormal results may point to a different explanation for bleeding.",
+        "limits": "Normal results make some clotting defects less likely but can miss platelet dysfunction. These tests cannot assess how fibronectin reinforces a local clot.",
+        "source": "American Family Physician · Bleeding and bruising",
+        "url": "https://www.aafp.org/afp/2024/1100/bleeding-bruising-evaluation"
+      }
+    ]
+  },
+  "Tooth mobility": {
+    "jaw": [
+      {
+        "test": "Tooth mobility and periodontal examination",
+        "when": "A tooth feels loose during chewing.",
+        "measures": "A dentist can check movement, measure gum pockets and use dental X-rays if needed. Excess movement supports reduced restraint. Bone loss or deep pockets suggest another source of lost support.",
+        "limits": "Normal mobility makes persistent looseness less likely. These findings cannot identify a defect in collagen processing around the tooth.",
+        "source": "MSD Manual · Periodontitis",
+        "url": "https://www.msdmanuals.com/professional/dental-disorders/periodontal-disorders/periodontitis"
+      }
+    ]
+  },
+  "Abdominal cramping": {
+    "bowel": [
+      {
+        "test": "MR enterography for suspected narrowing",
+        "when": "A gastroenterologist has independent reasons to suspect a small-bowel stricture in Crohn disease. Cramping or hEDS alone is insufficient.",
+        "measures": "A narrowed, thickened segment with a widened bowel just upstream would support a structural obstacle that could contribute to cramping.",
+        "limits": "A normal scan makes substantial fixed narrowing less likely. Imaging cannot prove a LOX effect or fully separate scarring from inflammation.",
+        "source": "Society of Abdominal Radiology · Crohn disease strictures",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314767/"
+      }
+    ]
+  },
+  "Slow skin recoil": {
+    "skin": [
+      {
+        "test": "Skin recoil examination",
+        "when": "Skin appears to take time to settle back into place.",
+        "measures": "A clinician can observe the return of gently lifted skin after release. Slow return documents reduced recoil, which differs from how far skin stretches.",
+        "limits": "Prompt return makes delayed recoil less likely at that site. Hydration affects this sign. The exam cannot measure elastin cross-links.",
+        "source": "MedlinePlus · Skin turgor",
+        "url": "https://medlineplus.gov/ency/article/003281.htm"
+      }
+    ]
+  },
+  "Lightheadedness on standing": {
+    "pooling": [
+      {
+        "test": "Lying and standing pulse and blood pressure",
+        "when": "Symptoms reliably appear when standing, especially if lying down brings relief.",
+        "measures": "A clinician can record symptoms, heart rate and blood pressure after rest and during supervised standing. A pressure drop or pronounced heart rate rise at the time of symptoms can guide further evaluation of the response to standing.",
+        "limits": "An ordinary cuff may miss brief early changes. A normal visit can miss intermittent episodes. This assessment does not measure the elasticity of veins, blood flow inside the brain or LOX activity.",
+        "source": "ASH · Evaluation and treatment of orthostatic hypotension",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8033893/"
+      }
+    ]
+  },
+  "Near-fainting": {
+    "pooling": [
+      {
+        "test": "Lying and standing pulse and blood pressure",
+        "when": "Symptoms reliably appear when standing, especially if lying down brings relief.",
+        "measures": "A clinician can record symptoms, heart rate and blood pressure after rest and during supervised standing. A pressure drop or pronounced heart rate rise at the time of symptoms can guide further evaluation of the response to standing.",
+        "limits": "An ordinary cuff may miss brief early changes. A normal visit can miss intermittent episodes. This assessment does not measure the elasticity of veins, blood flow inside the brain or LOX activity.",
+        "source": "ASH · Evaluation and treatment of orthostatic hypotension",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8033893/"
+      }
+    ]
+  },
+  "Muscle weakness": {
+    "muscle": [
+      {
+        "test": "Graded muscle strength examination",
+        "when": "When lifting, climbing stairs or rising from a chair has become difficult.",
+        "measures": "A clinician grades strength against gravity and resistance across muscle groups, accounting for pain. Consistently reduced force supports measurable weakness.",
+        "limits": "Normal strength makes marked resting weakness less likely. The exam cannot determine how much tissue is contractile or whether LOX altered muscle development.",
+        "source": "American Family Physician · Muscle weakness in adults",
+        "url": "https://www.aafp.org/afp/2020/0115/p95"
+      }
+    ],
+    "satellite": [
+      {
+        "test": "Repeat strength measurement after muscle strain",
+        "when": "When a muscle remains weak after repeated injuries and recovery is being assessed.",
+        "measures": "For example, a clinician can use a handheld force gauge after a hamstring strain while recording pain. Persistently low force on comparable visits suggests incomplete functional recovery.",
+        "limits": "Recovered force weakens persistent weakness in that movement. Force measurements cannot show whether collagen VI affected the muscle cells that help repair fibers.",
+        "source": "Journal of Athletic Training · Hamstring strain injury rehabilitation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8876884/"
+      }
+    ],
+    "mitochondria": [
+      {
+        "test": "Muscle strength and function examination",
+        "when": "When daily loads become harder to lift or weakness seems to be progressing.",
+        "measures": "The clinician compares resistance strength across muscle groups and checks muscle bulk. A consistent deficit with reduced bulk supports a loss of muscle function worth evaluating.",
+        "limits": "Normal brief strength testing weakens substantial fixed weakness but may miss difficulty sustaining effort. It cannot identify damaged mitochondria or defective cellular recycling.",
+        "source": "American Family Physician · Muscle weakness in adults",
+        "url": "https://www.aafp.org/afp/2020/0115/p95"
+      }
+    ],
+    "il4muscle": [
+      {
+        "test": "Follow-up examination of muscle recovery",
+        "when": "When weakness outlasts the initial pain of a muscle injury.",
+        "measures": "After a calf strain, for example, repeated checks of tenderness, strength and ordinary movement show whether force returns as pain settles. Continued weakness can guide rehabilitation review.",
+        "limits": "Restored strength makes a lasting functional deficit less likely. The exam cannot measure local IL-4 signaling, immune-cell activity or clearance of damaged tissue.",
+        "source": "Sports Medicine – Open · Assessment of calf muscle strain injuries, Tables 1 and 4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8761182/"
+      }
+    ]
+  },
+  "Pelvic heaviness": {
+    "pelvis": [
+      {
+        "test": "Pelvic examination for organ support",
+        "when": "Pelvic pressure or dragging worsens with standing or straining.",
+        "measures": "With consent, a specialist can measure vaginal support using POP-Q. Greater descent when symptoms occur supports a mechanical contribution.",
+        "limits": "An exam lying down can miss changes seen upright. Absent descent during symptoms weakens this explanation. The exam cannot measure LOX activity.",
+        "source": "NICE NG123 · Assessing pelvic organ prolapse",
+        "url": "https://www.nice.org.uk/guidance/ng123/resources/urinary-incontinence-and-pelvic-organ-prolapse-in-women-management-pdf-66141657205189#page=39"
+      }
+    ]
+  },
+  "Cold hands": {
+    "tone": [
+      {
+        "test": "Finger circulation history and examination",
+        "when": "Fingers get cold in attacks, particularly with reversible color changes.",
+        "measures": "A clinician can match the timing and distribution of pallor or blue discoloration to cold or stress. Such changes can support temporary vessel narrowing.",
+        "limits": "A normal appearance between episodes can miss spasms. Cold hands alone do not establish vasospasm, and this exam cannot assess LOX signaling.",
+        "source": "MSD Manual · Raynaud phenomenon",
+        "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/raynaud-phenomenon"
+      }
+    ]
+  },
+  "Scar tightness": {
+    "contract": [
+      {
+        "test": "Scar and joint movement assessment",
+        "when": "A healed scar pulls when a nearby joint moves.",
+        "measures": "A clinician can examine the scar during movement and measure joint motion. A tightening band that limits movement supports a contracture.",
+        "limits": "Full motion makes a fixed contracture less likely but does not exclude pulling. This examination cannot measure TGF-β signaling.",
+        "source": "BMJ · Skin scarring",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1125033/"
+      }
+    ]
+  },
+  "Numbness": {
+    "axon": [
+      {
+        "test": "Sensory exam and nerve conduction studies",
+        "when": "When a patch of numbness persists after a known peripheral nerve injury and recovery is uncertain.",
+        "measures": "A clinician maps the affected skin. When indicated, properly timed nerve conduction studies can show impaired sensory responses and track whether they improve.",
+        "limits": "Normal responses reduce concern for ongoing large-fiber loss in the tested nerve. Early testing may miss injury. The results cannot show whether fibronectin affected regrowth.",
+        "source": "AAPM&R KnowledgeNow · Peripheral neurological recovery and regeneration",
+        "url": "https://now.aapmr.org/peripheral-neurological-recovery-and-regeneration/"
+      }
+    ]
+  },
+  "Unsteadiness": {
+    "balance": [
+      {
+        "test": "Guarded Romberg balance examination",
+        "when": "For unsteadiness that becomes more pronounced in the dark.",
+        "measures": "With the clinician guarding against falls, balance is compared with eyes open and closed. Losing stability only when visual cues are removed suggests reliance on vision to stay upright.",
+        "limits": "Steady stance makes a major deficit under these conditions less likely. The exam cannot isolate ankle tendon stretch or identify why sensory feedback changed.",
+        "source": "StatPearls · Romberg test",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK563187/"
+      }
+    ]
+  },
+  "Tendon pain": {
+    "glutamate": [
+      {
+        "test": "Tendon examination with tolerated movement",
+        "when": "For localized tendon pain during activity, such as Achilles pain while walking.",
+        "measures": "The clinician checks the painful area for tenderness and thickening and asks whether ordinary loading reproduces the pain. A consistent location and trigger support a tendon source.",
+        "limits": "Absent local tenderness and load-related pain make typical Achilles tendinopathy less likely. No part of the exam measures local glutamate or nerve receptor activity.",
+        "source": "Dutch multidisciplinary guideline on Achilles tendinopathy",
+        "url": "https://bjsm.bmj.com/content/55/20/1125"
+      }
+    ],
+    "mast": [
+      {
+        "test": "Assessment of tendon pain after repeated loading",
+        "when": "When repeated activity provokes pain in one tendon, such as the Achilles.",
+        "measures": "The clinician relates pain to the loading history and checks for localized tenderness and thickening. Recurrent pain at that spot with loading supports a tendon-related pattern.",
+        "limits": "A normal local exam weakens a persistent tendon abnormality but may miss a flare. It cannot identify substance P release, mast cell activity or a systemic mast cell disorder.",
+        "source": "Dutch multidisciplinary guideline on Achilles tendinopathy",
+        "url": "https://bjsm.bmj.com/content/55/20/1125"
+      }
+    ]
+  },
+  "Weak push-off": {
+    "injury": [
+      {
+        "test": "Achilles examination and calf squeeze test",
+        "when": "Sudden loss of push-off after an injury calls for prompt assessment for a tear.",
+        "measures": "Little or no downward foot movement when the clinician squeezes the calf raises concern for a complete tear. Ultrasound can help if the examination is unclear.",
+        "limits": "Normal movement makes complete rupture less likely but can miss partial tears. An injury does not establish accumulated microscopic damage or predict genetic rupture risk.",
+        "source": "MSD Manual Professional · Achilles tendon tears",
+        "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/achilles-tendon-tears"
+      }
+    ],
+    "myotendon": [
+      {
+        "test": "Calf examination and functional strength comparison",
+        "when": "For weak push-off following a calf strain, once testing is safe and an acute tear has been considered.",
+        "measures": "The clinician checks for focal tenderness and compares calf force or supported heel-rise ability between sides. A painful strength deficit can locate impaired calf function.",
+        "limits": "Symmetric performance weakens a major side-to-side deficit. It cannot isolate microscopic damage at the muscle–tendon junction or show a hemicentin defect.",
+        "source": "Sports Medicine – Open · Assessment of calf muscle strain injuries, Tables 1 and 4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8761182/"
+      }
+    ]
+  },
+  "Exercise intolerance": {
+    "forward": [
+      {
+        "test": "Echocardiogram with Doppler",
+        "when": "An examination or history suggests a valve problem, such as a murmur with reduced exercise capacity.",
+        "measures": "Ultrasound shows how the mitral valve moves. Doppler measures backward flow. A substantial leak and changes in chamber size could support a valve contribution and guide cardiology follow-up.",
+        "limits": "Prolapse without appreciable leakage weakens this particular explanation. Even a substantial leak cannot prove why a person feels their heartbeat or link it to a gene.",
+        "source": "Merck Manual · Mitral regurgitation",
+        "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-regurgitation"
+      }
+    ],
+    "aorticvalve": [
+      {
+        "test": "Doppler echocardiography of the aortic valve",
+        "when": "Reduced exercise capacity occurs with a murmur or other evidence suggesting an aortic valve leak.",
+        "measures": "Ultrasound checks for blood flowing back into the left ventricle between beats. A substantial leak with enlargement of that chamber supports an extra volume load on the heart.",
+        "limits": "A valve that seals well makes this pathway unlikely. A normal chamber size alone cannot exclude a leak. The scan cannot link a leak to the tissue changes seen in mice.",
+        "source": "British Society of Echocardiography · Echocardiographic assessment of aortic regurgitation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11773781/"
+      }
+    ]
+  },
+  "Skin scaling": {
+    "klk8": [
+      {
+        "test": "Skin examination for scaling",
+        "when": "Flakes repeatedly build up in the same areas.",
+        "measures": "A clinician can document the pattern, thickness and distribution of scale and look for underlying inflammation. Visible layers show surface buildup.",
+        "limits": "A clear exam may miss episodic scaling. The appearance cannot distinguish delayed shedding from faster cell production or measure KLK8 activity.",
+        "source": "DermNet · Dry skin",
+        "url": "https://dermnetnz.org/topics/dry-skin"
+      }
+    ]
+  },
+  "Itching": {
+    "par": [
+      {
+        "test": "Itch history and skin examination",
+        "when": "Itch starts after irritation or skin injury.",
+        "measures": "A clinician can compare the timing of the itch with the original skin changes and later scratch marks. This can document itch following barrier injury.",
+        "limits": "Itch can occur with normal-looking skin. The exam cannot show whether KLK14, PAR2 or the signaling protein TSLP activated sensory nerves.",
+        "source": "American Family Physician · Pruritus",
+        "url": "https://www.aafp.org/afp/2022/0100/p55"
+      }
+    ],
+    "klk5": [
+      {
+        "test": "Assessment of the itch–scratch cycle",
+        "when": "Itching persists after the first irritation has settled.",
+        "measures": "A clinician can look for scratch marks and thickened skin and ask which changes came first. Repeated scratching in the itchy areas supports continued surface injury.",
+        "limits": "No scratch marks makes extensive mechanical damage less evident but does not exclude itch. Visible injury cannot establish excess KLK5 activity.",
+        "source": "American Family Physician · Pruritus",
+        "url": "https://www.aafp.org/afp/2022/0100/p55"
+      }
+    ]
+  },
+  "Flushing": {
+    "kinin": [
+      {
+        "test": "Flushing history and skin examination",
+        "when": "Episodes of skin warmth or color change recur after a trigger.",
+        "measures": "A clinician can review the pattern, triggers and accompanying sweating. Temporary redness and warmth are consistent with widening of surface blood vessels.",
+        "limits": "Skin may look normal between episodes. This pattern cannot identify kallidin or establish that KLK15 activated another enzyme.",
+        "source": "DermNet · Flushing",
+        "url": "https://dermnetnz.org/topics/flushing"
+      }
+    ]
+  },
+  "Nasal obstruction": {
+    "nasal": [
+      {
+        "test": "Internal nasal examination",
+        "when": "Airflow through the nose feels restricted, especially during episodes of congestion.",
+        "measures": "A clinician can inspect the nasal lining, turbinates and septum. Swollen tissue narrowing the passage during symptoms supports a contribution from congestion.",
+        "limits": "A normal exam during symptoms weakens the swelling explanation. Examination cannot establish whether kallidin caused the change.",
+        "source": "RACGP · Clinical assessment of nasal obstruction",
+        "url": "https://www.racgp.org.au/afp/2017/july/clinical-assessment-diagnosis-and-management-of-na"
+      }
+    ]
+  },
+  "Dry skin": {
+    "klk7": [
+      {
+        "test": "Dry skin examination",
+        "when": "Rough or tight skin repeatedly cracks or flakes.",
+        "measures": "A clinician can assess texture, fine scale and fissures. Rough, cracked areas are consistent with reduced moisture in the outer skin layer.",
+        "limits": "Normal texture may reflect improvement since a flare. The exam cannot measure water loss directly or establish excess KLK7 activity.",
+        "source": "DermNet · Dry skin",
+        "url": "https://dermnetnz.org/topics/dry-skin"
+      }
+    ]
+  },
+  "Abdominal wall bulge": {
+    "fascia": [
+      {
+        "test": "Abdominal wall examination",
+        "when": "A bulge appears when standing, coughing or lifting.",
+        "measures": "A clinician can inspect and feel for a protrusion through a weak area while the person stands or coughs. Ultrasound may help when the examination is unclear.",
+        "limits": "A resting examination may miss a small intermittent hernia. A confirmed defect cannot establish that fibulin changes caused it.",
+        "source": "MSD Manual · Hernias of the abdominal wall",
+        "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/hernias-of-the-abdominal-wall"
+      }
+    ]
+  },
+  "Friction blisters": {
+    "interface": [
+      {
+        "test": "Blister examination and friction history",
+        "when": "Blisters recur where footwear, clothing or tools rub the skin.",
+        "measures": "Fluid-filled blisters matching repeated contact points support separation of skin layers during friction. Blisters without clear friction warrant separate assessment.",
+        "limits": "Skin can heal between episodes. Even a typical blister cannot identify weakness of a specific anchoring protein or prove unusual tissue fragility.",
+        "source": "DermNet · Friction blisters",
+        "url": "https://dermnetnz.org/topics/friction-blister"
+      }
+    ]
+  },
+  "Cold intolerance": {
+    "heat": [
+      {
+        "test": "Cold sensitivity history and physical examination",
+        "when": "For persistent or worsening sensitivity to cool surroundings.",
+        "measures": "The clinician asks when symptoms began, whether the whole body or only the extremities feel cold and how others respond in the same setting. This documents the pattern and impact.",
+        "limits": "A normal office exam can miss symptoms in cooler conditions. This assessment cannot separate reduced heat production from excessive heat loss or measure FGF21 signaling in the brain.",
+        "source": "MedlinePlus · Cold intolerance",
+        "url": "https://www.medlineplus.gov/ency/article/003095.htm"
+      }
+    ]
+  },
+  "Wound bleeding": {
+    "il4scar": [
+      {
+        "test": "Wound bed and drainage examination",
+        "when": "A healing wound starts oozing blood again.",
+        "measures": "A clinician can inspect the wound and dressing, record the amount of fresh blood and check whether the edges have separated. This can document recurrent local bleeding.",
+        "limits": "A dry dressing may miss intermittent bleeding. Examination cannot show whether immune signals altered collagen maturation or support around small vessels.",
+        "source": "Nursing Skills · Wound care",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK593201/"
+      }
+    ]
+  },
+  "Eye irritation": {
+    "ocular": [
+      {
+        "test": "Slit-lamp eye exam with fluorescein dye",
+        "when": "Stinging, tearing or a gritty sensation after a scrape raises concern about damage to the eye surface.",
+        "measures": "Dye highlights breaks in the clear surface of the eye. A defect that remains visible on follow-up would support incomplete healing as a source of irritation during blinking.",
+        "limits": "No staining makes an open abrasion less likely at the time of the exam. It cannot exclude a prior injury or show whether local growth factor signaling affected healing.",
+        "source": "MSD Manual Professional · Corneal Abrasions and Corneal Foreign Bodies",
+        "url": "https://www.msdmanuals.com/professional/injuries-poisoning/eye-trauma/corneal-abrasions-and-corneal-foreign-bodies"
+      }
+    ]
+  }
+}
