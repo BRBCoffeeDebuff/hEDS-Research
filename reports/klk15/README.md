@@ -1,5 +1,7 @@
 # Where the KLK15 evidence leads
 
+**[Read the requested June 2024 Research Square v1 report and five-step atlas](preprint.md)**. The analysis below covers the later journal publication.
+
 [Five-step atlas](atlas.md) · [All 49 variants](variants.tsv) · [Postgres graph](graph.sql)
 
 The strongest lead is **KLK15 c.677G>A (p.Gly226Asp, rs113529853)**. Gensemer and colleagues found that it tracked with hEDS in two families. Mice carrying the equivalent substitution had smaller Achilles collagen fibrils and more compliant tendons at low strain. The missing link is whether altered distribution of lysyl oxidase (LOX) actually changes collagen cross-linking in those tendons.
